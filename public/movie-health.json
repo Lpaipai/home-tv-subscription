@@ -1,52 +1,33 @@
 {
-  "checked_at": "2026-11-28T04:05:18+00:00",
+  "checked_at": "2026-11-29T03:10:37+00:00",
   "mode": "daily_movie_targeted",
   "environment": "GitHub 标准 Linux 云端",
-  "catalog_entries": 369,
+  "catalog_entries": 368,
   "sampled": 12,
-  "attempts": 16,
+  "attempts": 12,
   "counts": {
-    "decoded": 8,
-    "failed": 4
+    "decoded": 12
   },
   "family_channels_tested": [],
   "candidate_channels_tested": [
-    "警匪电影",
-    "许氏三杰电影",
-    "谍战电影",
-    "贰哥电影",
-    "贺岁电影",
-    "超精彩！系列动作电影",
-    "逐梦电影",
-    "酱婶儿电影",
-    "阿苏电影",
-    "青年电影馆",
-    "香港喜剧电影",
-    "鸡哥聊电影"
+    "狄仁杰电影",
+    "玄幻电影",
+    "王晶电影",
+    "甄子丹电影",
+    "电影丧尸片",
+    "电影八点档",
+    "电影刘德华",
+    "电影功夫片",
+    "电影动作电影",
+    "电影周星星",
+    "电影喜剧专场",
+    "电影嫣然影厅"
   ],
   "boundary": "视频与音频分别进行短时解码；不识别电影片名或节目身份，不证明家庭网络可用、版权许可或长期稳定。",
   "results": [
     {
-      "id": "324ee1afe2ce42f3",
-      "name": "警匪电影",
-      "group": "类型精选",
-      "video_status": "decoded",
-      "audio_status": "decoded",
-      "status": "decoded",
-      "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
-    },
-    {
-      "id": "56b10410449170ad",
-      "name": "许氏三杰电影",
-      "group": "影人专场",
-      "video_status": "decoded",
-      "audio_status": "decoded",
-      "status": "decoded",
-      "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
-    },
-    {
-      "id": "7cf9968d9fe0496f",
-      "name": "谍战电影",
+      "id": "2a9660337297a966",
+      "name": "狄仁杰电影",
       "group": "地方",
       "video_status": "decoded",
       "audio_status": "decoded",
@@ -54,19 +35,8 @@
       "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
     },
     {
-      "id": "fe9b9d58f6740c36",
-      "name": "贰哥电影",
-      "group": "综合影院",
-      "video_status": "failed",
-      "audio_status": "not_checked",
-      "status": "failed",
-      "reason": "视频未通过：云端未完成至少 3 帧解码，需家庭网络复核",
-      "attempts": 2,
-      "initial_status": "failed"
-    },
-    {
-      "id": "df99a804fd90648c",
-      "name": "贺岁电影",
+      "id": "34c355603507a038",
+      "name": "玄幻电影",
       "group": "地方",
       "video_status": "decoded",
       "audio_status": "decoded",
@@ -74,73 +44,94 @@
       "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
     },
     {
-      "id": "6715c488b571ad4e",
-      "name": "超精彩！系列动作电影",
-      "group": "类型精选",
+      "id": "90b8cc9e9e28bb4d",
+      "name": "王晶电影",
+      "group": "地方",
       "video_status": "decoded",
       "audio_status": "decoded",
       "status": "decoded",
       "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
     },
     {
-      "id": "22becfb3455e3149",
-      "name": "逐梦电影",
-      "group": "综合影院",
-      "video_status": "failed",
-      "audio_status": "not_checked",
-      "status": "failed",
-      "reason": "视频未通过：云端未完成至少 3 帧解码，需家庭网络复核",
-      "attempts": 2,
-      "initial_status": "failed"
-    },
-    {
-      "id": "532b37112a453801",
-      "name": "酱婶儿电影",
-      "group": "综合影院",
+      "id": "aad3844297cc33e4",
+      "name": "甄子丹电影",
+      "group": "地方",
       "video_status": "decoded",
       "audio_status": "decoded",
       "status": "decoded",
       "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
     },
     {
-      "id": "2f7d0d231df23286",
-      "name": "阿苏电影",
-      "group": "综合影院",
-      "video_status": "failed",
-      "audio_status": "not_checked",
-      "status": "failed",
-      "reason": "视频未通过：云端未完成至少 3 帧解码，需家庭网络复核",
-      "attempts": 2,
-      "initial_status": "failed"
-    },
-    {
-      "id": "7a5ee02ea4547faa",
-      "name": "青年电影馆",
-      "group": "综合影院",
+      "id": "2c645e6d7fe1f37e",
+      "name": "电影丧尸片",
+      "group": "地方",
       "video_status": "decoded",
       "audio_status": "decoded",
       "status": "decoded",
       "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
     },
     {
-      "id": "de8b246606e3ab8c",
-      "name": "香港喜剧电影",
-      "group": "类型精选",
+      "id": "7ceda603e1351a30",
+      "name": "电影八点档",
+      "group": "地方",
       "video_status": "decoded",
       "audio_status": "decoded",
       "status": "decoded",
       "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
     },
     {
-      "id": "ae431cc37b6a3e2e",
-      "name": "鸡哥聊电影",
-      "group": "综合影院",
-      "video_status": "failed",
-      "audio_status": "not_checked",
-      "status": "failed",
-      "reason": "视频未通过：云端未完成至少 3 帧解码，需家庭网络复核",
-      "attempts": 2,
-      "initial_status": "failed"
+      "id": "4dbe10c639e865ce",
+      "name": "电影刘德华",
+      "group": "地方",
+      "video_status": "decoded",
+      "audio_status": "decoded",
+      "status": "decoded",
+      "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
+    },
+    {
+      "id": "b8f484902f3d20d2",
+      "name": "电影功夫片",
+      "group": "地方",
+      "video_status": "decoded",
+      "audio_status": "decoded",
+      "status": "decoded",
+      "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
+    },
+    {
+      "id": "fc6603e56afb9a29",
+      "name": "电影动作电影",
+      "group": "地方",
+      "video_status": "decoded",
+      "audio_status": "decoded",
+      "status": "decoded",
+      "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
+    },
+    {
+      "id": "bfc52553ab0c0e3a",
+      "name": "电影周星星",
+      "group": "地方",
+      "video_status": "decoded",
+      "audio_status": "decoded",
+      "status": "decoded",
+      "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
+    },
+    {
+      "id": "0fe0d584cf8ff461",
+      "name": "电影喜剧专场",
+      "group": "地方",
+      "video_status": "decoded",
+      "audio_status": "decoded",
+      "status": "decoded",
+      "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
+    },
+    {
+      "id": "56be335415ab84de",
+      "name": "电影嫣然影厅",
+      "group": "地方",
+      "video_status": "decoded",
+      "audio_status": "decoded",
+      "status": "decoded",
+      "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-11-28T04:05:45+00:00",
+  "checked_at": "2026-11-29T03:10:48+00:00",
   "policy": {
     "recheck_days": 7,
     "suspend_days": 14,
@@ -10,61 +10,65 @@
     "selection": "live_and_suspended_split_budget_oldest_attempt_first"
   },
   "sampled": 8,
-  "attempts": 8,
+  "attempts": 10,
   "counts": {
-    "decoded": 8
+    "decoded": 5,
+    "failed": 3
   },
   "state_changes": {
-    "active": 8
+    "active": 5,
+    "suspended": 3
   },
   "suspended_total": 8,
   "rule": "两不同日期失败、距最近成功超过14天才停用；未抽到的源不因过期直接删除；受限或跳过不计失败；停用源可自动恢复。",
   "results": [
     {
-      "id": "1442ba4b1509ed78",
-      "name": "广东卫视",
+      "id": "3a4df0615638abcd",
+      "name": "风云足球",
       "status": "decoded",
       "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
     },
     {
-      "id": "16a250dcf37537d4",
-      "name": "CCTV-13",
+      "id": "41039382748238a6",
+      "name": "女性时尚",
       "status": "decoded",
       "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
     },
     {
-      "id": "236a76b46de6baf2",
-      "name": "CCTV-5",
+      "id": "677b40648f553652",
+      "name": "黑龙江卫视",
       "status": "decoded",
       "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
     },
     {
-      "id": "90f56986d19d37cc",
-      "name": "CCTV-16",
+      "id": "68440b30412bfb39",
+      "name": "CCTV-9",
       "status": "decoded",
       "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
     },
     {
-      "id": "97f561424c7c61a6",
-      "name": "CCTV-5+",
-      "status": "decoded",
-      "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
+      "id": "2fecc4a11b14e089",
+      "name": "广东影视",
+      "status": "failed",
+      "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
+      "attempts": 2
     },
     {
-      "id": "99b7b4782679351d",
-      "name": "河北卫视",
-      "status": "decoded",
-      "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
+      "id": "e53e706808fdd4dd",
+      "name": "天龙八部",
+      "status": "failed",
+      "reason": "云端 16 秒内未完成采样，需家庭网络复核",
+      "attempts": 2
     },
     {
-      "id": "99d31fa756d53997",
-      "name": "CCTV-2",
-      "status": "decoded",
-      "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
+      "id": "f1f99c31c9bd23bc",
+      "name": "广东新闻",
+      "status": "failed",
+      "reason": "云端 16 秒内未完成采样，需家庭网络复核"
     },
     {
-      "id": "0b2891c6eb833347",
-      "name": "安徽卫视",
+      "id": "048097a46cc8d9bb",
+      "name": "贵州卫视",
       "status": "decoded",
       "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
     }
