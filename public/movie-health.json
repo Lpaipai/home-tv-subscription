@@ -1,33 +1,34 @@
 {
-  "checked_at": "2026-11-29T03:10:37+00:00",
+  "checked_at": "2026-11-30T03:39:02+00:00",
   "mode": "daily_movie_targeted",
   "environment": "GitHub 标准 Linux 云端",
-  "catalog_entries": 368,
+  "catalog_entries": 372,
   "sampled": 12,
-  "attempts": 12,
+  "attempts": 14,
   "counts": {
-    "decoded": 12
+    "decoded": 10,
+    "failed": 2
   },
   "family_channels_tested": [],
   "candidate_channels_tested": [
-    "狄仁杰电影",
-    "玄幻电影",
-    "王晶电影",
-    "甄子丹电影",
-    "电影丧尸片",
-    "电影八点档",
-    "电影刘德华",
-    "电影功夫片",
-    "电影动作电影",
-    "电影周星星",
-    "电影喜剧专场",
-    "电影嫣然影厅"
+    "平泉影视频道",
+    "广东影视",
+    "广州影视",
+    "强森电影",
+    "怪兽电影",
+    "成龙电影",
+    "战争电影",
+    "战争电影放映厅",
+    "扁豆看电影",
+    "扁豆看电影2",
+    "指缝里看电影",
+    "末日电影合集"
   ],
   "boundary": "视频与音频分别进行短时解码；不识别电影片名或节目身份，不证明家庭网络可用、版权许可或长期稳定。",
   "results": [
     {
-      "id": "2a9660337297a966",
-      "name": "狄仁杰电影",
+      "id": "84721989f4cf5794",
+      "name": "平泉影视频道",
       "group": "地方",
       "video_status": "decoded",
       "audio_status": "decoded",
@@ -35,8 +36,30 @@
       "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
     },
     {
-      "id": "34c355603507a038",
-      "name": "玄幻电影",
+      "id": "e940d1f13d2ff7f3",
+      "name": "广东影视",
+      "group": "地方",
+      "video_status": "failed",
+      "audio_status": "not_checked",
+      "status": "failed",
+      "reason": "视频未通过：云端 16 秒内未完成采样，需家庭网络复核",
+      "attempts": 2,
+      "initial_status": "failed"
+    },
+    {
+      "id": "c8315ad19aa80e3a",
+      "name": "广州影视",
+      "group": "其他",
+      "video_status": "failed",
+      "audio_status": "not_checked",
+      "status": "failed",
+      "reason": "视频未通过：云端未完成至少 3 帧解码，需家庭网络复核",
+      "attempts": 2,
+      "initial_status": "failed"
+    },
+    {
+      "id": "eb3b3e5617a7500c",
+      "name": "强森电影",
       "group": "地方",
       "video_status": "decoded",
       "audio_status": "decoded",
@@ -44,8 +67,8 @@
       "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
     },
     {
-      "id": "90b8cc9e9e28bb4d",
-      "name": "王晶电影",
+      "id": "eb4f4a904de14721",
+      "name": "怪兽电影",
       "group": "地方",
       "video_status": "decoded",
       "audio_status": "decoded",
@@ -53,8 +76,8 @@
       "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
     },
     {
-      "id": "aad3844297cc33e4",
-      "name": "甄子丹电影",
+      "id": "f59bdad7f57f15ae",
+      "name": "成龙电影",
       "group": "地方",
       "video_status": "decoded",
       "audio_status": "decoded",
@@ -62,8 +85,8 @@
       "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
     },
     {
-      "id": "2c645e6d7fe1f37e",
-      "name": "电影丧尸片",
+      "id": "6eaf9ac66ba12e42",
+      "name": "战争电影",
       "group": "地方",
       "video_status": "decoded",
       "audio_status": "decoded",
@@ -71,62 +94,44 @@
       "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
     },
     {
-      "id": "7ceda603e1351a30",
-      "name": "电影八点档",
-      "group": "地方",
+      "id": "7739bc605e4b1076",
+      "name": "战争电影放映厅",
+      "group": "综合影院",
       "video_status": "decoded",
       "audio_status": "decoded",
       "status": "decoded",
       "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
     },
     {
-      "id": "4dbe10c639e865ce",
-      "name": "电影刘德华",
-      "group": "地方",
+      "id": "caa4378228a0b33c",
+      "name": "扁豆看电影",
+      "group": "综合影院",
       "video_status": "decoded",
       "audio_status": "decoded",
       "status": "decoded",
       "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
     },
     {
-      "id": "b8f484902f3d20d2",
-      "name": "电影功夫片",
-      "group": "地方",
+      "id": "de904cf84d85267d",
+      "name": "扁豆看电影2",
+      "group": "综合影院",
       "video_status": "decoded",
       "audio_status": "decoded",
       "status": "decoded",
       "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
     },
     {
-      "id": "fc6603e56afb9a29",
-      "name": "电影动作电影",
-      "group": "地方",
+      "id": "19a7e7e22d1a60bb",
+      "name": "指缝里看电影",
+      "group": "综合影院",
       "video_status": "decoded",
       "audio_status": "decoded",
       "status": "decoded",
       "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
     },
     {
-      "id": "bfc52553ab0c0e3a",
-      "name": "电影周星星",
-      "group": "地方",
-      "video_status": "decoded",
-      "audio_status": "decoded",
-      "status": "decoded",
-      "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
-    },
-    {
-      "id": "0fe0d584cf8ff461",
-      "name": "电影喜剧专场",
-      "group": "地方",
-      "video_status": "decoded",
-      "audio_status": "decoded",
-      "status": "decoded",
-      "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
-    },
-    {
-      "id": "56be335415ab84de",
-      "name": "电影嫣然影厅",
+      "id": "b3ddc0e0a464c9e2",
+      "name": "末日电影合集",
       "group": "地方",
       "video_status": "decoded",
       "audio_status": "decoded",

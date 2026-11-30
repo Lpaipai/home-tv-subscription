@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-11-29T11:08:47+08:00",
+  "fetched_at": "2026-11-30T11:37:03+08:00",
   "mode": "discovery_before_decode",
   "disclaimer": "未测候选仅公开指纹；启用自动收录的地址解码通过后加入原订阅，不代表节目身份已核对。",
   "source_summaries": [
@@ -85,7 +85,7 @@
     },
     {
       "id": "jiandantv-platforms",
-      "items": 3033,
+      "items": 2601,
       "cached": false,
       "rights": "unverified",
       "mode": "decode_then_publish",
@@ -94,9 +94,9 @@
   ],
   "failures": [],
   "total_unique": 1790,
-  "not_in_main": 1404,
+  "not_in_main": 1383,
   "ipv6_literal": 115,
-  "priority_unlisted": 313,
+  "priority_unlisted": 312,
   "preview": [
     {
       "line_id": "47e4e9fbd5f8b767",
@@ -1147,17 +1147,6 @@
       ]
     },
     {
-      "line_id": "fac12c2fbbc6dcdc",
-      "name": "CCTV-1",
-      "network": "ipv4_literal",
-      "already_in_main": false,
-      "priority": "domestic_channel_candidate",
-      "review": "pending_video_decode_content_unverified",
-      "sources": [
-        "guovin-gd"
-      ]
-    },
-    {
       "line_id": "9a37502e282ca893",
       "name": "CCTV-1 综合",
       "network": "hostname_unresolved",
@@ -1257,28 +1246,6 @@
       ]
     },
     {
-      "line_id": "ef555d4f5cad6c5f",
-      "name": "CCTV-11",
-      "network": "ipv4_literal",
-      "already_in_main": false,
-      "priority": "domestic_channel_candidate",
-      "review": "pending_video_decode_content_unverified",
-      "sources": [
-        "guovin-gd"
-      ]
-    },
-    {
-      "line_id": "f749d22c55d7ce07",
-      "name": "CCTV-11",
-      "network": "ipv4_literal",
-      "already_in_main": false,
-      "priority": "domestic_channel_candidate",
-      "review": "pending_video_decode_content_unverified",
-      "sources": [
-        "guovin-gd"
-      ]
-    },
-    {
       "line_id": "08f55755cd652ec7",
       "name": "CCTV-11 戏曲",
       "network": "hostname_unresolved",
@@ -1302,6 +1269,17 @@
     },
     {
       "line_id": "022f7d1d1f9d9d98",
+      "name": "CCTV-12",
+      "network": "ipv4_literal",
+      "already_in_main": false,
+      "priority": "domestic_channel_candidate",
+      "review": "pending_video_decode_content_unverified",
+      "sources": [
+        "guovin-gd"
+      ]
+    },
+    {
+      "line_id": "bb19ad79fb256451",
       "name": "CCTV-12",
       "network": "ipv4_literal",
       "already_in_main": false,
@@ -1378,7 +1356,7 @@
       ]
     },
     {
-      "line_id": "6d4194986c96ef0c",
+      "line_id": "f4635b10dd3c3972",
       "name": "CCTV-14",
       "network": "ipv4_literal",
       "already_in_main": false,
@@ -1408,17 +1386,6 @@
       "review": "pending_video_decode_content_unverified",
       "sources": [
         "fanmingming-index"
-      ]
-    },
-    {
-      "line_id": "2b6287e0d1402833",
-      "name": "CCTV-15",
-      "network": "ipv4_literal",
-      "already_in_main": false,
-      "priority": "domestic_channel_candidate",
-      "review": "pending_video_decode_content_unverified",
-      "sources": [
-        "guovin-gd"
       ]
     },
     {
@@ -1853,6 +1820,39 @@
     {
       "line_id": "70ac235c788b6b61",
       "name": "CCTV-7",
+      "network": "ipv4_literal",
+      "already_in_main": false,
+      "priority": "domestic_channel_candidate",
+      "review": "pending_video_decode_content_unverified",
+      "sources": [
+        "guovin-gd"
+      ]
+    },
+    {
+      "line_id": "cb5054c28e162cd3",
+      "name": "CCTV-7",
+      "network": "ipv4_literal",
+      "already_in_main": false,
+      "priority": "domestic_channel_candidate",
+      "review": "pending_video_decode_content_unverified",
+      "sources": [
+        "guovin-gd"
+      ]
+    },
+    {
+      "line_id": "c149d0bba7389bff",
+      "name": "CCTV-7 国防军事",
+      "network": "ipv4_literal",
+      "already_in_main": false,
+      "priority": "domestic_channel_candidate",
+      "review": "pending_video_decode_content_unverified",
+      "sources": [
+        "fanmingming-index"
+      ]
+    },
+    {
+      "line_id": "20ddaf29c3fb7e58",
+      "name": "CCTV-8",
       "network": "ipv4_literal",
       "already_in_main": false,
       "priority": "domestic_channel_candidate",

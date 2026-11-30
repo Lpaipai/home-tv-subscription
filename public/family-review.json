@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-29T03:54:39+00:00",
+  "generated_at": "2026-11-30T11:40:31+08:00",
   "disclaimer": "试用列表未逐条核对节目；人工画面核对不代表播放许可、家庭网络可用或长期稳定。",
-  "preview_lines": 1149,
+  "preview_lines": 1147,
   "manual_content_checked_lines": 0,
   "missing_channels": [],
   "auto_missing_channels": [
@@ -545,19 +545,6 @@
       "rights_status": "not_verified"
     },
     {
-      "name": "湖北卫视",
-      "line_id": "596a46bcac426eba",
-      "network": "ipv4_literal",
-      "cloud_decoded_recently": true,
-      "selection_mode": "fixed",
-      "line_role": "backup_trial",
-      "source_note": "candidate-guovin-gd",
-      "cloud_checked_at": "2026-11-10T09:04:21+00:00",
-      "device_verification": null,
-      "content_status": "pending_manual_review",
-      "rights_status": "not_verified"
-    },
-    {
       "name": "江西卫视",
       "line_id": "7368fc697a9f94b2",
       "network": "ipv4_literal",
@@ -880,19 +867,6 @@
       "line_role": "same_source_trial",
       "source_note": "APTV 101.35.240.114:88 同源候选",
       "cloud_checked_at": null,
-      "device_verification": null,
-      "content_status": "pending_manual_review",
-      "rights_status": "not_verified"
-    },
-    {
-      "name": "黑龙江卫视",
-      "line_id": "21eb89f15fb38c41",
-      "network": "ipv4_literal",
-      "cloud_decoded_recently": true,
-      "selection_mode": "fixed",
-      "line_role": "backup_trial",
-      "source_note": "candidate-guovin-gd",
-      "cloud_checked_at": "2026-11-10T09:04:21+00:00",
       "device_verification": null,
       "content_status": "pending_manual_review",
       "rights_status": "not_verified"
