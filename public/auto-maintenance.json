@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-11-30T03:39:42+00:00",
+  "checked_at": "2026-12-01T11:04:38+00:00",
   "policy": {
     "recheck_days": 7,
     "suspend_days": 14,
@@ -10,69 +10,67 @@
     "selection": "live_and_suspended_split_budget_oldest_attempt_first"
   },
   "sampled": 8,
-  "attempts": 10,
+  "attempts": 9,
   "counts": {
-    "decoded": 5,
-    "failed": 3
+    "decoded": 7,
+    "failed": 1
   },
   "state_changes": {
-    "active": 5,
-    "suspended": 1,
-    "probation": 2
+    "active": 7,
+    "suspended": 1
   },
   "suspended_total": 9,
   "rule": "两不同日期失败、距最近成功超过14天才停用；未抽到的源不因过期直接删除；受限或跳过不计失败；停用源可自动恢复。",
   "results": [
     {
-      "id": "071279b161b8cc2a",
-      "name": "CCTV-4",
+      "id": "fc6d8d1275cc4c88",
+      "name": "安徽卫视",
       "status": "decoded",
       "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
     },
     {
-      "id": "1c1d991cd35cd17c",
-      "name": "山东卫视",
+      "id": "ff64b8fd1c541426",
+      "name": "天津卫视",
       "status": "decoded",
       "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
     },
     {
-      "id": "7d9e1b83f25adf12",
-      "name": "广东珠江",
+      "id": "e6eaa57b6c738089",
+      "name": "CCTV-17",
+      "status": "decoded",
+      "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
+    },
+    {
+      "id": "eaaf49f7729f91d2",
+      "name": "广东卫视",
+      "status": "decoded",
+      "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
+    },
+    {
+      "id": "d8e6de3e8f7776a7",
+      "name": "广东民生",
       "status": "failed",
       "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
       "attempts": 2
     },
     {
-      "id": "0eb45d3effb89cc7",
-      "name": "CCTV-15",
-      "status": "decoded",
-      "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
-    },
-    {
-      "id": "529d8cd0b5fa7631",
-      "name": "浙江教科影视",
-      "status": "failed",
-      "reason": "云端 16 秒内未完成采样，需家庭网络复核",
-      "attempts": 2
-    },
-    {
-      "id": "a2819a3d50ecbb7b",
-      "name": "浙江公共新闻",
-      "status": "failed",
-      "reason": "云端 16 秒内未完成采样，需家庭网络复核"
-    },
-    {
-      "id": "a2b539dc9ce98849",
-      "name": "风云剧场",
-      "status": "decoded",
-      "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
-    },
-    {
-      "id": "fc58ecdd18d53753",
+      "id": "2629e345a80eb233",
       "name": "广西卫视",
+      "status": "decoded",
+      "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
+    },
+    {
+      "id": "0f79497cebb1a1e1",
+      "name": "缙云综合",
+      "status": "decoded",
+      "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
+    },
+    {
+      "id": "4198afd648017ce3",
+      "name": "第一剧场",
       "status": "decoded",
       "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
     }
   ],
-  "renewed_by_formal_checks": 4
+  "renewed_by_formal_checks": 0
 }

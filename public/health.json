@@ -1,8 +1,8 @@
 {
-  "checked_at": "2026-11-30T11:38:40+08:00",
+  "checked_at": "2026-12-01T19:03:57+08:00",
   "mode": "daily",
   "environment": "GitHub 标准 Linux 云端",
-  "catalog_entries": 4271,
+  "catalog_entries": 4250,
   "sampled": 24,
   "counts": {
     "decoded": 19,
@@ -15,41 +15,58 @@
   "boundary": "轮换抽检；IPv6 待家庭复核；失败不等于家庭网络不可用；不识别广告或错误频道；不自动删源",
   "results": [
     {
-      "id": "f84c7d990210c7c6",
-      "name": "央视风云足球",
+      "id": "458a94732156c13e",
+      "name": "CCTV+ 2",
       "group": "央视",
       "status": "decoded",
       "frames": 4,
       "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
     },
     {
-      "id": "94254fb8a1a692b8",
-      "name": "央视风云音乐",
+      "id": "900645bede6e217b",
+      "name": "CCTV-1 综合",
       "group": "央视",
       "status": "decoded",
       "frames": 4,
       "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
     },
     {
-      "id": "a4d7e5e5f29c7268",
-      "name": "央视高尔夫网球",
+      "id": "0ccad471b711be88",
+      "name": "CCTV-10 科教",
       "group": "央视",
       "status": "decoded",
       "frames": 4,
       "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
     },
     {
-      "id": "111ace19358a8a04",
-      "name": "三沙卫视",
-      "group": "卫视",
+      "id": "670d636de078efc2",
+      "name": "CCTV-11 戏曲",
+      "group": "央视",
       "status": "decoded",
       "frames": 4,
       "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
     },
     {
-      "id": "37522cd6c9c8d01d",
-      "name": "东南卫视",
-      "group": "卫视",
+      "id": "1b36e51b43668ea1",
+      "name": "CCTV-12 社会与法",
+      "group": "央视",
+      "status": "decoded",
+      "frames": 4,
+      "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
+    },
+    {
+      "id": "35e482a0f4565d63",
+      "name": "CCTV-13 新闻",
+      "group": "央视",
+      "status": "failed",
+      "reason": "云端 16 秒内未完成采样，需家庭网络复核",
+      "attempts": 2,
+      "initial_status": "failed"
+    },
+    {
+      "id": "0127a1ff1df95523",
+      "name": "CCTV-14 少儿",
+      "group": "央视",
       "status": "decoded",
       "frames": 4,
       "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告",
@@ -57,93 +74,84 @@
       "initial_status": "failed"
     },
     {
-      "id": "18e8233add343fd3",
-      "name": "东方卫视",
-      "group": "卫视",
-      "status": "decoded",
-      "frames": 4,
-      "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
-    },
-    {
-      "id": "9bc82174a453d2c4",
-      "name": "东方卫视4K",
-      "group": "卫视",
-      "status": "decoded",
-      "frames": 4,
-      "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
-    },
-    {
-      "id": "1a21b699521d6d0c",
-      "name": "云南卫视",
-      "group": "卫视",
-      "status": "decoded",
-      "frames": 4,
-      "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
-    },
-    {
-      "id": "bc0a05628a818d99",
-      "name": "人间卫视",
-      "group": "卫视",
-      "status": "decoded",
-      "frames": 4,
-      "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
-    },
-    {
-      "id": "89399ec439cb6a42",
-      "name": "兵团卫视",
-      "group": "卫视",
-      "status": "decoded",
-      "frames": 4,
-      "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
-    },
-    {
-      "id": "31cef5c4871a430a",
-      "name": "内蒙古卫视",
-      "group": "卫视",
-      "status": "failed",
-      "frames": 0,
-      "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
-      "attempts": 2,
-      "initial_status": "failed"
-    },
-    {
-      "id": "12a1f6e8481b17a6",
-      "name": "北京卫视",
-      "group": "卫视",
+      "id": "078e0cddfeb85df6",
+      "name": "CCTV-15 音乐",
+      "group": "央视",
       "status": "failed",
       "reason": "云端 16 秒内未完成采样，需家庭网络复核",
       "attempts": 2,
       "initial_status": "failed"
     },
     {
-      "id": "965947dcf85b156b",
-      "name": "厦门卫视",
-      "group": "卫视",
-      "status": "decoded",
-      "frames": 4,
-      "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
-    },
-    {
-      "id": "30aab87dde8e80c1",
-      "name": "吉林卫视",
-      "group": "卫视",
+      "id": "507f307ae718c5e4",
+      "name": "CCTV-16 奥林匹克",
+      "group": "央视",
       "status": "failed",
       "reason": "云端 16 秒内未完成采样，需家庭网络复核",
       "attempts": 2,
       "initial_status": "failed"
     },
     {
-      "id": "363b1bc36314aff1",
-      "name": "四川卫视",
-      "group": "卫视",
+      "id": "07e52484bf172fa6",
+      "name": "CCTV-17 农业农村",
+      "group": "央视",
       "status": "decoded",
       "frames": 4,
       "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
     },
     {
-      "id": "20c8dd9d42ddef98",
-      "name": "大湾区卫视",
-      "group": "卫视",
+      "id": "1cfbbabcde03e82a",
+      "name": "CCTV-2 财经",
+      "group": "央视",
+      "status": "decoded",
+      "frames": 4,
+      "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
+    },
+    {
+      "id": "01ef2a955848b03d",
+      "name": "CCTV-3 综艺",
+      "group": "央视",
+      "status": "failed",
+      "reason": "云端 16 秒内未完成采样，需家庭网络复核",
+      "attempts": 2,
+      "initial_status": "failed"
+    },
+    {
+      "id": "a55a059f3bc0ec0d",
+      "name": "CCTV-4 America",
+      "group": "央视",
+      "status": "decoded",
+      "frames": 4,
+      "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
+    },
+    {
+      "id": "1bcf4e03452cee03",
+      "name": "CCTV-4 Asia",
+      "group": "央视",
+      "status": "decoded",
+      "frames": 4,
+      "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
+    },
+    {
+      "id": "c9b3e336079fe548",
+      "name": "CCTV-4 Europe",
+      "group": "央视",
+      "status": "decoded",
+      "frames": 4,
+      "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
+    },
+    {
+      "id": "00a03448f5b44509",
+      "name": "CCTV-4 中文国际",
+      "group": "央视",
+      "status": "decoded",
+      "frames": 4,
+      "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
+    },
+    {
+      "id": "fe24e362aa11e08b",
+      "name": "CCTV-4K",
+      "group": "央视",
       "status": "failed",
       "frames": 0,
       "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
@@ -151,66 +159,56 @@
       "initial_status": "failed"
     },
     {
-      "id": "2bc850192ba68c38",
-      "name": "天津卫视",
-      "group": "卫视",
+      "id": "1c40edcc3027d030",
+      "name": "CCTV-5 体育",
+      "group": "央视",
       "status": "decoded",
       "frames": 4,
       "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
     },
     {
-      "id": "7d6ab493542d4111",
-      "name": "宁夏卫视",
-      "group": "卫视",
-      "status": "decoded",
-      "frames": 4,
-      "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
-    },
-    {
-      "id": "d7bb1750fc4da43d",
-      "name": "Y'a que la verite qui compte",
+      "id": "582fb11a596bbba8",
+      "name": "TED",
       "group": "美国",
       "status": "decoded",
       "frames": 4,
       "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
     },
     {
-      "id": "8f5e49c75d3e1caf",
-      "name": "YTA TV",
+      "id": "f8a6112efd00f1ad",
+      "name": "TG Junior",
       "group": "美国",
       "status": "decoded",
       "frames": 4,
       "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
     },
     {
-      "id": "063190a36290f323",
-      "name": "Yahoo! Finance",
-      "group": "美国",
-      "status": "failed",
-      "frames": 0,
-      "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
-      "attempts": 2,
-      "initial_status": "failed"
-    },
-    {
-      "id": "8245b0928cbe6cd4",
-      "name": "Yes Network",
+      "id": "69be281477aa93c7",
+      "name": "TLC Latin America（Brazil）",
       "group": "美国",
       "status": "decoded",
       "frames": 4,
       "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
     },
     {
-      "id": "21abd62d476f98cc",
-      "name": "Yo! MTV",
+      "id": "2eaf081d2745e749",
+      "name": "TLC Latin America（Panregional）",
       "group": "美国",
       "status": "decoded",
       "frames": 4,
       "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
     },
     {
-      "id": "a4b6dbed8b8e0bb2",
-      "name": "YouDotGov",
+      "id": "4b9d6a132b068cc6",
+      "name": "TLN KQSL",
+      "group": "美国",
+      "status": "decoded",
+      "frames": 4,
+      "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
+    },
+    {
+      "id": "f70f2eed5d8a1e24",
+      "name": "TLN Media Chicago",
       "group": "美国",
       "status": "decoded",
       "frames": 4,

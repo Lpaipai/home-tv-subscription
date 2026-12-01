@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-11-30T11:37:03+08:00",
+  "fetched_at": "2026-12-01T19:02:23+08:00",
   "mode": "discovery_before_decode",
   "disclaimer": "未测候选仅公开指纹；启用自动收录的地址解码通过后加入原订阅，不代表节目身份已核对。",
   "source_summaries": [
@@ -85,7 +85,7 @@
     },
     {
       "id": "jiandantv-platforms",
-      "items": 2601,
+      "items": 2899,
       "cached": false,
       "rights": "unverified",
       "mode": "decode_then_publish",
@@ -94,9 +94,9 @@
   ],
   "failures": [],
   "total_unique": 1790,
-  "not_in_main": 1383,
+  "not_in_main": 1393,
   "ipv6_literal": 115,
-  "priority_unlisted": 312,
+  "priority_unlisted": 321,
   "preview": [
     {
       "line_id": "47e4e9fbd5f8b767",
@@ -542,6 +542,28 @@
       ]
     },
     {
+      "line_id": "6e79faaf4ec65edb",
+      "name": "宁夏卫视",
+      "network": "hostname_unresolved",
+      "already_in_main": false,
+      "priority": "target_missing_channel",
+      "review": "pending_video_decode_content_unverified",
+      "sources": [
+        "guovin-gd"
+      ]
+    },
+    {
+      "line_id": "b2786cf828c481f4",
+      "name": "宁夏卫视",
+      "network": "hostname_unresolved",
+      "already_in_main": false,
+      "priority": "target_missing_channel",
+      "review": "pending_video_decode_content_unverified",
+      "sources": [
+        "guovin-gd"
+      ]
+    },
+    {
       "line_id": "12a5d177f70fab51",
       "name": "广东少儿",
       "network": "ipv4_literal",
@@ -814,6 +836,17 @@
       "review": "pending_video_decode_content_unverified",
       "sources": [
         "htv-guangdong-loong"
+      ]
+    },
+    {
+      "line_id": "7d9e1b83f25adf12",
+      "name": "广东珠江",
+      "network": "ipv4_literal",
+      "already_in_main": false,
+      "priority": "target_missing_channel",
+      "review": "pending_video_decode_content_unverified",
+      "sources": [
+        "htv-guangdong-yuhong"
       ]
     },
     {
@@ -1499,6 +1532,17 @@
       ]
     },
     {
+      "line_id": "6b39b1492500554f",
+      "name": "CCTV-17",
+      "network": "hostname_unresolved",
+      "already_in_main": false,
+      "priority": "domestic_channel_candidate",
+      "review": "pending_video_decode_content_unverified",
+      "sources": [
+        "guovin-gd"
+      ]
+    },
+    {
       "line_id": "9c3c46cc3f29fd9b",
       "name": "CCTV-17 农业农村",
       "network": "ipv4_literal",
@@ -1815,50 +1859,6 @@
       "review": "pending_video_decode_content_unverified",
       "sources": [
         "fanmingming-index"
-      ]
-    },
-    {
-      "line_id": "70ac235c788b6b61",
-      "name": "CCTV-7",
-      "network": "ipv4_literal",
-      "already_in_main": false,
-      "priority": "domestic_channel_candidate",
-      "review": "pending_video_decode_content_unverified",
-      "sources": [
-        "guovin-gd"
-      ]
-    },
-    {
-      "line_id": "cb5054c28e162cd3",
-      "name": "CCTV-7",
-      "network": "ipv4_literal",
-      "already_in_main": false,
-      "priority": "domestic_channel_candidate",
-      "review": "pending_video_decode_content_unverified",
-      "sources": [
-        "guovin-gd"
-      ]
-    },
-    {
-      "line_id": "c149d0bba7389bff",
-      "name": "CCTV-7 国防军事",
-      "network": "ipv4_literal",
-      "already_in_main": false,
-      "priority": "domestic_channel_candidate",
-      "review": "pending_video_decode_content_unverified",
-      "sources": [
-        "fanmingming-index"
-      ]
-    },
-    {
-      "line_id": "20ddaf29c3fb7e58",
-      "name": "CCTV-8",
-      "network": "ipv4_literal",
-      "already_in_main": false,
-      "priority": "domestic_channel_candidate",
-      "review": "pending_video_decode_content_unverified",
-      "sources": [
-        "guovin-gd"
       ]
     }
   ]

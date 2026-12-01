@@ -1,53 +1,33 @@
 {
-  "checked_at": "2026-11-30T03:39:02+00:00",
+  "checked_at": "2026-12-01T11:04:22+00:00",
   "mode": "daily_movie_targeted",
   "environment": "GitHub 标准 Linux 云端",
   "catalog_entries": 372,
   "sampled": 12,
-  "attempts": 14,
+  "attempts": 13,
   "counts": {
-    "decoded": 10,
-    "failed": 2
+    "failed": 1,
+    "decoded": 11
   },
   "family_channels_tested": [],
   "candidate_channels_tested": [
-    "平泉影视频道",
-    "广东影视",
     "广州影视",
-    "强森电影",
-    "怪兽电影",
-    "成龙电影",
-    "战争电影",
-    "战争电影放映厅",
-    "扁豆看电影",
-    "扁豆看电影2",
-    "指缝里看电影",
-    "末日电影合集"
+    "李连杰电影",
+    "林正英电影",
+    "枪战电影",
+    "武侠电影",
+    "沈腾电影",
+    "电影战争片",
+    "电影搞笑喜剧",
+    "电影梁家辉",
+    "电影犯罪片",
+    "电影蜘蛛侠",
+    "电影谍战"
   ],
   "boundary": "视频与音频分别进行短时解码；不识别电影片名或节目身份，不证明家庭网络可用、版权许可或长期稳定。",
   "results": [
     {
-      "id": "84721989f4cf5794",
-      "name": "平泉影视频道",
-      "group": "地方",
-      "video_status": "decoded",
-      "audio_status": "decoded",
-      "status": "decoded",
-      "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
-    },
-    {
-      "id": "e940d1f13d2ff7f3",
-      "name": "广东影视",
-      "group": "地方",
-      "video_status": "failed",
-      "audio_status": "not_checked",
-      "status": "failed",
-      "reason": "视频未通过：云端 16 秒内未完成采样，需家庭网络复核",
-      "attempts": 2,
-      "initial_status": "failed"
-    },
-    {
-      "id": "c8315ad19aa80e3a",
+      "id": "e3a6d23696140b3f",
       "name": "广州影视",
       "group": "其他",
       "video_status": "failed",
@@ -58,8 +38,8 @@
       "initial_status": "failed"
     },
     {
-      "id": "eb3b3e5617a7500c",
-      "name": "强森电影",
+      "id": "01b15d87df72417f",
+      "name": "李连杰电影",
       "group": "地方",
       "video_status": "decoded",
       "audio_status": "decoded",
@@ -67,8 +47,8 @@
       "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
     },
     {
-      "id": "eb4f4a904de14721",
-      "name": "怪兽电影",
+      "id": "79042d2425c2661a",
+      "name": "林正英电影",
       "group": "地方",
       "video_status": "decoded",
       "audio_status": "decoded",
@@ -76,8 +56,8 @@
       "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
     },
     {
-      "id": "f59bdad7f57f15ae",
-      "name": "成龙电影",
+      "id": "0bfcb3ae223d4e62",
+      "name": "枪战电影",
       "group": "地方",
       "video_status": "decoded",
       "audio_status": "decoded",
@@ -85,8 +65,8 @@
       "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
     },
     {
-      "id": "6eaf9ac66ba12e42",
-      "name": "战争电影",
+      "id": "75f765fcb5398d4c",
+      "name": "武侠电影",
       "group": "地方",
       "video_status": "decoded",
       "audio_status": "decoded",
@@ -94,44 +74,62 @@
       "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
     },
     {
-      "id": "7739bc605e4b1076",
-      "name": "战争电影放映厅",
-      "group": "综合影院",
+      "id": "9a58fcaae4d34857",
+      "name": "沈腾电影",
+      "group": "地方",
       "video_status": "decoded",
       "audio_status": "decoded",
       "status": "decoded",
       "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
     },
     {
-      "id": "caa4378228a0b33c",
-      "name": "扁豆看电影",
-      "group": "综合影院",
+      "id": "fd38c58c6b056db6",
+      "name": "电影战争片",
+      "group": "地方",
       "video_status": "decoded",
       "audio_status": "decoded",
       "status": "decoded",
       "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
     },
     {
-      "id": "de904cf84d85267d",
-      "name": "扁豆看电影2",
-      "group": "综合影院",
+      "id": "d0564f9b7db4b1bf",
+      "name": "电影搞笑喜剧",
+      "group": "地方",
       "video_status": "decoded",
       "audio_status": "decoded",
       "status": "decoded",
       "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
     },
     {
-      "id": "19a7e7e22d1a60bb",
-      "name": "指缝里看电影",
-      "group": "综合影院",
+      "id": "44f14855e57a294e",
+      "name": "电影梁家辉",
+      "group": "地方",
       "video_status": "decoded",
       "audio_status": "decoded",
       "status": "decoded",
       "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
     },
     {
-      "id": "b3ddc0e0a464c9e2",
-      "name": "末日电影合集",
+      "id": "59f5b4ee22bed65d",
+      "name": "电影犯罪片",
+      "group": "地方",
+      "video_status": "decoded",
+      "audio_status": "decoded",
+      "status": "decoded",
+      "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
+    },
+    {
+      "id": "c70ad793dd2810e6",
+      "name": "电影蜘蛛侠",
+      "group": "地方",
+      "video_status": "decoded",
+      "audio_status": "decoded",
+      "status": "decoded",
+      "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
+    },
+    {
+      "id": "c85eb531705468e1",
+      "name": "电影谍战",
       "group": "地方",
       "video_status": "decoded",
       "audio_status": "decoded",
