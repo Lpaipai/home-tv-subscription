@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-01T19:02:23+08:00",
+  "fetched_at": "2026-12-03T01:41:13+08:00",
   "mode": "discovery_before_decode",
   "disclaimer": "未测候选仅公开指纹；启用自动收录的地址解码通过后加入原订阅，不代表节目身份已核对。",
   "source_summaries": [
@@ -85,7 +85,7 @@
     },
     {
       "id": "jiandantv-platforms",
-      "items": 2899,
+      "items": 3157,
       "cached": false,
       "rights": "unverified",
       "mode": "decode_then_publish",
@@ -94,9 +94,9 @@
   ],
   "failures": [],
   "total_unique": 1790,
-  "not_in_main": 1393,
+  "not_in_main": 1384,
   "ipv6_literal": 115,
-  "priority_unlisted": 321,
+  "priority_unlisted": 311,
   "preview": [
     {
       "line_id": "47e4e9fbd5f8b767",
@@ -432,17 +432,6 @@
       ]
     },
     {
-      "line_id": "c3a5ffafd93a891e",
-      "name": "云南卫视",
-      "network": "ipv4_literal",
-      "already_in_main": false,
-      "priority": "target_missing_channel",
-      "review": "pending_video_decode_content_unverified",
-      "sources": [
-        "guovin-gd"
-      ]
-    },
-    {
       "line_id": "e64f2f6f1c4eb043",
       "name": "云南卫视",
       "network": "hostname_unresolved",
@@ -539,28 +528,6 @@
       "review": "pending_video_decode_content_unverified",
       "sources": [
         "fanmingming-index"
-      ]
-    },
-    {
-      "line_id": "6e79faaf4ec65edb",
-      "name": "宁夏卫视",
-      "network": "hostname_unresolved",
-      "already_in_main": false,
-      "priority": "target_missing_channel",
-      "review": "pending_video_decode_content_unverified",
-      "sources": [
-        "guovin-gd"
-      ]
-    },
-    {
-      "line_id": "b2786cf828c481f4",
-      "name": "宁夏卫视",
-      "network": "hostname_unresolved",
-      "already_in_main": false,
-      "priority": "target_missing_channel",
-      "review": "pending_video_decode_content_unverified",
-      "sources": [
-        "guovin-gd"
       ]
     },
     {
@@ -1180,6 +1147,17 @@
       ]
     },
     {
+      "line_id": "fac12c2fbbc6dcdc",
+      "name": "CCTV-1",
+      "network": "ipv4_literal",
+      "already_in_main": false,
+      "priority": "domestic_channel_candidate",
+      "review": "pending_video_decode_content_unverified",
+      "sources": [
+        "guovin-gd"
+      ]
+    },
+    {
       "line_id": "9a37502e282ca893",
       "name": "CCTV-1 综合",
       "network": "hostname_unresolved",
@@ -1389,7 +1367,7 @@
       ]
     },
     {
-      "line_id": "f4635b10dd3c3972",
+      "line_id": "6d4194986c96ef0c",
       "name": "CCTV-14",
       "network": "ipv4_literal",
       "already_in_main": false,
@@ -1419,6 +1397,17 @@
       "review": "pending_video_decode_content_unverified",
       "sources": [
         "fanmingming-index"
+      ]
+    },
+    {
+      "line_id": "2b6287e0d1402833",
+      "name": "CCTV-15",
+      "network": "ipv4_literal",
+      "already_in_main": false,
+      "priority": "domestic_channel_candidate",
+      "review": "pending_video_decode_content_unverified",
+      "sources": [
+        "guovin-gd"
       ]
     },
     {
@@ -1529,17 +1518,6 @@
       "review": "pending_video_decode_content_unverified",
       "sources": [
         "fanmingming-index"
-      ]
-    },
-    {
-      "line_id": "6b39b1492500554f",
-      "name": "CCTV-17",
-      "network": "hostname_unresolved",
-      "already_in_main": false,
-      "priority": "domestic_channel_candidate",
-      "review": "pending_video_decode_content_unverified",
-      "sources": [
-        "guovin-gd"
       ]
     },
     {
@@ -1859,6 +1837,28 @@
       "review": "pending_video_decode_content_unverified",
       "sources": [
         "fanmingming-index"
+      ]
+    },
+    {
+      "line_id": "70ac235c788b6b61",
+      "name": "CCTV-7",
+      "network": "ipv4_literal",
+      "already_in_main": false,
+      "priority": "domestic_channel_candidate",
+      "review": "pending_video_decode_content_unverified",
+      "sources": [
+        "guovin-gd"
+      ]
+    },
+    {
+      "line_id": "cb5054c28e162cd3",
+      "name": "CCTV-7",
+      "network": "ipv4_literal",
+      "already_in_main": false,
+      "priority": "domestic_channel_candidate",
+      "review": "pending_video_decode_content_unverified",
+      "sources": [
+        "guovin-gd"
       ]
     }
   ]
