@@ -1,0 +1,78 @@
+{
+  "checked_at": "2026-12-03T21:42:44+00:00",
+  "policy": {
+    "recheck_days": 7,
+    "suspend_days": 14,
+    "min_separate_failed_days": 2,
+    "suspended_recheck_days": 7,
+    "max_initial": 8,
+    "max_retry": 2,
+    "selection": "live_and_suspended_split_budget_oldest_attempt_first"
+  },
+  "sampled": 8,
+  "attempts": 10,
+  "counts": {
+    "decoded": 6,
+    "failed": 2
+  },
+  "state_changes": {
+    "active": 6,
+    "probation": 1,
+    "suspended": 1
+  },
+  "suspended_total": 8,
+  "rule": "两不同日期失败、距最近成功超过14天才停用；未抽到的源不因过期直接删除；受限或跳过不计失败；停用源可自动恢复。",
+  "results": [
+    {
+      "id": "640e6eaa9f8ae965",
+      "name": "山东卫视",
+      "status": "decoded",
+      "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
+    },
+    {
+      "id": "65d15d8ba5891121",
+      "name": "广西卫视",
+      "status": "decoded",
+      "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
+    },
+    {
+      "id": "aad3d3606c6b8e45",
+      "name": "西峰综合",
+      "status": "failed",
+      "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
+      "attempts": 2
+    },
+    {
+      "id": "ba35645b3510da63",
+      "name": "昌黎综合",
+      "status": "decoded",
+      "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
+    },
+    {
+      "id": "581ae05fbae0c153",
+      "name": "广东珠江",
+      "status": "failed",
+      "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
+      "attempts": 2
+    },
+    {
+      "id": "015617a254d6664c",
+      "name": "广东珠江",
+      "status": "decoded",
+      "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
+    },
+    {
+      "id": "c46f379f1dc73d18",
+      "name": "邯郸科技教育",
+      "status": "decoded",
+      "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
+    },
+    {
+      "id": "3fb8352753cb3dc4",
+      "name": "甘肃卫视",
+      "status": "decoded",
+      "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
+    }
+  ],
+  "renewed_by_formal_checks": 0
+}

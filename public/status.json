@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-03T01:41:10+08:00",
+  "updated_at": "2026-12-04T05:40:24+08:00",
   "base_url": "https://raw.githubusercontent.com/Lpaipai/home-tv-subscription/main/public",
   "live": [
     {
       "url": "https://iptv-org.github.io/iptv/countries/cn.m3u",
       "resolved_url": "https://iptv-org.github.io/iptv/countries/cn.m3u",
-      "fetched_at": "2026-12-03T01:41:10+08:00",
+      "fetched_at": "2026-12-04T05:40:24+08:00",
       "sha256": "7e3c78a1c5a72e4aa3ed50ae46a6f07786748034f1a3aaedc318bb6002f5a4e2",
       "cached": false,
       "id": "cn",
@@ -15,18 +15,18 @@
     {
       "url": "https://raw.githubusercontent.com/Lightconer/TVBox-Sources/main/output/live.txt",
       "resolved_url": "https://raw.githubusercontent.com/Lightconer/TVBox-Sources/main/output/live.txt",
-      "fetched_at": "2026-12-03T01:41:10+08:00",
-      "sha256": "c649e18fdac1c36c2da364f1800a75e4d54b668546d76de8834e7bfba37f23d3",
+      "fetched_at": "2026-12-04T05:40:24+08:00",
+      "sha256": "6e01aae4d6fe0555c9bc646a7914f01b4a525c748e8277eced8f8577034870a8",
       "cached": false,
       "id": "lightconer",
       "name": "国内备用",
-      "entries": 618,
+      "entries": 624,
       "allow_shrink": true
     },
     {
       "url": "https://iptv-org.github.io/iptv/countries/hk.m3u",
       "resolved_url": "https://iptv-org.github.io/iptv/countries/hk.m3u",
-      "fetched_at": "2026-12-03T01:41:10+08:00",
+      "fetched_at": "2026-12-04T05:40:24+08:00",
       "sha256": "516c1f06367e88fd3a3e4629607e1dcd894fe141a4134e1b3ac197fc2d20a3b9",
       "cached": false,
       "id": "hk",
@@ -36,7 +36,7 @@
     {
       "url": "https://iptv-org.github.io/iptv/countries/tw.m3u",
       "resolved_url": "https://iptv-org.github.io/iptv/countries/tw.m3u",
-      "fetched_at": "2026-12-03T01:41:10+08:00",
+      "fetched_at": "2026-12-04T05:40:24+08:00",
       "sha256": "02f30adf8c842b5dcb11e40d843d5666da45c27adc38454b2d5937638701a203",
       "cached": false,
       "id": "tw",
@@ -46,17 +46,17 @@
     {
       "url": "https://iptv-org.github.io/iptv/countries/us.m3u",
       "resolved_url": "https://iptv-org.github.io/iptv/countries/us.m3u",
-      "fetched_at": "2026-12-03T01:41:10+08:00",
-      "sha256": "e527e4871a099e39f77c3bb7d7d31b1fed37b20514580c99ecea89115f73020e",
+      "fetched_at": "2026-12-04T05:40:24+08:00",
+      "sha256": "3f2b67a4f851e4c1c261f9371f367228716a8820168b17b0aff418b9b04fed9d",
       "cached": false,
       "id": "us",
       "name": "美国",
-      "entries": 1512
+      "entries": 1511
     },
     {
       "url": "https://iptv-org.github.io/iptv/countries/jp.m3u",
       "resolved_url": "https://iptv-org.github.io/iptv/countries/jp.m3u",
-      "fetched_at": "2026-12-03T01:41:10+08:00",
+      "fetched_at": "2026-12-04T05:40:24+08:00",
       "sha256": "75306f1b69075eb571b6e67352076259b6f93ae141c057c5a21aedc050155c47",
       "cached": false,
       "id": "jp",
@@ -66,7 +66,7 @@
     {
       "url": "https://iptv-org.github.io/iptv/countries/kr.m3u",
       "resolved_url": "https://iptv-org.github.io/iptv/countries/kr.m3u",
-      "fetched_at": "2026-12-03T01:41:10+08:00",
+      "fetched_at": "2026-12-04T05:40:24+08:00",
       "sha256": "5e016f6f128d09d323edb912e7f30f6cac8fb4e049a0fca1987bbe7d0cbd1fc3",
       "cached": false,
       "id": "kr",
@@ -76,18 +76,18 @@
     {
       "url": "https://dearbulut.github.io/iptv/api/v1/by-country/cn.json",
       "resolved_url": "https://dearbulut.github.io/iptv/api/v1/by-country/cn.json",
-      "fetched_at": "2026-12-03T01:41:11+08:00",
-      "sha256": "c50b7d9d517fe65f76653d504a2b980cacd01ae2810b94fef45ba6b5e06ec5a9",
+      "fetched_at": "2026-12-04T05:40:24+08:00",
+      "sha256": "780eb2bc2e188050e25bfaeb1c5fc91611b13af2f3a31edbb92e85bf3a174b5b",
       "cached": false,
       "id": "nexus-cn",
       "name": "Nexus 中国大陆",
-      "entries": 305
+      "entries": 301
     },
     {
       "url": "https://dearbulut.github.io/iptv/api/v1/by-country/hk.json",
       "resolved_url": "https://dearbulut.github.io/iptv/api/v1/by-country/hk.json",
-      "fetched_at": "2026-12-03T01:41:10+08:00",
-      "sha256": "4a633e88518db49fc6298fbc36633bc93c9effa9abfd55b5d945eb094e5fbbba",
+      "fetched_at": "2026-12-04T05:40:24+08:00",
+      "sha256": "763698004b76227c912e8cf6dcf2ab87dd6d866647aef823e11020ffde2ffabd",
       "cached": false,
       "id": "nexus-hk",
       "name": "Nexus 香港",
@@ -96,28 +96,28 @@
     {
       "url": "https://dearbulut.github.io/iptv/api/v1/by-country/tw.json",
       "resolved_url": "https://dearbulut.github.io/iptv/api/v1/by-country/tw.json",
-      "fetched_at": "2026-12-03T01:41:10+08:00",
-      "sha256": "1fe7c56e4d377dd5552a97509c9140c6f667a27ed1d544aa92cf31edd35687d2",
+      "fetched_at": "2026-12-04T05:40:24+08:00",
+      "sha256": "3015b54f34c54e1ce2a0de20cefe545ff8282396ae20e08b22b315392f1e1d2d",
       "cached": false,
       "id": "nexus-tw",
       "name": "Nexus 台湾",
-      "entries": 33
+      "entries": 31
     },
     {
       "url": "https://dearbulut.github.io/iptv/api/v1/by-country/us.json",
       "resolved_url": "https://dearbulut.github.io/iptv/api/v1/by-country/us.json",
-      "fetched_at": "2026-12-03T01:41:11+08:00",
-      "sha256": "9470a9d9434a6f800543ef8543061289df612e8a17301f67d0ab86b4c8d51878",
+      "fetched_at": "2026-12-04T05:40:24+08:00",
+      "sha256": "b096c61c05237bdaaf79d80198a37e7b61cd05a67279419ad56ccc105a0e14f8",
       "cached": false,
       "id": "nexus-us",
       "name": "Nexus 美国",
-      "entries": 2905
+      "entries": 2852
     },
     {
       "url": "https://dearbulut.github.io/iptv/api/v1/by-country/jp.json",
       "resolved_url": "https://dearbulut.github.io/iptv/api/v1/by-country/jp.json",
-      "fetched_at": "2026-12-03T01:41:11+08:00",
-      "sha256": "1dff5e0fc2c9124c9dbb9dbbfcf9ef9b133e438a4018a71b50eb838f57efa8b7",
+      "fetched_at": "2026-12-04T05:40:24+08:00",
+      "sha256": "c72635ef873fcc54e5cc9ca4c625dc0bcc7fd08814ef152b865cc76e75ee4d91",
       "cached": false,
       "id": "nexus-jp",
       "name": "Nexus 日本",
@@ -126,8 +126,8 @@
     {
       "url": "https://dearbulut.github.io/iptv/api/v1/by-country/kr.json",
       "resolved_url": "https://dearbulut.github.io/iptv/api/v1/by-country/kr.json",
-      "fetched_at": "2026-12-03T01:41:11+08:00",
-      "sha256": "56fa94d1b971f6e2753c08d4f2a76bb482eb3f4b1b62e43f6541c5672f82d089",
+      "fetched_at": "2026-12-04T05:40:24+08:00",
+      "sha256": "56f53f6df44c88d0eb2b1431753830cbd054dd67d8fecf3d5baf41d83935dc33",
       "cached": false,
       "id": "nexus-kr",
       "name": "Nexus 韩国",
@@ -815,7 +815,7 @@
     }
   ],
   "verification": "目录解析与依赖路径处理；不代表频道或点播实播通过",
-  "auto_additions": 220,
+  "auto_additions": 222,
   "auto_additions_ipv6_unverified": 55,
   "live_exclusions": [
     {
@@ -879,16 +879,16 @@
       "reason": "2026-11-10 家庭端从未播放成功，云端多日失败；取消固定并从完整目录排除"
     }
   ],
-  "live_excluded_entries": 17,
-  "nexus_unique_lines": 1712,
+  "live_excluded_entries": 16,
+  "nexus_unique_lines": 1652,
   "live_groups": 11,
-  "live_channels": 2590,
-  "live_multi_line_channels": 592,
-  "live_entries": 4253,
+  "live_channels": 2573,
+  "live_multi_line_channels": 581,
+  "live_entries": 4206,
   "live_network_types": {
-    "ipv4_literal": 868,
+    "ipv4_literal": 881,
     "ipv6_literal": 55,
-    "hostname_unresolved": 3323,
+    "hostname_unresolved": 3263,
     "other_protocol": 7,
     "invalid": 0
   },
@@ -896,8 +896,12 @@
   "family_channels": 1143,
   "published_live_groups": 17,
   "platform_channels": 1089,
-  "published_live_entries": 5401,
+  "published_live_entries": 5354,
   "txt_omitted_special_headers": 1216,
   "vod_updated_at": "2026-10-22T22:43:03+08:00",
-  "update_scope": "仅直播；点播沿用此前发布版本"
+  "update_scope": "仅直播；点播沿用此前发布版本",
+  "auto_additions_updated_at": "2026-12-03T21:41:55+00:00",
+  "auto_suspended": 8,
+  "auto_recheck_at": "2026-12-03T21:42:44+00:00",
+  "platform_updated_at": "2026-12-03T21:43:26+00:00"
 }

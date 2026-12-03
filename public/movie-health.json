@@ -1,45 +1,88 @@
 {
-  "checked_at": "2026-12-01T11:04:22+00:00",
+  "checked_at": "2026-12-03T21:42:22+00:00",
   "mode": "daily_movie_targeted",
   "environment": "GitHub 标准 Linux 云端",
-  "catalog_entries": 372,
+  "catalog_entries": 365,
   "sampled": 12,
-  "attempts": 13,
+  "attempts": 12,
   "counts": {
-    "failed": 1,
-    "decoded": 11
+    "decoded": 11,
+    "blocked": 1
   },
   "family_channels_tested": [],
   "candidate_channels_tested": [
-    "广州影视",
-    "李连杰电影",
-    "林正英电影",
-    "枪战电影",
-    "武侠电影",
-    "沈腾电影",
-    "电影战争片",
-    "电影搞笑喜剧",
-    "电影梁家辉",
-    "电影犯罪片",
-    "电影蜘蛛侠",
-    "电影谍战"
+    "1930年代经典电影",
+    "28岁电影",
+    "CCTV-6 电影",
+    "Sony Movies Latin America",
+    "刘德华电影",
+    "功夫电影",
+    "古天乐电影",
+    "周星驰电影",
+    "哈尔滨影视",
+    "电影谍战片",
+    "黄渤电影",
+    "龙哥盘电影"
   ],
   "boundary": "视频与音频分别进行短时解码；不识别电影片名或节目身份，不证明家庭网络可用、版权许可或长期稳定。",
   "results": [
     {
-      "id": "e3a6d23696140b3f",
-      "name": "广州影视",
-      "group": "其他",
-      "video_status": "failed",
+      "id": "48ae161bfe98d351",
+      "name": "黄渤电影",
+      "group": "地方",
+      "video_status": "decoded",
+      "audio_status": "decoded",
+      "status": "decoded",
+      "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
+    },
+    {
+      "id": "9920bf85cb5e33c0",
+      "name": "龙哥盘电影",
+      "group": "综合影院",
+      "video_status": "decoded",
+      "audio_status": "decoded",
+      "status": "decoded",
+      "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
+    },
+    {
+      "id": "9e267e6b97a32d6d",
+      "name": "1930年代经典电影",
+      "group": "综合影院",
+      "video_status": "decoded",
+      "audio_status": "decoded",
+      "status": "decoded",
+      "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
+    },
+    {
+      "id": "4b848dae89f09f5b",
+      "name": "28岁电影",
+      "group": "综合影院",
+      "video_status": "decoded",
+      "audio_status": "decoded",
+      "status": "decoded",
+      "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
+    },
+    {
+      "id": "82632b9b06c20719",
+      "name": "CCTV-6 电影",
+      "group": "央视",
+      "video_status": "decoded",
+      "audio_status": "decoded",
+      "status": "decoded",
+      "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
+    },
+    {
+      "id": "d5b9bd4acb377db7",
+      "name": "Sony Movies Latin America",
+      "group": "美国",
+      "video_status": "blocked",
       "audio_status": "not_checked",
-      "status": "failed",
-      "reason": "视频未通过：云端未完成至少 3 帧解码，需家庭网络复核",
-      "attempts": 2,
-      "initial_status": "failed"
+      "status": "blocked",
+      "reason": "视频未通过：云端遇到授权、地区限制或限流；不扣健康分"
     },
     {
-      "id": "01b15d87df72417f",
-      "name": "李连杰电影",
+      "id": "7c81c3a14c79d157",
+      "name": "刘德华电影",
       "group": "地方",
       "video_status": "decoded",
       "audio_status": "decoded",
@@ -47,8 +90,8 @@
       "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
     },
     {
-      "id": "79042d2425c2661a",
-      "name": "林正英电影",
+      "id": "7ef891a21c96a0e4",
+      "name": "功夫电影",
       "group": "地方",
       "video_status": "decoded",
       "audio_status": "decoded",
@@ -56,8 +99,8 @@
       "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
     },
     {
-      "id": "0bfcb3ae223d4e62",
-      "name": "枪战电影",
+      "id": "31be7e843b1ced93",
+      "name": "古天乐电影",
       "group": "地方",
       "video_status": "decoded",
       "audio_status": "decoded",
@@ -65,8 +108,8 @@
       "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
     },
     {
-      "id": "75f765fcb5398d4c",
-      "name": "武侠电影",
+      "id": "ccc65d6a68a86ad5",
+      "name": "周星驰电影",
       "group": "地方",
       "video_status": "decoded",
       "audio_status": "decoded",
@@ -74,8 +117,8 @@
       "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
     },
     {
-      "id": "9a58fcaae4d34857",
-      "name": "沈腾电影",
+      "id": "41007bd6cffa56d3",
+      "name": "哈尔滨影视",
       "group": "地方",
       "video_status": "decoded",
       "audio_status": "decoded",
@@ -83,53 +126,8 @@
       "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
     },
     {
-      "id": "fd38c58c6b056db6",
-      "name": "电影战争片",
-      "group": "地方",
-      "video_status": "decoded",
-      "audio_status": "decoded",
-      "status": "decoded",
-      "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
-    },
-    {
-      "id": "d0564f9b7db4b1bf",
-      "name": "电影搞笑喜剧",
-      "group": "地方",
-      "video_status": "decoded",
-      "audio_status": "decoded",
-      "status": "decoded",
-      "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
-    },
-    {
-      "id": "44f14855e57a294e",
-      "name": "电影梁家辉",
-      "group": "地方",
-      "video_status": "decoded",
-      "audio_status": "decoded",
-      "status": "decoded",
-      "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
-    },
-    {
-      "id": "59f5b4ee22bed65d",
-      "name": "电影犯罪片",
-      "group": "地方",
-      "video_status": "decoded",
-      "audio_status": "decoded",
-      "status": "decoded",
-      "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
-    },
-    {
-      "id": "c70ad793dd2810e6",
-      "name": "电影蜘蛛侠",
-      "group": "地方",
-      "video_status": "decoded",
-      "audio_status": "decoded",
-      "status": "decoded",
-      "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
-    },
-    {
-      "id": "c85eb531705468e1",
-      "name": "电影谍战",
+      "id": "40c9309fc8f146be",
+      "name": "电影谍战片",
       "group": "地方",
       "video_status": "decoded",
       "audio_status": "decoded",

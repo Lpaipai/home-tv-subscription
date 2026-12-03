@@ -1,57 +1,47 @@
 {
-  "checked_at": "2026-12-01T11:03:57+00:00",
+  "checked_at": "2026-12-03T21:41:55+00:00",
   "mode": "candidate_decode_then_publish",
   "sampled": 12,
   "attempts": 16,
   "counts": {
-    "failed": 8,
-    "decoded": 3,
-    "blocked": 1
+    "failed": 11,
+    "decoded": 1
   },
-  "visual_checked": 2,
+  "visual_checked": 1,
   "visual_counts": {
-    "unknown": 2,
-    "unsupported": 1
+    "unknown": 1
   },
   "visual_holds_total": 0,
   "visual_note": "每轮最多3条候选做 OCR；疑似错台跨轮拦截，直到重新识别匹配。未知或未测不能解除旧拦截；截图不上传。",
-  "eligible_for_auto_publish": 3,
+  "eligible_for_auto_publish": 1,
   "rule": "启用的候选本次最终解码通过后自动加入原订阅；排除名单优先；未核对节目身份，错台由用户反馈后排除。",
   "results": [
     {
-      "id": "7d9e1b83f25adf12",
-      "name": "广东珠江",
+      "id": "30b5db94718b3c87",
+      "name": "深圳电视剧",
       "group": "地方",
       "status": "failed",
       "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
       "visual_blocked": false
     },
     {
-      "id": "6e79faaf4ec65edb",
-      "name": "宁夏卫视",
-      "group": "卫视",
+      "id": "3b6161b457e1eb5c",
+      "name": "深圳都市",
+      "group": "地方",
       "status": "failed",
       "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
       "visual_blocked": false
     },
     {
-      "id": "86e9da0aab990c0f",
-      "name": "云南卫视",
-      "group": "卫视",
+      "id": "425b406e95c5d23a",
+      "name": "广东少儿",
+      "group": "地方",
       "status": "failed",
       "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
       "visual_blocked": false
     },
     {
-      "id": "8ce66c6df8962c70",
-      "name": "大湾区卫视",
-      "group": "卫视",
-      "status": "failed",
-      "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
-      "visual_blocked": false
-    },
-    {
-      "id": "8e0120ea5932dd7c",
+      "id": "4fa1fdcad2618d85",
       "name": "海南卫视",
       "group": "卫视",
       "status": "failed",
@@ -59,9 +49,33 @@
       "visual_blocked": false
     },
     {
-      "id": "c3a5ffafd93a891e",
-      "name": "云南卫视",
-      "group": "卫视",
+      "id": "6c09f916468ab58b",
+      "name": "广东珠江",
+      "group": "地方",
+      "status": "failed",
+      "reason": "云端 16 秒内未完成采样，需家庭网络复核",
+      "visual_blocked": false
+    },
+    {
+      "id": "70434fff3b5e03df",
+      "name": "深圳电视剧",
+      "group": "地方",
+      "status": "failed",
+      "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
+      "visual_blocked": false
+    },
+    {
+      "id": "f3a6b1ff733fb7b0",
+      "name": "CCTV-15",
+      "group": "央视",
+      "status": "failed",
+      "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
+      "visual_blocked": false
+    },
+    {
+      "id": "f4635b10dd3c3972",
+      "name": "CCTV-14",
+      "group": "央视",
       "status": "decoded",
       "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告",
       "visual_status": "unknown",
@@ -69,64 +83,43 @@
       "frame_count": 2
     },
     {
-      "id": "c149d0bba7389bff",
-      "name": "CCTV-7 国防军事",
+      "id": "f51c356943d84bc1",
+      "name": "CCTV-5",
       "group": "央视",
       "status": "failed",
       "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
       "visual_blocked": false
     },
     {
-      "id": "c2151fbdceca873e",
-      "name": "星空卫视",
-      "group": "卫视",
-      "status": "failed",
-      "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
-      "visual_blocked": false
-    },
-    {
-      "id": "c510b6ae3505ce99",
-      "name": "湖南卫视",
-      "group": "卫视",
-      "status": "decoded",
-      "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告",
-      "visual_status": "unknown",
-      "visual_blocked": false,
-      "frame_count": 2
-    },
-    {
-      "id": "ec2d82a3493fd9ff",
-      "name": "CCTV-8 电视剧",
+      "id": "f754a1f1f07186fe",
+      "name": "CCTV-13 新闻",
       "group": "央视",
       "status": "failed",
       "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
       "visual_blocked": false
     },
     {
-      "id": "1e5ffc7468c90f61",
-      "name": "无锡生活",
+      "id": "2b62e65897389d46",
+      "name": "平湖民生休闲",
       "group": "其他",
-      "status": "blocked",
-      "reason": "云端遇到授权、地区限制或限流；不扣健康分",
+      "status": "failed",
+      "reason": "云端 16 秒内未完成采样，需家庭网络复核",
       "visual_blocked": false
     },
     {
-      "id": "1e76957efe8211a6",
-      "name": "湖州文化娱乐",
+      "id": "2ba0dbb63aa02f48",
+      "name": "汉源综合",
       "group": "其他",
-      "status": "decoded",
-      "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告",
-      "visual_status": "unsupported",
+      "status": "failed",
+      "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
       "visual_blocked": false
     }
   ],
-  "promoted": 3,
-  "promoted_decoded": 3,
+  "promoted": 1,
+  "promoted_decoded": 1,
   "promoted_ipv6_unverified": 0,
   "promoted_ids": [
-    "c3a5ffafd93a891e",
-    "c510b6ae3505ce99",
-    "1e76957efe8211a6"
+    "f4635b10dd3c3972"
   ],
   "visual_mismatch_blocked": 0
 }
