@@ -1,69 +1,33 @@
 {
-  "checked_at": "2026-12-03T21:42:22+00:00",
+  "checked_at": "2026-12-04T11:11:31+00:00",
   "mode": "daily_movie_targeted",
   "environment": "GitHub 标准 Linux 云端",
-  "catalog_entries": 365,
+  "catalog_entries": 371,
   "sampled": 12,
-  "attempts": 12,
+  "attempts": 14,
   "counts": {
     "decoded": 11,
-    "blocked": 1
+    "failed": 1
   },
   "family_channels_tested": [],
   "candidate_channels_tested": [
-    "1930年代经典电影",
-    "28岁电影",
     "CCTV-6 电影",
-    "Sony Movies Latin America",
-    "刘德华电影",
-    "功夫电影",
-    "古天乐电影",
-    "周星驰电影",
-    "哈尔滨影视",
-    "电影谍战片",
-    "黄渤电影",
-    "龙哥盘电影"
+    "CHC电影",
+    "Cinemax Latin America",
+    "电影高分动作",
+    "疯狂电影人2带你解锁无厘头拍戏",
+    "百年影视馆",
+    "看电影了没V",
+    "短剧电影院",
+    "碟中谍系列电影",
+    "科幻电影",
+    "粤语喜剧电影",
+    "粤语电影丶"
   ],
   "boundary": "视频与音频分别进行短时解码；不识别电影片名或节目身份，不证明家庭网络可用、版权许可或长期稳定。",
   "results": [
     {
-      "id": "48ae161bfe98d351",
-      "name": "黄渤电影",
-      "group": "地方",
-      "video_status": "decoded",
-      "audio_status": "decoded",
-      "status": "decoded",
-      "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
-    },
-    {
-      "id": "9920bf85cb5e33c0",
-      "name": "龙哥盘电影",
-      "group": "综合影院",
-      "video_status": "decoded",
-      "audio_status": "decoded",
-      "status": "decoded",
-      "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
-    },
-    {
-      "id": "9e267e6b97a32d6d",
-      "name": "1930年代经典电影",
-      "group": "综合影院",
-      "video_status": "decoded",
-      "audio_status": "decoded",
-      "status": "decoded",
-      "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
-    },
-    {
-      "id": "4b848dae89f09f5b",
-      "name": "28岁电影",
-      "group": "综合影院",
-      "video_status": "decoded",
-      "audio_status": "decoded",
-      "status": "decoded",
-      "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
-    },
-    {
-      "id": "82632b9b06c20719",
+      "id": "05a1537e868c7e21",
       "name": "CCTV-6 电影",
       "group": "央视",
       "video_status": "decoded",
@@ -72,17 +36,28 @@
       "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
     },
     {
-      "id": "d5b9bd4acb377db7",
-      "name": "Sony Movies Latin America",
-      "group": "美国",
-      "video_status": "blocked",
+      "id": "0568e8cdaa273224",
+      "name": "CHC电影",
+      "group": "地方",
+      "video_status": "failed",
       "audio_status": "not_checked",
-      "status": "blocked",
-      "reason": "视频未通过：云端遇到授权、地区限制或限流；不扣健康分"
+      "status": "failed",
+      "reason": "视频未通过：云端 16 秒内未完成采样，需家庭网络复核",
+      "attempts": 2,
+      "initial_status": "failed"
     },
     {
-      "id": "7c81c3a14c79d157",
-      "name": "刘德华电影",
+      "id": "562ef380003e0da0",
+      "name": "Cinemax Latin America",
+      "group": "美国",
+      "video_status": "decoded",
+      "audio_status": "decoded",
+      "status": "decoded",
+      "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
+    },
+    {
+      "id": "aa1fce39b979bc0e",
+      "name": "电影高分动作",
       "group": "地方",
       "video_status": "decoded",
       "audio_status": "decoded",
@@ -90,45 +65,74 @@
       "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
     },
     {
-      "id": "7ef891a21c96a0e4",
-      "name": "功夫电影",
-      "group": "地方",
+      "id": "ee85b1bb962f0592",
+      "name": "疯狂电影人2带你解锁无厘头拍戏",
+      "group": "综合影院",
       "video_status": "decoded",
       "audio_status": "decoded",
       "status": "decoded",
       "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
     },
     {
-      "id": "31be7e843b1ced93",
-      "name": "古天乐电影",
-      "group": "地方",
+      "id": "dc17976d0ef4ab56",
+      "name": "百年影视馆",
+      "group": "一起看",
       "video_status": "decoded",
       "audio_status": "decoded",
       "status": "decoded",
       "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
     },
     {
-      "id": "ccc65d6a68a86ad5",
-      "name": "周星驰电影",
-      "group": "地方",
+      "id": "d730eb8e86b93306",
+      "name": "看电影了没V",
+      "group": "综合影院",
+      "video_status": "decoded",
+      "audio_status": "decoded",
+      "status": "decoded",
+      "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性",
+      "attempts": 2,
+      "initial_status": "failed"
+    },
+    {
+      "id": "1b5fd7bd9cbcd84c",
+      "name": "短剧电影院",
+      "group": "综合影院",
       "video_status": "decoded",
       "audio_status": "decoded",
       "status": "decoded",
       "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
     },
     {
-      "id": "41007bd6cffa56d3",
-      "name": "哈尔滨影视",
-      "group": "地方",
+      "id": "7e4c7d2581e8c57c",
+      "name": "碟中谍系列电影",
+      "group": "综合影院",
       "video_status": "decoded",
       "audio_status": "decoded",
       "status": "decoded",
       "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
     },
     {
-      "id": "40c9309fc8f146be",
-      "name": "电影谍战片",
-      "group": "地方",
+      "id": "9e6cdeb2d3d4e014",
+      "name": "科幻电影",
+      "group": "类型精选",
+      "video_status": "decoded",
+      "audio_status": "decoded",
+      "status": "decoded",
+      "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
+    },
+    {
+      "id": "8844680759f10363",
+      "name": "粤语喜剧电影",
+      "group": "类型精选",
+      "video_status": "decoded",
+      "audio_status": "decoded",
+      "status": "decoded",
+      "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
+    },
+    {
+      "id": "600e0db9f18b5122",
+      "name": "粤语电影丶",
+      "group": "综合影院",
       "video_status": "decoded",
       "audio_status": "decoded",
       "status": "decoded",

@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-03T21:42:44+00:00",
+  "checked_at": "2026-12-04T11:12:11+00:00",
   "policy": {
     "recheck_days": 7,
     "suspend_days": 14,
@@ -12,67 +12,67 @@
   "sampled": 8,
   "attempts": 10,
   "counts": {
-    "decoded": 6,
-    "failed": 2
+    "decoded": 5,
+    "failed": 3
   },
   "state_changes": {
-    "active": 6,
+    "active": 5,
     "probation": 1,
-    "suspended": 1
+    "suspended": 2
   },
   "suspended_total": 8,
   "rule": "两不同日期失败、距最近成功超过14天才停用；未抽到的源不因过期直接删除；受限或跳过不计失败；停用源可自动恢复。",
   "results": [
     {
-      "id": "640e6eaa9f8ae965",
-      "name": "山东卫视",
+      "id": "67eb246ccb1458f2",
+      "name": "重庆卫视",
       "status": "decoded",
       "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
     },
     {
-      "id": "65d15d8ba5891121",
-      "name": "广西卫视",
-      "status": "decoded",
-      "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
-    },
-    {
-      "id": "aad3d3606c6b8e45",
-      "name": "西峰综合",
+      "id": "e403490dda50fae4",
+      "name": "海南卫视",
       "status": "failed",
       "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
       "attempts": 2
     },
     {
-      "id": "ba35645b3510da63",
-      "name": "昌黎综合",
+      "id": "3b9d0756267c5d73",
+      "name": "汶川新闻综合",
       "status": "decoded",
       "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
     },
     {
-      "id": "581ae05fbae0c153",
-      "name": "广东珠江",
+      "id": "3ed48b03eafe3174",
+      "name": "西藏卫视",
+      "status": "decoded",
+      "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
+    },
+    {
+      "id": "3dd65a32f83e0f21",
+      "name": "广东民生",
       "status": "failed",
-      "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
+      "reason": "云端 16 秒内未完成采样，需家庭网络复核",
       "attempts": 2
     },
     {
-      "id": "015617a254d6664c",
-      "name": "广东珠江",
+      "id": "37704c682b0e4d9d",
+      "name": "CCTV-8",
+      "status": "failed",
+      "reason": "云端未完成至少 3 帧解码，需家庭网络复核"
+    },
+    {
+      "id": "405259a3c5347304",
+      "name": "深圳卫视",
       "status": "decoded",
       "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
     },
     {
-      "id": "c46f379f1dc73d18",
-      "name": "邯郸科技教育",
-      "status": "decoded",
-      "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
-    },
-    {
-      "id": "3fb8352753cb3dc4",
-      "name": "甘肃卫视",
+      "id": "6537000fd55598b9",
+      "name": "海南卫视",
       "status": "decoded",
       "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
     }
   ],
-  "renewed_by_formal_checks": 0
+  "renewed_by_formal_checks": 1
 }

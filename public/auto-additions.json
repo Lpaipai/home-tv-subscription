@@ -595,8 +595,8 @@
       "accepted_at": "2026-10-23T09:29:23+00:00",
       "content_verified": false,
       "visual_status": "unsupported",
-      "last_decoded_at": "2026-11-30T03:38:40+00:00",
-      "last_attempt_at": "2026-11-30T03:38:40+00:00",
+      "last_decoded_at": "2026-12-04T11:11:14+00:00",
+      "last_attempt_at": "2026-12-04T11:11:14+00:00",
       "last_attempt_status": "decoded",
       "failure_days": [],
       "state": "active"
@@ -972,11 +972,12 @@
       "content_verified": false,
       "visual_status": "no_frames",
       "last_decoded_at": "2026-11-04T15:17:19+00:00",
-      "last_attempt_at": "2026-11-27T04:25:26+00:00",
+      "last_attempt_at": "2026-12-04T11:12:11+00:00",
       "last_attempt_status": "failed",
       "failure_days": [
         "2026-11-12",
-        "2026-11-27"
+        "2026-11-27",
+        "2026-12-04"
       ],
       "state": "suspended"
     },
@@ -1026,13 +1027,11 @@
       "accepted_at": "2026-10-23T14:11:03+00:00",
       "content_verified": false,
       "visual_status": "unsupported",
-      "last_decoded_at": "2026-11-07T02:06:31+00:00",
-      "last_attempt_at": "2026-11-16T02:19:58+00:00",
-      "last_attempt_status": "failed",
-      "failure_days": [
-        "2026-11-16"
-      ],
-      "state": "probation"
+      "last_decoded_at": "2026-12-04T11:12:11+00:00",
+      "last_attempt_at": "2026-12-04T11:12:11+00:00",
+      "last_attempt_status": "decoded",
+      "failure_days": [],
+      "state": "active"
     },
     "e3c684ab5debe8e7": {
       "name": "广东卫视",
@@ -2478,7 +2477,7 @@
       "last_attempt_at": "2026-11-27T04:25:26+00:00",
       "last_attempt_status": "decoded",
       "failure_days": [],
-      "state": "active"
+      "state": "due"
     },
     "18bd680b1e8ac72d": {
       "name": "贵州卫视",
@@ -2556,7 +2555,7 @@
       "last_attempt_at": "2026-11-27T04:25:26+00:00",
       "last_attempt_status": "decoded",
       "failure_days": [],
-      "state": "active"
+      "state": "due"
     },
     "015617a254d6664c": {
       "name": "广东珠江",
@@ -2798,7 +2797,8 @@
       "source": "candidate-guovin-gd",
       "region": "cn",
       "origins": [
-        "https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/result.m3u"
+        "https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/result.m3u",
+        "https://raw.githubusercontent.com/Lightconer/TVBox-Sources/main/output/live.txt"
       ],
       "admission": "video_decoded",
       "accepted_at": "2026-10-24T05:42:02+00:00",
@@ -3030,10 +3030,12 @@
       "content_verified": false,
       "visual_status": "unsupported",
       "last_decoded_at": "2026-11-15T02:56:19+00:00",
-      "last_attempt_at": "2026-11-15T02:56:19+00:00",
-      "last_attempt_status": "decoded",
-      "failure_days": [],
-      "state": "due"
+      "last_attempt_at": "2026-12-04T11:12:11+00:00",
+      "last_attempt_status": "failed",
+      "failure_days": [
+        "2026-12-04"
+      ],
+      "state": "probation"
     },
     "0b2891c6eb833347": {
       "name": "安徽卫视",
@@ -3480,7 +3482,7 @@
       "last_attempt_at": "2026-11-27T04:25:26+00:00",
       "last_attempt_status": "decoded",
       "failure_days": [],
-      "state": "active"
+      "state": "due"
     },
     "3dd65a32f83e0f21": {
       "name": "广东民生",
@@ -3498,11 +3500,12 @@
       "content_verified": false,
       "visual_status": "unsupported",
       "last_decoded_at": "2026-11-04T15:16:29+00:00",
-      "last_attempt_at": "2026-11-27T04:25:26+00:00",
+      "last_attempt_at": "2026-12-04T11:12:11+00:00",
       "last_attempt_status": "failed",
       "failure_days": [
         "2026-11-12",
-        "2026-11-27"
+        "2026-11-27",
+        "2026-12-04"
       ],
       "state": "suspended"
     },
@@ -3530,7 +3533,7 @@
       "last_attempt_at": "2026-11-27T04:25:26+00:00",
       "last_attempt_status": "decoded",
       "failure_days": [],
-      "state": "active"
+      "state": "due"
     },
     "16a250dcf37537d4": {
       "name": "CCTV-13",
@@ -3605,11 +3608,11 @@
       "accepted_at": "2026-11-05T02:38:49+00:00",
       "content_verified": false,
       "visual_status": "unknown",
-      "last_decoded_at": "2026-11-15T02:56:19+00:00",
-      "last_attempt_at": "2026-11-15T02:56:19+00:00",
+      "last_decoded_at": "2026-12-04T11:12:11+00:00",
+      "last_attempt_at": "2026-12-04T11:12:11+00:00",
       "last_attempt_status": "decoded",
       "failure_days": [],
-      "state": "due"
+      "state": "active"
     },
     "68440b30412bfb39": {
       "name": "CCTV-9",
@@ -3947,7 +3950,8 @@
       "source": "candidate-guovin-gd",
       "region": "cn",
       "origins": [
-        "https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/result.m3u"
+        "https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/result.m3u",
+        "https://raw.githubusercontent.com/Lightconer/TVBox-Sources/main/output/live.txt"
       ],
       "admission": "video_decoded",
       "accepted_at": "2026-11-09T01:49:59+00:00",
@@ -4132,7 +4136,8 @@
       "source": "candidate-guovin-gd",
       "region": "cn",
       "origins": [
-        "https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/result.m3u"
+        "https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/result.m3u",
+        "https://raw.githubusercontent.com/Lightconer/TVBox-Sources/main/output/live.txt"
       ],
       "admission": "video_decoded",
       "accepted_at": "2026-11-10T09:03:33+00:00",
@@ -4158,7 +4163,8 @@
       "source": "candidate-guovin-gd",
       "region": "cn",
       "origins": [
-        "https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/result.m3u"
+        "https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/result.m3u",
+        "https://raw.githubusercontent.com/Lightconer/TVBox-Sources/main/output/live.txt"
       ],
       "admission": "video_decoded",
       "accepted_at": "2026-11-10T09:03:33+00:00",
@@ -4541,7 +4547,7 @@
       "last_attempt_at": "2026-11-27T04:25:26+00:00",
       "last_attempt_status": "decoded",
       "failure_days": [],
-      "state": "active"
+      "state": "due"
     },
     "6aec4ec7a6fa9f54": {
       "name": "安徽卫视",
@@ -4567,7 +4573,7 @@
       "last_attempt_at": "2026-11-27T04:25:26+00:00",
       "last_attempt_status": "decoded",
       "failure_days": [],
-      "state": "active"
+      "state": "due"
     },
     "97f561424c7c61a6": {
       "name": "CCTV-5+",
@@ -4802,11 +4808,11 @@
       "accepted_at": "2026-11-16T02:18:54+00:00",
       "content_verified": false,
       "visual_status": "unknown",
-      "last_decoded_at": "2026-11-16T02:18:54+00:00",
-      "last_attempt_at": "2026-11-16T02:18:54+00:00",
+      "last_decoded_at": "2026-12-04T11:12:11+00:00",
+      "last_attempt_at": "2026-12-04T11:12:11+00:00",
       "last_attempt_status": "decoded",
       "failure_days": [],
-      "state": "due"
+      "state": "active"
     },
     "405259a3c5347304": {
       "name": "深圳卫视",
@@ -4828,11 +4834,11 @@
       "accepted_at": "2026-11-16T02:18:54+00:00",
       "content_verified": false,
       "visual_status": "unknown",
-      "last_decoded_at": "2026-11-16T02:18:54+00:00",
-      "last_attempt_at": "2026-11-16T02:18:54+00:00",
+      "last_decoded_at": "2026-12-04T11:12:11+00:00",
+      "last_attempt_at": "2026-12-04T11:12:11+00:00",
       "last_attempt_status": "decoded",
       "failure_days": [],
-      "state": "due"
+      "state": "active"
     },
     "3b9d0756267c5d73": {
       "name": "汶川新闻综合",
@@ -4855,11 +4861,11 @@
       "accepted_at": "2026-11-16T02:18:54+00:00",
       "content_verified": false,
       "visual_status": "unsupported",
-      "last_decoded_at": "2026-11-16T02:18:54+00:00",
-      "last_attempt_at": "2026-11-16T02:18:54+00:00",
+      "last_decoded_at": "2026-12-04T11:12:11+00:00",
+      "last_attempt_at": "2026-12-04T11:12:11+00:00",
       "last_attempt_status": "decoded",
       "failure_days": [],
-      "state": "due"
+      "state": "active"
     },
     "3073d82d41742e41": {
       "name": "西藏卫视",
@@ -5034,7 +5040,8 @@
       "source": "candidate-guovin-gd",
       "region": "cn",
       "origins": [
-        "https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/result.m3u"
+        "https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/result.m3u",
+        "https://raw.githubusercontent.com/Lightconer/TVBox-Sources/main/output/live.txt"
       ],
       "admission": "video_decoded",
       "accepted_at": "2026-11-21T07:10:55+00:00",
@@ -5140,7 +5147,8 @@
       "source": "candidate-guovin-gd",
       "region": "cn",
       "origins": [
-        "https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/result.m3u"
+        "https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/result.m3u",
+        "https://raw.githubusercontent.com/Lightconer/TVBox-Sources/main/output/live.txt"
       ],
       "admission": "video_decoded",
       "accepted_at": "2026-11-22T02:26:59+00:00",
@@ -5347,7 +5355,8 @@
       "source": "candidate-guovin-gd",
       "region": "cn",
       "origins": [
-        "https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/result.m3u"
+        "https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/result.m3u",
+        "https://raw.githubusercontent.com/Lightconer/TVBox-Sources/main/output/live.txt"
       ],
       "admission": "video_decoded",
       "accepted_at": "2026-11-26T04:17:10+00:00",
@@ -5464,7 +5473,7 @@
       "last_attempt_at": "2026-11-27T04:24:32+00:00",
       "last_attempt_status": "decoded",
       "failure_days": [],
-      "state": "active"
+      "state": "due"
     },
     "bde900dd6a500ca7": {
       "name": "山东卫视",
@@ -5490,7 +5499,7 @@
       "last_attempt_at": "2026-11-27T04:24:32+00:00",
       "last_attempt_status": "decoded",
       "failure_days": [],
-      "state": "active"
+      "state": "due"
     },
     "ab4efdf0bad150c7": {
       "name": "翡翠台",
@@ -5516,7 +5525,7 @@
       "last_attempt_at": "2026-11-27T04:24:32+00:00",
       "last_attempt_status": "decoded",
       "failure_days": [],
-      "state": "active"
+      "state": "due"
     },
     "ab518d6cdd4e50d5": {
       "name": "邢台综合",
@@ -5543,7 +5552,7 @@
       "last_attempt_at": "2026-11-27T04:24:32+00:00",
       "last_attempt_status": "decoded",
       "failure_days": [],
-      "state": "active"
+      "state": "due"
     },
     "c9e35848f71928e6": {
       "name": "辽宁卫视",
@@ -5637,7 +5646,8 @@
       "source": "candidate-guovin-gd",
       "region": "cn",
       "origins": [
-        "https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/result.m3u"
+        "https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/result.m3u",
+        "https://raw.githubusercontent.com/Lightconer/TVBox-Sources/main/output/live.txt"
       ],
       "admission": "video_decoded",
       "accepted_at": "2026-11-30T03:38:40+00:00",
@@ -5749,6 +5759,84 @@
       "visual_status": "unknown",
       "last_decoded_at": "2026-12-03T21:41:55+00:00",
       "last_attempt_at": "2026-12-03T21:41:55+00:00",
+      "last_attempt_status": "decoded",
+      "failure_days": [],
+      "state": "active"
+    },
+    "b99880486718ea9a": {
+      "name": "内蒙古卫视",
+      "url": "http://63.141.230.178:82/gslb/zbdq5.m3u8?id=nmgws",
+      "directives": [],
+      "attrs": {
+        "tvg-id": "内蒙古卫视",
+        "tvg-name": "内蒙古卫视",
+        "tvg-logo": "https://www.xn--rgv465a.top/tvlogo/内蒙古卫视.png",
+        "group-title": "📡卫视频道"
+      },
+      "group": "📡卫视频道",
+      "source": "candidate-guovin-gd",
+      "region": "cn",
+      "origins": [
+        "https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/result.m3u"
+      ],
+      "admission": "video_decoded",
+      "accepted_at": "2026-12-04T11:11:15+00:00",
+      "content_verified": false,
+      "visual_status": "unknown",
+      "last_decoded_at": "2026-12-04T11:11:15+00:00",
+      "last_attempt_at": "2026-12-04T11:11:15+00:00",
+      "last_attempt_status": "decoded",
+      "failure_days": [],
+      "state": "active"
+    },
+    "b9db36530f3e980e": {
+      "name": "湖北卫视",
+      "url": "http://107.150.60.122/live/hbwshd.m3u8",
+      "directives": [],
+      "attrs": {
+        "tvg-id": "湖北卫视",
+        "tvg-name": "湖北卫视",
+        "tvg-logo": "https://www.xn--rgv465a.top/tvlogo/湖北卫视.png",
+        "group-title": "📡卫视频道"
+      },
+      "group": "📡卫视频道",
+      "source": "candidate-guovin-gd",
+      "region": "cn",
+      "origins": [
+        "https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/result.m3u"
+      ],
+      "admission": "video_decoded",
+      "accepted_at": "2026-12-04T11:11:15+00:00",
+      "content_verified": false,
+      "visual_status": "unknown",
+      "last_decoded_at": "2026-12-04T11:11:15+00:00",
+      "last_attempt_at": "2026-12-04T11:11:15+00:00",
+      "last_attempt_status": "decoded",
+      "failure_days": [],
+      "state": "active"
+    },
+    "bb19ad79fb256451": {
+      "name": "CCTV-12",
+      "url": "http://107.150.60.122/live/cctv12hd.m3u8",
+      "directives": [],
+      "attrs": {
+        "tvg-id": "CCTV-12",
+        "tvg-name": "CCTV-12",
+        "tvg-logo": "https://www.xn--rgv465a.top/tvlogo/CCTV-12.png",
+        "group-title": "📺央视频道"
+      },
+      "group": "📺央视频道",
+      "source": "candidate-guovin-gd",
+      "region": "cn",
+      "origins": [
+        "https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/result.m3u"
+      ],
+      "admission": "video_decoded",
+      "accepted_at": "2026-12-04T11:11:15+00:00",
+      "content_verified": false,
+      "visual_status": "unknown",
+      "last_decoded_at": "2026-12-04T11:11:15+00:00",
+      "last_attempt_at": "2026-12-04T11:11:15+00:00",
       "last_attempt_status": "decoded",
       "failure_days": [],
       "state": "active"
