@@ -1,15 +1,16 @@
 {
-  "checked_at": "2026-12-04T11:11:15+00:00",
+  "checked_at": "2026-12-05T03:46:13+00:00",
   "mode": "candidate_decode_then_publish",
   "sampled": 12,
   "attempts": 16,
   "counts": {
-    "failed": 8,
-    "blocked": 1,
-    "decoded": 3
+    "failed": 7,
+    "decoded": 4,
+    "blocked": 1
   },
   "visual_checked": 3,
   "visual_counts": {
+    "unsupported": 1,
     "unknown": 3
   },
   "visual_holds_total": 0,
@@ -18,47 +19,7 @@
   "rule": "启用的候选本次最终解码通过后自动加入原订阅；排除名单优先；未核对节目身份，错台由用户反馈后排除。",
   "results": [
     {
-      "id": "71e6d646cbeaf0bf",
-      "name": "大湾区卫视",
-      "group": "卫视",
-      "status": "failed",
-      "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
-      "visual_blocked": false
-    },
-    {
-      "id": "af8c6e15fcf39192",
-      "name": "海南卫视",
-      "group": "卫视",
-      "status": "failed",
-      "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
-      "visual_blocked": false
-    },
-    {
-      "id": "edbae6bb490301ea",
-      "name": "广东少儿",
-      "group": "地方",
-      "status": "failed",
-      "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
-      "visual_blocked": false
-    },
-    {
-      "id": "28037e926a0cafab",
-      "name": "海南卫视",
-      "group": "卫视",
-      "status": "failed",
-      "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
-      "visual_blocked": false
-    },
-    {
-      "id": "300b911962d03115",
-      "name": "深圳电视剧",
-      "group": "地方",
-      "status": "blocked",
-      "reason": "云端遇到授权、地区限制或限流；不扣健康分",
-      "visual_blocked": false
-    },
-    {
-      "id": "30624c63b7dc5a13",
+      "id": "e014e9cb5a1fd45e",
       "name": "广东珠江",
       "group": "地方",
       "status": "failed",
@@ -66,26 +27,57 @@
       "visual_blocked": false
     },
     {
-      "id": "b99880486718ea9a",
-      "name": "内蒙古卫视",
-      "group": "卫视",
-      "status": "decoded",
-      "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告",
-      "visual_status": "unknown",
-      "visual_blocked": false,
-      "frame_count": 2
+      "id": "e187f9b0d499d31a",
+      "name": "广东新闻",
+      "group": "地方",
+      "status": "failed",
+      "reason": "云端 16 秒内未完成采样，需家庭网络复核",
+      "visual_blocked": false
     },
     {
-      "id": "b9dac85bce6a8e08",
-      "name": "广东卫视",
+      "id": "f1f99c31c9bd23bc",
+      "name": "广东新闻",
+      "group": "地方",
+      "status": "decoded",
+      "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告",
+      "visual_status": "unsupported",
+      "visual_blocked": false
+    },
+    {
+      "id": "0daaae523ad8cd73",
+      "name": "CCTV-16 4K",
+      "group": "央视",
+      "status": "failed",
+      "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
+      "visual_blocked": false
+    },
+    {
+      "id": "12a5d177f70fab51",
+      "name": "广东少儿",
+      "group": "地方",
+      "status": "failed",
+      "reason": "云端 16 秒内未完成采样，需家庭网络复核",
+      "visual_blocked": false
+    },
+    {
+      "id": "1548c5a2bd3b73fb",
+      "name": "广东珠江",
+      "group": "地方",
+      "status": "blocked",
+      "reason": "云端遇到授权、地区限制或限流；不扣健康分",
+      "visual_blocked": false
+    },
+    {
+      "id": "54a62c87fd8bbb3e",
+      "name": "河南卫视",
       "group": "卫视",
       "status": "failed",
       "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
       "visual_blocked": false
     },
     {
-      "id": "b9db36530f3e980e",
-      "name": "湖北卫视",
+      "id": "554c605a262fc202",
+      "name": "东方卫视",
       "group": "卫视",
       "status": "decoded",
       "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告",
@@ -94,8 +86,8 @@
       "frame_count": 2
     },
     {
-      "id": "bb19ad79fb256451",
-      "name": "CCTV-12",
+      "id": "5c6972a0940cf814",
+      "name": "CCTV-16",
       "group": "央视",
       "status": "decoded",
       "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告",
@@ -104,16 +96,26 @@
       "frame_count": 2
     },
     {
-      "id": "4432134a12b50b22",
-      "name": "中华小当家",
+      "id": "70ac235c788b6b61",
+      "name": "CCTV-7",
+      "group": "央视",
+      "status": "decoded",
+      "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告",
+      "visual_status": "unknown",
+      "visual_blocked": false,
+      "frame_count": 2
+    },
+    {
+      "id": "c995cd1e7c8535aa",
+      "name": "武汉二台电视剧",
       "group": "其他",
       "status": "failed",
       "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
       "visual_blocked": false
     },
     {
-      "id": "4434f866c8bc0f15",
-      "name": "风云音乐",
+      "id": "c9c9068e97dd4e15",
+      "name": "绍兴文化影院",
       "group": "其他",
       "status": "failed",
       "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
@@ -124,9 +126,9 @@
   "promoted_decoded": 3,
   "promoted_ipv6_unverified": 0,
   "promoted_ids": [
-    "b99880486718ea9a",
-    "b9db36530f3e980e",
-    "bb19ad79fb256451"
+    "554c605a262fc202",
+    "5c6972a0940cf814",
+    "70ac235c788b6b61"
   ],
   "visual_mismatch_blocked": 0
 }

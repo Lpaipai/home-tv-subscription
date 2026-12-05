@@ -1,8 +1,8 @@
 {
-  "checked_at": "2026-12-04T11:11:31+00:00",
+  "checked_at": "2026-12-05T03:46:55+00:00",
   "mode": "daily_movie_targeted",
   "environment": "GitHub 标准 Linux 云端",
-  "catalog_entries": 371,
+  "catalog_entries": 372,
   "sampled": 12,
   "attempts": 14,
   "counts": {
@@ -12,22 +12,22 @@
   "family_channels_tested": [],
   "candidate_channels_tested": [
     "CCTV-6 电影",
-    "CHC电影",
-    "Cinemax Latin America",
-    "电影高分动作",
-    "疯狂电影人2带你解锁无厘头拍戏",
-    "百年影视馆",
-    "看电影了没V",
-    "短剧电影院",
-    "碟中谍系列电影",
-    "科幻电影",
-    "粤语喜剧电影",
-    "粤语电影丶"
+    "电影贺岁",
+    "粤语电影放映厅",
+    "精彩动作电影",
+    "精彩动作电影享不停",
+    "经典黑帮电影",
+    "维立方电影",
+    "罪犯电影",
+    "老王的夜电影院",
+    "老电影故事",
+    "胶片看电影",
+    "腹黑电影"
   ],
   "boundary": "视频与音频分别进行短时解码；不识别电影片名或节目身份，不证明家庭网络可用、版权许可或长期稳定。",
   "results": [
     {
-      "id": "05a1537e868c7e21",
+      "id": "223de8c61352ea5d",
       "name": "CCTV-6 电影",
       "group": "央视",
       "video_status": "decoded",
@@ -36,28 +36,8 @@
       "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
     },
     {
-      "id": "0568e8cdaa273224",
-      "name": "CHC电影",
-      "group": "地方",
-      "video_status": "failed",
-      "audio_status": "not_checked",
-      "status": "failed",
-      "reason": "视频未通过：云端 16 秒内未完成采样，需家庭网络复核",
-      "attempts": 2,
-      "initial_status": "failed"
-    },
-    {
-      "id": "562ef380003e0da0",
-      "name": "Cinemax Latin America",
-      "group": "美国",
-      "video_status": "decoded",
-      "audio_status": "decoded",
-      "status": "decoded",
-      "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
-    },
-    {
-      "id": "aa1fce39b979bc0e",
-      "name": "电影高分动作",
+      "id": "587bf0343d1343bd",
+      "name": "电影贺岁",
       "group": "地方",
       "video_status": "decoded",
       "audio_status": "decoded",
@@ -65,8 +45,8 @@
       "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
     },
     {
-      "id": "ee85b1bb962f0592",
-      "name": "疯狂电影人2带你解锁无厘头拍戏",
+      "id": "dc67f6b653da650a",
+      "name": "粤语电影放映厅",
       "group": "综合影院",
       "video_status": "decoded",
       "audio_status": "decoded",
@@ -74,18 +54,18 @@
       "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
     },
     {
-      "id": "dc17976d0ef4ab56",
-      "name": "百年影视馆",
-      "group": "一起看",
+      "id": "afa15e91ae9ab769",
+      "name": "精彩动作电影",
+      "group": "类型精选",
       "video_status": "decoded",
       "audio_status": "decoded",
       "status": "decoded",
       "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
     },
     {
-      "id": "d730eb8e86b93306",
-      "name": "看电影了没V",
-      "group": "综合影院",
+      "id": "474c733126e7c81f",
+      "name": "精彩动作电影享不停",
+      "group": "类型精选",
       "video_status": "decoded",
       "audio_status": "decoded",
       "status": "decoded",
@@ -94,26 +74,8 @@
       "initial_status": "failed"
     },
     {
-      "id": "1b5fd7bd9cbcd84c",
-      "name": "短剧电影院",
-      "group": "综合影院",
-      "video_status": "decoded",
-      "audio_status": "decoded",
-      "status": "decoded",
-      "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
-    },
-    {
-      "id": "7e4c7d2581e8c57c",
-      "name": "碟中谍系列电影",
-      "group": "综合影院",
-      "video_status": "decoded",
-      "audio_status": "decoded",
-      "status": "decoded",
-      "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
-    },
-    {
-      "id": "9e6cdeb2d3d4e014",
-      "name": "科幻电影",
+      "id": "ced326b101a7cab5",
+      "name": "经典黑帮电影",
       "group": "类型精选",
       "video_status": "decoded",
       "audio_status": "decoded",
@@ -121,17 +83,55 @@
       "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
     },
     {
-      "id": "8844680759f10363",
-      "name": "粤语喜剧电影",
-      "group": "类型精选",
+      "id": "ad2df9616637fc00",
+      "name": "维立方电影",
+      "group": "综合影院",
       "video_status": "decoded",
       "audio_status": "decoded",
       "status": "decoded",
       "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
     },
     {
-      "id": "600e0db9f18b5122",
-      "name": "粤语电影丶",
+      "id": "a3d0688b851ac65c",
+      "name": "罪犯电影",
+      "group": "地方",
+      "video_status": "decoded",
+      "audio_status": "decoded",
+      "status": "decoded",
+      "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
+    },
+    {
+      "id": "ac3b27693f63cc8e",
+      "name": "老王的夜电影院",
+      "group": "综合影院",
+      "video_status": "failed",
+      "audio_status": "not_checked",
+      "status": "failed",
+      "reason": "视频未通过：云端未完成至少 3 帧解码，需家庭网络复核",
+      "attempts": 2,
+      "initial_status": "failed"
+    },
+    {
+      "id": "ea111a9714fad182",
+      "name": "老电影故事",
+      "group": "综合影院",
+      "video_status": "decoded",
+      "audio_status": "decoded",
+      "status": "decoded",
+      "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
+    },
+    {
+      "id": "a5970317ae4cda74",
+      "name": "胶片看电影",
+      "group": "综合影院",
+      "video_status": "decoded",
+      "audio_status": "decoded",
+      "status": "decoded",
+      "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
+    },
+    {
+      "id": "e6e28aef0d59c32e",
+      "name": "腹黑电影",
       "group": "综合影院",
       "video_status": "decoded",
       "audio_status": "decoded",
