@@ -1,16 +1,15 @@
 {
-  "checked_at": "2026-12-05T03:46:13+00:00",
+  "checked_at": "2026-12-06T03:24:59+00:00",
   "mode": "candidate_decode_then_publish",
   "sampled": 12,
   "attempts": 16,
   "counts": {
-    "failed": 7,
-    "decoded": 4,
-    "blocked": 1
+    "failed": 8,
+    "blocked": 1,
+    "decoded": 3
   },
   "visual_checked": 3,
   "visual_counts": {
-    "unsupported": 1,
     "unknown": 3
   },
   "visual_holds_total": 0,
@@ -19,32 +18,15 @@
   "rule": "启用的候选本次最终解码通过后自动加入原订阅；排除名单优先；未核对节目身份，错台由用户反馈后排除。",
   "results": [
     {
-      "id": "e014e9cb5a1fd45e",
-      "name": "广东珠江",
-      "group": "地方",
+      "id": "5acdc253b4512d2b",
+      "name": "海南卫视",
+      "group": "卫视",
       "status": "failed",
       "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
       "visual_blocked": false
     },
     {
-      "id": "e187f9b0d499d31a",
-      "name": "广东新闻",
-      "group": "地方",
-      "status": "failed",
-      "reason": "云端 16 秒内未完成采样，需家庭网络复核",
-      "visual_blocked": false
-    },
-    {
-      "id": "f1f99c31c9bd23bc",
-      "name": "广东新闻",
-      "group": "地方",
-      "status": "decoded",
-      "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告",
-      "visual_status": "unsupported",
-      "visual_blocked": false
-    },
-    {
-      "id": "0daaae523ad8cd73",
+      "id": "e3fdb60dab45a95b",
       "name": "CCTV-16 4K",
       "group": "央视",
       "status": "failed",
@@ -52,15 +34,15 @@
       "visual_blocked": false
     },
     {
-      "id": "12a5d177f70fab51",
-      "name": "广东少儿",
+      "id": "1b1946c73250837b",
+      "name": "广东珠江",
       "group": "地方",
       "status": "failed",
-      "reason": "云端 16 秒内未完成采样，需家庭网络复核",
+      "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
       "visual_blocked": false
     },
     {
-      "id": "1548c5a2bd3b73fb",
+      "id": "1bc4ce53cbd70dd0",
       "name": "广东珠江",
       "group": "地方",
       "status": "blocked",
@@ -68,16 +50,24 @@
       "visual_blocked": false
     },
     {
-      "id": "54a62c87fd8bbb3e",
-      "name": "河南卫视",
+      "id": "5ef6ca5f4a2e66f9",
+      "name": "大湾区卫视",
       "group": "卫视",
       "status": "failed",
       "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
       "visual_blocked": false
     },
     {
-      "id": "554c605a262fc202",
-      "name": "东方卫视",
+      "id": "5f29836261bd7ca7",
+      "name": "大湾区卫视",
+      "group": "卫视",
+      "status": "failed",
+      "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
+      "visual_blocked": false
+    },
+    {
+      "id": "29bbb907d576f879",
+      "name": "湖南卫视",
       "group": "卫视",
       "status": "decoded",
       "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告",
@@ -86,8 +76,18 @@
       "frame_count": 2
     },
     {
-      "id": "5c6972a0940cf814",
-      "name": "CCTV-16",
+      "id": "2a50d61d776b4b19",
+      "name": "安徽卫视",
+      "group": "卫视",
+      "status": "decoded",
+      "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告",
+      "visual_status": "unknown",
+      "visual_blocked": false,
+      "frame_count": 2
+    },
+    {
+      "id": "2b6287e0d1402833",
+      "name": "CCTV-15",
       "group": "央视",
       "status": "decoded",
       "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告",
@@ -96,26 +96,24 @@
       "frame_count": 2
     },
     {
-      "id": "70ac235c788b6b61",
-      "name": "CCTV-7",
-      "group": "央视",
-      "status": "decoded",
-      "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告",
-      "visual_status": "unknown",
-      "visual_blocked": false,
-      "frame_count": 2
+      "id": "2c366f4c71c9feec",
+      "name": "青海卫视",
+      "group": "卫视",
+      "status": "failed",
+      "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
+      "visual_blocked": false
     },
     {
-      "id": "c995cd1e7c8535aa",
-      "name": "武汉二台电视剧",
+      "id": "59a7b32fe3238ce0",
+      "name": "旺苍新闻综合",
       "group": "其他",
       "status": "failed",
       "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
       "visual_blocked": false
     },
     {
-      "id": "c9c9068e97dd4e15",
-      "name": "绍兴文化影院",
+      "id": "59e166351edb3e86",
+      "name": "上海第一财经",
       "group": "其他",
       "status": "failed",
       "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
@@ -126,9 +124,9 @@
   "promoted_decoded": 3,
   "promoted_ipv6_unverified": 0,
   "promoted_ids": [
-    "554c605a262fc202",
-    "5c6972a0940cf814",
-    "70ac235c788b6b61"
+    "29bbb907d576f879",
+    "2a50d61d776b4b19",
+    "2b6287e0d1402833"
   ],
   "visual_mismatch_blocked": 0
 }

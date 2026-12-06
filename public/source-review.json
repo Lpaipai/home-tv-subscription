@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-05T11:43:58+08:00",
+  "fetched_at": "2026-12-06T11:23:23+08:00",
   "mode": "discovery_before_decode",
   "disclaimer": "未测候选仅公开指纹；启用自动收录的地址解码通过后加入原订阅，不代表节目身份已核对。",
   "source_summaries": [
@@ -85,8 +85,8 @@
     },
     {
       "id": "jiandantv-platforms",
-      "items": 3073,
-      "cached": true,
+      "items": 2340,
+      "cached": false,
       "rights": "unverified",
       "mode": "decode_then_publish",
       "homepage": "https://github.com/jiandantv/IPTV2026"
@@ -94,9 +94,9 @@
   ],
   "failures": [],
   "total_unique": 1790,
-  "not_in_main": 1402,
+  "not_in_main": 1379,
   "ipv6_literal": 115,
-  "priority_unlisted": 313,
+  "priority_unlisted": 308,
   "preview": [
     {
       "line_id": "47e4e9fbd5f8b767",
@@ -1136,6 +1136,17 @@
       ]
     },
     {
+      "line_id": "fac12c2fbbc6dcdc",
+      "name": "CCTV-1",
+      "network": "ipv4_literal",
+      "already_in_main": false,
+      "priority": "domestic_channel_candidate",
+      "review": "pending_video_decode_content_unverified",
+      "sources": [
+        "guovin-gd"
+      ]
+    },
+    {
       "line_id": "9a37502e282ca893",
       "name": "CCTV-1 综合",
       "network": "hostname_unresolved",
@@ -1334,6 +1345,17 @@
       ]
     },
     {
+      "line_id": "6d4194986c96ef0c",
+      "name": "CCTV-14",
+      "network": "ipv4_literal",
+      "already_in_main": false,
+      "priority": "domestic_channel_candidate",
+      "review": "pending_video_decode_content_unverified",
+      "sources": [
+        "guovin-gd"
+      ]
+    },
+    {
       "line_id": "80f74d3d5dc105c5",
       "name": "CCTV-14 少儿",
       "network": "ipv4_literal",
@@ -1422,17 +1444,6 @@
       ]
     },
     {
-      "line_id": "5c6972a0940cf814",
-      "name": "CCTV-16",
-      "network": "ipv4_literal",
-      "already_in_main": false,
-      "priority": "domestic_channel_candidate",
-      "review": "pending_video_decode_content_unverified",
-      "sources": [
-        "guovin-gd"
-      ]
-    },
-    {
       "line_id": "8720da57dd9d868c",
       "name": "CCTV-16",
       "network": "ipv4_literal",
@@ -1474,6 +1485,17 @@
       "review": "pending_video_decode_content_unverified",
       "sources": [
         "fanmingming-index"
+      ]
+    },
+    {
+      "line_id": "6b39b1492500554f",
+      "name": "CCTV-17",
+      "network": "hostname_unresolved",
+      "already_in_main": false,
+      "priority": "domestic_channel_candidate",
+      "review": "pending_video_decode_content_unverified",
+      "sources": [
+        "guovin-gd"
       ]
     },
     {
@@ -1796,17 +1818,6 @@
       ]
     },
     {
-      "line_id": "70ac235c788b6b61",
-      "name": "CCTV-7",
-      "network": "ipv4_literal",
-      "already_in_main": false,
-      "priority": "domestic_channel_candidate",
-      "review": "pending_video_decode_content_unverified",
-      "sources": [
-        "guovin-gd"
-      ]
-    },
-    {
       "line_id": "cb5054c28e162cd3",
       "name": "CCTV-7",
       "network": "ipv4_literal",
@@ -1843,17 +1854,6 @@
       "line_id": "37704c682b0e4d9d",
       "name": "CCTV-8",
       "network": "hostname_unresolved",
-      "already_in_main": false,
-      "priority": "domestic_channel_candidate",
-      "review": "pending_video_decode_content_unverified",
-      "sources": [
-        "guovin-gd"
-      ]
-    },
-    {
-      "line_id": "9d53280dd787219c",
-      "name": "CCTV-8",
-      "network": "ipv4_literal",
       "already_in_main": false,
       "priority": "domestic_channel_candidate",
       "review": "pending_video_decode_content_unverified",
