@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-06T03:25:40+00:00",
+  "checked_at": "2026-12-07T03:44:58+00:00",
   "policy": {
     "recheck_days": 7,
     "suspend_days": 14,
@@ -12,66 +12,66 @@
   "sampled": 8,
   "attempts": 10,
   "counts": {
-    "decoded": 5,
-    "failed": 3
+    "decoded": 6,
+    "failed": 2
   },
   "state_changes": {
-    "active": 5,
-    "suspended": 3
+    "active": 6,
+    "suspended": 2
   },
-  "suspended_total": 8,
+  "suspended_total": 9,
   "rule": "两不同日期失败、距最近成功超过14天才停用；未抽到的源不因过期直接删除；受限或跳过不计失败；停用源可自动恢复。",
   "results": [
     {
-      "id": "3262c30151b5d185",
-      "name": "辽宁卫视",
+      "id": "48da91e70714ecc0",
+      "name": "广东珠江",
       "status": "decoded",
       "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
     },
     {
-      "id": "11e5a3da543b91dc",
-      "name": "辽宁卫视",
+      "id": "a6e6e9829ec77c74",
+      "name": "四川卫视",
       "status": "decoded",
       "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
     },
     {
-      "id": "155a48f6fc2a839c",
-      "name": "宁夏卫视",
+      "id": "b1e3a6326442e0b7",
+      "name": "江西卫视",
       "status": "decoded",
       "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
     },
     {
-      "id": "24796150bcbc6611",
-      "name": "名山综合",
+      "id": "ff57dc956209c7d5",
+      "name": "新疆卫视",
       "status": "decoded",
       "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
     },
     {
-      "id": "2fecc4a11b14e089",
-      "name": "广东影视",
+      "id": "7d9e1b83f25adf12",
+      "name": "广东珠江",
       "status": "failed",
       "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
       "attempts": 2
     },
     {
-      "id": "e53e706808fdd4dd",
-      "name": "天龙八部",
-      "status": "failed",
-      "reason": "云端 16 秒内未完成采样，需家庭网络复核",
-      "attempts": 2
-    },
-    {
-      "id": "f1f99c31c9bd23bc",
-      "name": "广东新闻",
-      "status": "failed",
-      "reason": "云端 16 秒内未完成采样，需家庭网络复核"
-    },
-    {
-      "id": "350465a87984daec",
-      "name": "亚洲新闻",
+      "id": "40d5c94f6a4de7e4",
+      "name": "河南卫视",
       "status": "decoded",
       "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
+    },
+    {
+      "id": "457ecd67815bf4e4",
+      "name": "山西卫视",
+      "status": "decoded",
+      "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
+    },
+    {
+      "id": "20c8dd9d42ddef98",
+      "name": "大湾区卫视",
+      "status": "failed",
+      "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
+      "attempts": 2
     }
   ],
-  "renewed_by_formal_checks": 0
+  "renewed_by_formal_checks": 3
 }
