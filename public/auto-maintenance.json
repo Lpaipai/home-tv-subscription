@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-07T03:44:58+00:00",
+  "checked_at": "2026-12-08T07:50:22+00:00",
   "policy": {
     "recheck_days": 7,
     "suspend_days": 14,
@@ -10,68 +10,64 @@
     "selection": "live_and_suspended_split_budget_oldest_attempt_first"
   },
   "sampled": 8,
-  "attempts": 10,
+  "attempts": 8,
   "counts": {
-    "decoded": 6,
-    "failed": 2
+    "decoded": 8
   },
   "state_changes": {
-    "active": 6,
-    "suspended": 2
+    "active": 8
   },
   "suspended_total": 9,
   "rule": "两不同日期失败、距最近成功超过14天才停用；未抽到的源不因过期直接删除；受限或跳过不计失败；停用源可自动恢复。",
   "results": [
     {
-      "id": "48da91e70714ecc0",
-      "name": "广东珠江",
-      "status": "decoded",
-      "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
-    },
-    {
-      "id": "a6e6e9829ec77c74",
-      "name": "四川卫视",
-      "status": "decoded",
-      "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
-    },
-    {
-      "id": "b1e3a6326442e0b7",
-      "name": "江西卫视",
-      "status": "decoded",
-      "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
-    },
-    {
-      "id": "ff57dc956209c7d5",
-      "name": "新疆卫视",
-      "status": "decoded",
-      "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
-    },
-    {
-      "id": "7d9e1b83f25adf12",
-      "name": "广东珠江",
-      "status": "failed",
-      "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
-      "attempts": 2
-    },
-    {
-      "id": "40d5c94f6a4de7e4",
+      "id": "1ca24df0c9c27b22",
       "name": "河南卫视",
       "status": "decoded",
       "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
     },
     {
-      "id": "457ecd67815bf4e4",
-      "name": "山西卫视",
+      "id": "6fafbffae5196d23",
+      "name": "萧山生活",
       "status": "decoded",
       "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
     },
     {
-      "id": "20c8dd9d42ddef98",
-      "name": "大湾区卫视",
-      "status": "failed",
-      "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
-      "attempts": 2
+      "id": "ab951ff508eee1c0",
+      "name": "浙江卫视",
+      "status": "decoded",
+      "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
+    },
+    {
+      "id": "dac15e492f1d34d5",
+      "name": "CCTV-7",
+      "status": "decoded",
+      "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
+    },
+    {
+      "id": "2f332ca77f11e313",
+      "name": "深圳卫视",
+      "status": "decoded",
+      "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
+    },
+    {
+      "id": "350834cd033ed76a",
+      "name": "CCTV-3",
+      "status": "decoded",
+      "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
+    },
+    {
+      "id": "1d2b6e45373a5133",
+      "name": "浙江卫视",
+      "status": "decoded",
+      "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
+    },
+    {
+      "id": "1ee513c8eaf645ab",
+      "name": "江西卫视",
+      "status": "decoded",
+      "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
     }
   ],
-  "renewed_by_formal_checks": 3
+  "renewed_by_formal_checks": 1
 }

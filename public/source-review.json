@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-07T11:42:26+08:00",
+  "fetched_at": "2026-12-08T15:48:26+08:00",
   "mode": "discovery_before_decode",
   "disclaimer": "未测候选仅公开指纹；启用自动收录的地址解码通过后加入原订阅，不代表节目身份已核对。",
   "source_summaries": [
@@ -85,7 +85,7 @@
     },
     {
       "id": "jiandantv-platforms",
-      "items": 2819,
+      "items": 2548,
       "cached": false,
       "rights": "unverified",
       "mode": "decode_then_publish",
@@ -94,9 +94,9 @@
   ],
   "failures": [],
   "total_unique": 1790,
-  "not_in_main": 1374,
+  "not_in_main": 1390,
   "ipv6_literal": 115,
-  "priority_unlisted": 305,
+  "priority_unlisted": 306,
   "preview": [
     {
       "line_id": "47e4e9fbd5f8b767",
@@ -451,6 +451,17 @@
       "review": "pending_video_decode_content_unverified",
       "sources": [
         "fanmingming-index"
+      ]
+    },
+    {
+      "line_id": "20c8dd9d42ddef98",
+      "name": "大湾区卫视",
+      "network": "ipv4_literal",
+      "already_in_main": false,
+      "priority": "target_missing_channel",
+      "review": "pending_video_decode_content_unverified",
+      "sources": [
+        "htv-guangdong-yuhong"
       ]
     },
     {
@@ -1477,6 +1488,17 @@
       ]
     },
     {
+      "line_id": "a3ff49295f7909f6",
+      "name": "CCTV-17",
+      "network": "hostname_unresolved",
+      "already_in_main": false,
+      "priority": "domestic_channel_candidate",
+      "review": "pending_video_decode_content_unverified",
+      "sources": [
+        "guovin-gd"
+      ]
+    },
+    {
       "line_id": "9c3c46cc3f29fd9b",
       "name": "CCTV-17 农业农村",
       "network": "ipv4_literal",
@@ -1837,28 +1859,6 @@
       "review": "pending_video_decode_content_unverified",
       "sources": [
         "guovin-gd"
-      ]
-    },
-    {
-      "line_id": "9d53280dd787219c",
-      "name": "CCTV-8",
-      "network": "ipv4_literal",
-      "already_in_main": false,
-      "priority": "domestic_channel_candidate",
-      "review": "pending_video_decode_content_unverified",
-      "sources": [
-        "guovin-gd"
-      ]
-    },
-    {
-      "line_id": "0c350bfb812a51eb",
-      "name": "CCTV-8 电视剧",
-      "network": "hostname_unresolved",
-      "already_in_main": false,
-      "priority": "domestic_channel_candidate",
-      "review": "pending_video_decode_content_unverified",
-      "sources": [
-        "fanmingming-index"
       ]
     }
   ]

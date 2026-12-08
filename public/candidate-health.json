@@ -1,48 +1,32 @@
 {
-  "checked_at": "2026-12-07T03:43:59+00:00",
+  "checked_at": "2026-12-08T07:49:26+00:00",
   "mode": "candidate_decode_then_publish",
   "sampled": 12,
   "attempts": 16,
   "counts": {
-    "failed": 9,
-    "blocked": 1,
-    "decoded": 2
+    "failed": 8,
+    "decoded": 4
   },
   "visual_checked": 2,
   "visual_counts": {
-    "unknown": 2
+    "unknown": 2,
+    "unsupported": 2
   },
   "visual_holds_total": 0,
   "visual_note": "每轮最多3条候选做 OCR；疑似错台跨轮拦截，直到重新识别匹配。未知或未测不能解除旧拦截；截图不上传。",
-  "eligible_for_auto_publish": 2,
+  "eligible_for_auto_publish": 4,
   "rule": "启用的候选本次最终解码通过后自动加入原订阅；排除名单优先；未核对节目身份，错台由用户反馈后排除。",
   "results": [
     {
-      "id": "d8e6de3e8f7776a7",
-      "name": "广东民生",
-      "group": "地方",
-      "status": "failed",
-      "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
-      "visual_blocked": false
-    },
-    {
-      "id": "e5012f7f93604189",
-      "name": "深圳少儿",
-      "group": "地方",
-      "status": "failed",
-      "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
-      "visual_blocked": false
-    },
-    {
-      "id": "55680f2607f01869",
-      "name": "宁夏卫视",
+      "id": "20c8dd9d42ddef98",
+      "name": "大湾区卫视",
       "group": "卫视",
-      "status": "blocked",
-      "reason": "云端遇到授权、地区限制或限流；不扣健康分",
+      "status": "failed",
+      "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
       "visual_blocked": false
     },
     {
-      "id": "66462c9fe3ce66da",
+      "id": "940575f2e20ee64d",
       "name": "深圳都市",
       "group": "地方",
       "status": "failed",
@@ -50,24 +34,67 @@
       "visual_blocked": false
     },
     {
-      "id": "67187b5449a54c85",
-      "name": "深圳都市",
+      "id": "e64f2f6f1c4eb043",
+      "name": "云南卫视",
+      "group": "卫视",
+      "status": "failed",
+      "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
+      "visual_blocked": false
+    },
+    {
+      "id": "942d05bf0133ae66",
+      "name": "深圳电视剧",
       "group": "地方",
       "status": "failed",
       "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
       "visual_blocked": false
     },
     {
-      "id": "8fe973236723dc45",
-      "name": "广东民生",
+      "id": "9666c98af7cc19cf",
+      "name": "海南卫视",
+      "group": "卫视",
+      "status": "failed",
+      "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
+      "visual_blocked": false
+    },
+    {
+      "id": "982ad274ecbd53db",
+      "name": "广东珠江",
       "group": "地方",
       "status": "failed",
       "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
       "visual_blocked": false
     },
     {
-      "id": "f776fa408fc282a7",
-      "name": "陕西卫视",
+      "id": "20ddaf29c3fb7e58",
+      "name": "CCTV-8",
+      "group": "央视",
+      "status": "decoded",
+      "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告",
+      "visual_status": "unknown",
+      "visual_blocked": false,
+      "frame_count": 2
+    },
+    {
+      "id": "2103de2865513e8f",
+      "name": "湖北卫视",
+      "group": "卫视",
+      "status": "failed",
+      "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
+      "visual_blocked": false
+    },
+    {
+      "id": "2f31fe292ce6ab10",
+      "name": "三沙卫视",
+      "group": "卫视",
+      "status": "decoded",
+      "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告",
+      "visual_status": "unsupported",
+      "visual_blocked": false
+    },
+    {
+      "id": "365c146a39c4634d",
+      "name": "东方卫视",
       "group": "卫视",
       "status": "decoded",
       "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告",
@@ -76,54 +103,31 @@
       "frame_count": 2
     },
     {
-      "id": "f7aab0aea0b0c5d0",
-      "name": "湖南卫视",
-      "group": "卫视",
-      "status": "failed",
-      "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
-      "visual_blocked": false
-    },
-    {
-      "id": "f7d32d24fb9df136",
-      "name": "重庆卫视",
-      "group": "卫视",
-      "status": "decoded",
-      "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告",
-      "visual_status": "unknown",
-      "visual_blocked": false,
-      "frame_count": 2
-    },
-    {
-      "id": "fa47a46d7576b201",
-      "name": "安多卫视",
-      "group": "卫视",
-      "status": "failed",
-      "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
-      "visual_blocked": false
-    },
-    {
-      "id": "6631da97088b20bc",
-      "name": "淮安新闻综合",
+      "id": "13a41cfebde0c4e5",
+      "name": "天元围棋",
       "group": "其他",
-      "status": "failed",
-      "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
+      "status": "decoded",
+      "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告",
+      "visual_status": "unsupported",
       "visual_blocked": false
     },
     {
-      "id": "663825e10f434127",
-      "name": "纪实人文",
+      "id": "13b61250b34df6c1",
+      "name": "汕头经济",
       "group": "其他",
       "status": "failed",
       "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
       "visual_blocked": false
     }
   ],
-  "promoted": 2,
-  "promoted_decoded": 2,
+  "promoted": 4,
+  "promoted_decoded": 4,
   "promoted_ipv6_unverified": 0,
   "promoted_ids": [
-    "f776fa408fc282a7",
-    "f7d32d24fb9df136"
+    "20ddaf29c3fb7e58",
+    "2f31fe292ce6ab10",
+    "365c146a39c4634d",
+    "13a41cfebde0c4e5"
   ],
   "visual_mismatch_blocked": 0
 }

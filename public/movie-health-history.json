@@ -387,30 +387,40 @@
       "checked_at": "2026-12-07T03:44:20+00:00"
     },
     "7dce65c3a6f97dbb": {
-      "score": 35.0,
-      "failures": 1,
+      "score": 24.5,
+      "failures": 2,
       "observations": [
         {
           "at": "2026-11-05T02:39:18+00:00",
           "status": "failed",
           "attempts": 1
+        },
+        {
+          "at": "2026-12-08T07:49:44+00:00",
+          "status": "failed",
+          "attempts": 2
         }
       ],
       "status": "failed",
-      "checked_at": "2026-11-05T02:39:18+00:00"
+      "checked_at": "2026-12-08T07:49:44+00:00"
     },
     "866d73ecb7cabbbf": {
-      "score": 35.0,
-      "failures": 1,
+      "score": 24.5,
+      "failures": 2,
       "observations": [
         {
           "at": "2026-11-05T02:39:18+00:00",
           "status": "failed",
           "attempts": 1
+        },
+        {
+          "at": "2026-12-08T07:49:44+00:00",
+          "status": "failed",
+          "attempts": 2
         }
       ],
       "status": "failed",
-      "checked_at": "2026-11-05T02:39:18+00:00"
+      "checked_at": "2026-12-08T07:49:44+00:00"
     },
     "f76d0dc7939d8e4e": {
       "score": 54.5,
@@ -449,43 +459,58 @@
       "checked_at": "2026-12-07T03:44:20+00:00"
     },
     "c04db8d19eb4605b": {
-      "score": 35.0,
-      "failures": 1,
+      "score": 24.5,
+      "failures": 2,
       "observations": [
         {
           "at": "2026-11-05T15:14:54+00:00",
           "status": "failed",
           "attempts": 2
+        },
+        {
+          "at": "2026-12-08T07:49:44+00:00",
+          "status": "failed",
+          "attempts": 2
         }
       ],
       "status": "failed",
-      "checked_at": "2026-11-05T15:14:54+00:00"
+      "checked_at": "2026-12-08T07:49:44+00:00"
     },
     "beb6dc3ea9fbd158": {
-      "score": 35.0,
-      "failures": 1,
+      "score": 24.5,
+      "failures": 2,
       "observations": [
         {
           "at": "2026-11-05T15:14:54+00:00",
           "status": "failed",
           "attempts": 2
+        },
+        {
+          "at": "2026-12-08T07:49:44+00:00",
+          "status": "failed",
+          "attempts": 1
         }
       ],
       "status": "failed",
-      "checked_at": "2026-11-05T15:14:54+00:00"
+      "checked_at": "2026-12-08T07:49:44+00:00"
     },
     "4198afd648017ce3": {
-      "score": 65.0,
+      "score": 75.5,
       "failures": 0,
       "observations": [
         {
           "at": "2026-11-05T15:14:54+00:00",
           "status": "decoded",
           "attempts": 1
+        },
+        {
+          "at": "2026-12-08T07:49:44+00:00",
+          "status": "decoded",
+          "attempts": 1
         }
       ],
       "status": "decoded",
-      "checked_at": "2026-11-05T15:14:54+00:00"
+      "checked_at": "2026-12-08T07:49:44+00:00"
     },
     "925fe8f808ad47f0": {
       "score": 65.0,
@@ -553,30 +578,40 @@
       "checked_at": "2026-12-07T03:44:20+00:00"
     },
     "0af0d85b662ef10f": {
-      "score": 65.0,
+      "score": 75.5,
       "failures": 0,
       "observations": [
         {
           "at": "2026-11-05T15:14:54+00:00",
           "status": "decoded",
           "attempts": 1
+        },
+        {
+          "at": "2026-12-08T07:49:44+00:00",
+          "status": "decoded",
+          "attempts": 1
         }
       ],
       "status": "decoded",
-      "checked_at": "2026-11-05T15:14:54+00:00"
+      "checked_at": "2026-12-08T07:49:44+00:00"
     },
     "d1075cb32598c4bd": {
-      "score": 65.0,
+      "score": 75.5,
       "failures": 0,
       "observations": [
         {
           "at": "2026-11-05T15:14:54+00:00",
           "status": "decoded",
           "attempts": 1
+        },
+        {
+          "at": "2026-12-08T07:49:44+00:00",
+          "status": "decoded",
+          "attempts": 1
         }
       ],
       "status": "decoded",
-      "checked_at": "2026-11-05T15:14:54+00:00"
+      "checked_at": "2026-12-08T07:49:44+00:00"
     },
     "cfd27bfe021bc3c4": {
       "score": 65.0,
@@ -592,56 +627,76 @@
       "checked_at": "2026-11-06T02:40:17+00:00"
     },
     "063d521236de2d3b": {
-      "score": 35.0,
-      "failures": 1,
+      "score": 24.5,
+      "failures": 2,
       "observations": [
         {
           "at": "2026-11-06T02:40:17+00:00",
           "status": "failed",
           "attempts": 2
+        },
+        {
+          "at": "2026-12-08T07:49:44+00:00",
+          "status": "failed",
+          "attempts": 1
         }
       ],
       "status": "failed",
-      "checked_at": "2026-11-06T02:40:17+00:00"
+      "checked_at": "2026-12-08T07:49:44+00:00"
     },
     "b5eebf52df2f85fc": {
-      "score": 65.0,
+      "score": 75.5,
       "failures": 0,
       "observations": [
         {
           "at": "2026-11-06T02:40:17+00:00",
           "status": "decoded",
           "attempts": 1
+        },
+        {
+          "at": "2026-12-08T07:49:44+00:00",
+          "status": "decoded",
+          "attempts": 1
         }
       ],
       "status": "decoded",
-      "checked_at": "2026-11-06T02:40:17+00:00"
+      "checked_at": "2026-12-08T07:49:44+00:00"
     },
     "e759b7301dd9f7aa": {
-      "score": 65.0,
+      "score": 75.5,
       "failures": 0,
       "observations": [
         {
           "at": "2026-11-06T02:40:17+00:00",
           "status": "decoded",
           "attempts": 1
+        },
+        {
+          "at": "2026-12-08T07:49:44+00:00",
+          "status": "decoded",
+          "attempts": 1
         }
       ],
       "status": "decoded",
-      "checked_at": "2026-11-06T02:40:17+00:00"
+      "checked_at": "2026-12-08T07:49:44+00:00"
     },
     "9cf3615a96b6e80d": {
-      "score": 65.0,
+      "score": 75.5,
       "failures": 0,
       "observations": [
         {
           "at": "2026-11-06T02:40:17+00:00",
           "status": "decoded",
           "attempts": 1
+        },
+        {
+          "at": "2026-12-08T07:49:44+00:00",
+          "status": "decoded",
+          "attempts": 1
         }
       ],
       "status": "decoded",
-      "checked_at": "2026-11-06T02:40:17+00:00"
+      "checked_at": "2026-12-08T07:49:44+00:00"
     },
     "765f7a4905b515ee": {
       "score": 65.0,
@@ -5434,7 +5489,20 @@
       ],
       "status": "decoded",
       "checked_at": "2026-12-07T03:44:20+00:00"
+    },
+    "af3a66c917308d74": {
+      "score": 65.0,
+      "failures": 0,
+      "observations": [
+        {
+          "at": "2026-12-08T07:49:44+00:00",
+          "status": "decoded",
+          "attempts": 2
+        }
+      ],
+      "status": "decoded",
+      "checked_at": "2026-12-08T07:49:44+00:00"
     }
   },
-  "updated_at": "2026-12-07T03:44:20+00:00"
+  "updated_at": "2026-12-08T07:49:44+00:00"
 }
