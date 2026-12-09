@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-08T15:50:55+08:00",
+  "generated_at": "2026-12-09T14:57:36+08:00",
   "disclaimer": "试用列表未逐条核对节目；人工画面核对不代表播放许可、家庭网络可用或长期稳定。",
-  "preview_lines": 1159,
+  "preview_lines": 1160,
   "manual_content_checked_lines": 0,
   "missing_channels": [],
   "auto_missing_channels": [
@@ -306,6 +306,19 @@
         "audio_video_output": "passed_short_sample",
         "content_observation": "test_card"
       },
+      "content_status": "pending_manual_review",
+      "rights_status": "not_verified"
+    },
+    {
+      "name": "CCTV-15 音乐",
+      "line_id": "c6ffe8bba63b44bd",
+      "network": "ipv4_literal",
+      "cloud_decoded_recently": true,
+      "selection_mode": "fixed",
+      "line_role": "backup_trial",
+      "source_note": "candidate-guovin-gd",
+      "cloud_checked_at": "2026-11-09T01:51:08+00:00",
+      "device_verification": null,
       "content_status": "pending_manual_review",
       "rights_status": "not_verified"
     },
@@ -626,6 +639,19 @@
       "rights_status": "not_verified"
     },
     {
+      "name": "西藏卫视",
+      "line_id": "75b83efd6eac370c",
+      "network": "ipv4_literal",
+      "cloud_decoded_recently": true,
+      "selection_mode": "fixed",
+      "line_role": "backup_trial",
+      "source_note": "candidate-guovin-gd",
+      "cloud_checked_at": "2026-11-09T01:51:08+00:00",
+      "device_verification": null,
+      "content_status": "pending_manual_review",
+      "rights_status": "not_verified"
+    },
+    {
       "name": "天津卫视",
       "line_id": "abd5a479996765d8",
       "network": "ipv4_literal",
@@ -854,19 +880,6 @@
       "line_role": "same_source_trial",
       "source_note": "APTV 101.35.240.114:88 同源候选",
       "cloud_checked_at": null,
-      "device_verification": null,
-      "content_status": "pending_manual_review",
-      "rights_status": "not_verified"
-    },
-    {
-      "name": "安徽卫视",
-      "line_id": "fc6d8d1275cc4c88",
-      "network": "ipv4_literal",
-      "cloud_decoded_recently": true,
-      "selection_mode": "fixed",
-      "line_role": "backup_trial",
-      "source_note": "candidate-guovin-gd",
-      "cloud_checked_at": "2026-11-05T15:14:17+00:00",
       "device_verification": null,
       "content_status": "pending_manual_review",
       "rights_status": "not_verified"

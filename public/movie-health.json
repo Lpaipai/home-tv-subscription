@@ -1,55 +1,42 @@
 {
-  "checked_at": "2026-12-08T07:49:44+00:00",
+  "checked_at": "2026-12-09T06:56:21+00:00",
   "mode": "daily_movie_targeted",
   "environment": "GitHub 标准 Linux 云端",
-  "catalog_entries": 367,
+  "catalog_entries": 368,
   "sampled": 12,
-  "attempts": 16,
+  "attempts": 15,
   "counts": {
-    "decoded": 7,
-    "failed": 5
+    "decoded": 9,
+    "failed": 3
   },
   "family_channels_tested": [],
   "candidate_channels_tested": [
-    "30A TV Classic Movies",
-    "70s Cinema",
     "ARTFLIX Movie Classics",
-    "BET Cinema",
-    "BET Comedy Movies",
     "CCTV-6 电影",
-    "淘电影",
-    "湖北影视",
+    "CHC动作电影",
+    "CHC家庭影院",
+    "Cinemax (United States) West",
+    "Cinemax Asia Taiwan",
+    "Cinemax Classics",
+    "Cinemax Hits",
+    "Classic Cinema",
     "第一剧场",
-    "经典电影",
     "美亚电影台",
     "黑龙江影视"
   ],
   "boundary": "视频与音频分别进行短时解码；不识别电影片名或节目身份，不证明家庭网络可用、版权许可或长期稳定。",
   "results": [
     {
-      "id": "af3a66c917308d74",
+      "id": "3da831db13b197b7",
       "name": "CCTV-6 电影",
       "group": "央视",
       "video_status": "decoded",
       "audio_status": "decoded",
       "status": "decoded",
-      "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性",
-      "attempts": 2,
-      "initial_status": "failed"
+      "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
     },
     {
-      "id": "7dce65c3a6f97dbb",
-      "name": "经典电影",
-      "group": "其他",
-      "video_status": "failed",
-      "audio_status": "not_checked",
-      "status": "failed",
-      "reason": "视频未通过：云端未完成至少 3 帧解码，需家庭网络复核",
-      "attempts": 2,
-      "initial_status": "failed"
-    },
-    {
-      "id": "866d73ecb7cabbbf",
+      "id": "925fe8f808ad47f0",
       "name": "美亚电影台",
       "group": "香港",
       "video_status": "failed",
@@ -60,8 +47,55 @@
       "initial_status": "failed"
     },
     {
-      "id": "c04db8d19eb4605b",
-      "name": "淘电影",
+      "id": "765f7a4905b515ee",
+      "name": "CHC动作电影",
+      "group": "其他",
+      "video_status": "decoded",
+      "audio_status": "decoded",
+      "status": "decoded",
+      "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
+    },
+    {
+      "id": "3fd85a30a729c410",
+      "name": "CHC家庭影院",
+      "group": "其他",
+      "video_status": "decoded",
+      "audio_status": "decoded",
+      "status": "decoded",
+      "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
+    },
+    {
+      "id": "8f1d0163fe4e2511",
+      "name": "Cinemax (United States) West",
+      "group": "美国",
+      "video_status": "decoded",
+      "audio_status": "decoded",
+      "status": "decoded",
+      "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
+    },
+    {
+      "id": "9068031636d456ad",
+      "name": "Cinemax Asia Taiwan",
+      "group": "台湾",
+      "video_status": "failed",
+      "audio_status": "not_checked",
+      "status": "failed",
+      "reason": "视频未通过：云端未完成至少 3 帧解码，需家庭网络复核",
+      "attempts": 2,
+      "initial_status": "failed"
+    },
+    {
+      "id": "cfd27bfe021bc3c4",
+      "name": "第一剧场",
+      "group": "其他",
+      "video_status": "decoded",
+      "audio_status": "decoded",
+      "status": "decoded",
+      "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
+    },
+    {
+      "id": "d5081faba761d198",
+      "name": "黑龙江影视",
       "group": "其他",
       "video_status": "failed",
       "audio_status": "not_checked",
@@ -71,52 +105,7 @@
       "initial_status": "failed"
     },
     {
-      "id": "beb6dc3ea9fbd158",
-      "name": "湖北影视",
-      "group": "其他",
-      "video_status": "failed",
-      "audio_status": "not_checked",
-      "status": "failed",
-      "reason": "视频未通过：云端未完成至少 3 帧解码，需家庭网络复核"
-    },
-    {
-      "id": "4198afd648017ce3",
-      "name": "第一剧场",
-      "group": "地方",
-      "video_status": "decoded",
-      "audio_status": "decoded",
-      "status": "decoded",
-      "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
-    },
-    {
-      "id": "0af0d85b662ef10f",
-      "name": "30A TV Classic Movies",
-      "group": "美国",
-      "video_status": "decoded",
-      "audio_status": "decoded",
-      "status": "decoded",
-      "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
-    },
-    {
-      "id": "d1075cb32598c4bd",
-      "name": "70s Cinema",
-      "group": "美国",
-      "video_status": "decoded",
-      "audio_status": "decoded",
-      "status": "decoded",
-      "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
-    },
-    {
-      "id": "063d521236de2d3b",
-      "name": "黑龙江影视",
-      "group": "其他",
-      "video_status": "failed",
-      "audio_status": "not_checked",
-      "status": "failed",
-      "reason": "视频未通过：云端未完成至少 3 帧解码，需家庭网络复核"
-    },
-    {
-      "id": "b5eebf52df2f85fc",
+      "id": "df56cf00c24f6e82",
       "name": "ARTFLIX Movie Classics",
       "group": "美国",
       "video_status": "decoded",
@@ -125,8 +114,8 @@
       "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
     },
     {
-      "id": "e759b7301dd9f7aa",
-      "name": "BET Cinema",
+      "id": "14eec296de0eef00",
+      "name": "Cinemax Classics",
       "group": "美国",
       "video_status": "decoded",
       "audio_status": "decoded",
@@ -134,8 +123,17 @@
       "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
     },
     {
-      "id": "9cf3615a96b6e80d",
-      "name": "BET Comedy Movies",
+      "id": "01e22060d07b3ae3",
+      "name": "Cinemax Hits",
+      "group": "美国",
+      "video_status": "decoded",
+      "audio_status": "decoded",
+      "status": "decoded",
+      "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
+    },
+    {
+      "id": "8a3e67bdcca969af",
+      "name": "Classic Cinema",
       "group": "美国",
       "video_status": "decoded",
       "audio_status": "decoded",
