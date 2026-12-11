@@ -1,8 +1,8 @@
 {
-  "checked_at": "2026-12-10T10:38:03+00:00",
+  "checked_at": "2026-12-11T11:41:42+00:00",
   "mode": "daily_movie_targeted",
   "environment": "GitHub 标准 Linux 云端",
-  "catalog_entries": 371,
+  "catalog_entries": 375,
   "sampled": 12,
   "attempts": 13,
   "counts": {
@@ -14,20 +14,20 @@
     "CCTV-6 电影",
     "CHC动作电影",
     "CHC家庭影院",
-    "Cinemax Latin America",
-    "Classic Movie Westerns",
-    "Classic Movies Channel",
-    "EBS Cinema",
-    "FilmRise Western",
-    "Filmes Suspense",
-    "Gravitas Movies",
-    "Grjngo Western Movies",
-    "黑龙江影视"
+    "Hallmark Movies & More",
+    "IPTV经典电影",
+    "Kids Movie Club",
+    "Lifetime Movies",
+    "Magnificent Movies Network",
+    "Maverick Black Cinema",
+    "MovieSphere Gold WFXT",
+    "MovieSphere（AU）",
+    "MovieSphere（SD）"
   ],
   "boundary": "视频与音频分别进行短时解码；不识别电影片名或节目身份，不证明家庭网络可用、版权许可或长期稳定。",
   "results": [
     {
-      "id": "4e15ac09ee179ecf",
+      "id": "479bfd980beccf5e",
       "name": "CCTV-6 电影",
       "group": "央视",
       "video_status": "decoded",
@@ -36,7 +36,16 @@
       "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
     },
     {
-      "id": "77b6e4b4e9f07d76",
+      "id": "62e21c7196e5492a",
+      "name": "Lifetime Movies",
+      "group": "美国",
+      "video_status": "decoded",
+      "audio_status": "decoded",
+      "status": "decoded",
+      "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
+    },
+    {
+      "id": "ea5717a4a39ecf10",
       "name": "CHC动作电影",
       "group": "其他",
       "video_status": "decoded",
@@ -45,7 +54,7 @@
       "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
     },
     {
-      "id": "4acdfac5107fc470",
+      "id": "7bfa02c6b3da0848",
       "name": "CHC家庭影院",
       "group": "其他",
       "video_status": "decoded",
@@ -54,8 +63,8 @@
       "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
     },
     {
-      "id": "8fd42a1a9f32fc17",
-      "name": "Classic Movie Westerns",
+      "id": "07399376e9200280",
+      "name": "Hallmark Movies & More",
       "group": "美国",
       "video_status": "decoded",
       "audio_status": "decoded",
@@ -63,8 +72,8 @@
       "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
     },
     {
-      "id": "eed1b08f3777641e",
-      "name": "黑龙江影视",
+      "id": "245e049977bffd03",
+      "name": "IPTV经典电影",
       "group": "其他",
       "video_status": "failed",
       "audio_status": "not_checked",
@@ -74,8 +83,8 @@
       "initial_status": "failed"
     },
     {
-      "id": "3980005531259a03",
-      "name": "Cinemax Latin America",
+      "id": "2ebb3a7b9c00ad9a",
+      "name": "Kids Movie Club",
       "group": "美国",
       "video_status": "decoded",
       "audio_status": "decoded",
@@ -83,8 +92,8 @@
       "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
     },
     {
-      "id": "21c87778b19a67dc",
-      "name": "Classic Movies Channel",
+      "id": "5dafddee88aafabf",
+      "name": "Maverick Black Cinema",
       "group": "美国",
       "video_status": "decoded",
       "audio_status": "decoded",
@@ -92,8 +101,8 @@
       "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
     },
     {
-      "id": "7f40808f527f5001",
-      "name": "EBS Cinema",
+      "id": "59be7cf4c4dc85ef",
+      "name": "Magnificent Movies Network",
       "group": "美国",
       "video_status": "decoded",
       "audio_status": "decoded",
@@ -101,8 +110,8 @@
       "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
     },
     {
-      "id": "a89be56e2bc337cf",
-      "name": "FilmRise Western",
+      "id": "2fe548044905e1fb",
+      "name": "MovieSphere Gold WFXT",
       "group": "美国",
       "video_status": "decoded",
       "audio_status": "decoded",
@@ -110,8 +119,8 @@
       "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
     },
     {
-      "id": "b7f026f28bc4ea12",
-      "name": "Filmes Suspense",
+      "id": "39db662054d6aa09",
+      "name": "MovieSphere（AU）",
       "group": "美国",
       "video_status": "decoded",
       "audio_status": "decoded",
@@ -119,17 +128,8 @@
       "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
     },
     {
-      "id": "a5bc7f506b5c7500",
-      "name": "Gravitas Movies",
-      "group": "美国",
-      "video_status": "decoded",
-      "audio_status": "decoded",
-      "status": "decoded",
-      "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
-    },
-    {
-      "id": "375e565af3874bca",
-      "name": "Grjngo Western Movies",
+      "id": "202ed62425c57071",
+      "name": "MovieSphere（SD）",
       "group": "美国",
       "video_status": "decoded",
       "audio_status": "decoded",

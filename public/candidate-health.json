@@ -1,82 +1,73 @@
 {
-  "checked_at": "2026-12-10T10:37:29+00:00",
+  "checked_at": "2026-12-11T11:41:06+00:00",
   "mode": "candidate_decode_then_publish",
   "sampled": 12,
   "attempts": 16,
   "counts": {
-    "failed": 8,
-    "blocked": 2,
-    "decoded": 2
+    "failed": 9,
+    "decoded": 3
   },
-  "visual_checked": 1,
+  "visual_checked": 2,
   "visual_counts": {
-    "unknown": 1,
+    "unknown": 2,
     "unsupported": 1
   },
   "visual_holds_total": 0,
   "visual_note": "每轮最多3条候选做 OCR；疑似错台跨轮拦截，直到重新识别匹配。未知或未测不能解除旧拦截；截图不上传。",
-  "eligible_for_auto_publish": 2,
+  "eligible_for_auto_publish": 3,
   "rule": "启用的候选本次最终解码通过后自动加入原订阅；排除名单优先；未核对节目身份，错台由用户反馈后排除。",
   "results": [
     {
-      "id": "b0c16b53b82e37f9",
-      "name": "深圳少儿",
-      "group": "地方",
+      "id": "846700acf0ae8d4d",
+      "name": "海南卫视",
+      "group": "卫视",
       "status": "failed",
       "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
       "visual_blocked": false
     },
     {
-      "id": "d381d3c9caa0b4ee",
-      "name": "大湾区卫视",
-      "group": "卫视",
+      "id": "c82ce25cb37eca7d",
+      "name": "广东珠江",
+      "group": "地方",
       "status": "failed",
       "reason": "云端 16 秒内未完成采样，需家庭网络复核",
       "visual_blocked": false
     },
     {
-      "id": "d503e10be9be010e",
-      "name": "海南卫视",
-      "group": "卫视",
-      "status": "failed",
-      "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
-      "visual_blocked": false
-    },
-    {
-      "id": "dc88e596269f3f1b",
-      "name": "广东新闻",
+      "id": "dc96936075ef1a4b",
+      "name": "广东少儿",
       "group": "地方",
-      "status": "blocked",
-      "reason": "云端遇到授权、地区限制或限流；不扣健康分",
+      "status": "failed",
+      "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
       "visual_blocked": false
     },
     {
-      "id": "4f44dc8fb4fdfdd8",
-      "name": "兵团卫视",
-      "group": "卫视",
-      "status": "blocked",
-      "reason": "云端遇到授权、地区限制或限流；不扣健康分",
+      "id": "de9347793e804bd5",
+      "name": "广东珠江",
+      "group": "地方",
+      "status": "failed",
+      "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
       "visual_blocked": false
     },
     {
-      "id": "84389090f5d26361",
-      "name": "海南卫视",
+      "id": "581ae05fbae0c153",
+      "name": "广东珠江",
+      "group": "地方",
+      "status": "failed",
+      "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
+      "visual_blocked": false
+    },
+    {
+      "id": "826c908134c70550",
+      "name": "云南卫视",
       "group": "卫视",
       "status": "failed",
       "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
       "visual_blocked": false
     },
     {
-      "id": "3e6f0a29620503f8",
-      "name": "CCTV-15 音乐",
-      "group": "央视",
-      "status": "failed",
-      "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
-      "visual_blocked": false
-    },
-    {
-      "id": "421926071f41fc33",
-      "name": "江苏卫视",
+      "id": "7185bdcd92bfcff0",
+      "name": "陕西卫视",
       "group": "卫视",
       "status": "decoded",
       "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告",
@@ -85,45 +76,56 @@
       "frame_count": 2
     },
     {
-      "id": "4ae76489de058546",
-      "name": "三沙卫视",
+      "id": "76bf1ea99af0f625",
+      "name": "河南卫视",
       "group": "卫视",
       "status": "decoded",
       "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告",
-      "visual_status": "unsupported",
+      "visual_status": "unknown",
+      "visual_blocked": false,
+      "frame_count": 2
+    },
+    {
+      "id": "78bd20f659b704a3",
+      "name": "广东卫视",
+      "group": "卫视",
+      "status": "failed",
+      "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
       "visual_blocked": false
     },
     {
-      "id": "4b0797429c6ada61",
-      "name": "CCTV-15 音乐",
+      "id": "8085bded078de45b",
+      "name": "CCTV-5",
       "group": "央视",
       "status": "failed",
       "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
       "visual_blocked": false
     },
     {
-      "id": "821f70d4db9d4da9",
-      "name": "南通新闻综合",
+      "id": "0d5a54ae91aadf00",
+      "name": "云南都市",
       "group": "其他",
-      "status": "failed",
-      "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
+      "status": "decoded",
+      "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告",
+      "visual_status": "unsupported",
       "visual_blocked": false
     },
     {
-      "id": "8246535b77159ed0",
-      "name": "邯郸新闻",
+      "id": "0e61e1e699e4b65d",
+      "name": "哈哈炫动",
       "group": "其他",
       "status": "failed",
       "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
       "visual_blocked": false
     }
   ],
-  "promoted": 2,
-  "promoted_decoded": 2,
+  "promoted": 3,
+  "promoted_decoded": 3,
   "promoted_ipv6_unverified": 0,
   "promoted_ids": [
-    "421926071f41fc33",
-    "4ae76489de058546"
+    "7185bdcd92bfcff0",
+    "76bf1ea99af0f625",
+    "0d5a54ae91aadf00"
   ],
   "visual_mismatch_blocked": 0
 }

@@ -1,47 +1,54 @@
 {
-  "checked_at": "2026-12-10T18:37:29+08:00",
+  "checked_at": "2026-12-11T19:41:06+08:00",
   "mode": "daily",
   "environment": "GitHub 标准 Linux 云端",
-  "catalog_entries": 4319,
+  "catalog_entries": 4348,
   "sampled": 24,
   "counts": {
-    "failed": 6,
-    "decoded": 18
+    "decoded": 22,
+    "failed": 2
   },
   "ipv6_literal_deferred": 55,
   "network_policy": "IPv6 字面量跳过云端检测，家庭测试前不作失败判定；主机名地址仍按云端实际结果记录。",
-  "attempts": 32,
-  "recovered_on_retry": 2,
+  "attempts": 27,
+  "recovered_on_retry": 1,
   "boundary": "轮换抽检；IPv6 待家庭复核；失败不等于家庭网络不可用；不识别广告或错误频道；不自动删源",
   "results": [
     {
-      "id": "53d78a78ea8fac77",
+      "id": "3189f481933b106a",
+      "name": "CCTV-1 综合",
+      "group": "央视",
+      "status": "decoded",
+      "frames": 4,
+      "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
+    },
+    {
+      "id": "0ccad471b711be88",
+      "name": "CCTV-10 科教",
+      "group": "央视",
+      "status": "decoded",
+      "frames": 4,
+      "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
+    },
+    {
+      "id": "3f14398cd7fb4c46",
+      "name": "CCTV-11 戏曲",
+      "group": "央视",
+      "status": "decoded",
+      "frames": 4,
+      "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
+    },
+    {
+      "id": "5ddae06cced8f3cf",
       "name": "CCTV-12 社会与法",
       "group": "央视",
-      "status": "failed",
-      "reason": "云端 16 秒内未完成采样，需家庭网络复核",
-      "attempts": 2,
-      "initial_status": "failed"
+      "status": "decoded",
+      "frames": 4,
+      "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
     },
     {
-      "id": "37e731074e12f9d3",
+      "id": "4ed6fe80b6687f96",
       "name": "CCTV-13 新闻",
-      "group": "央视",
-      "status": "decoded",
-      "frames": 4,
-      "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
-    },
-    {
-      "id": "0328904be85a7070",
-      "name": "CCTV-14 少儿",
-      "group": "央视",
-      "status": "decoded",
-      "frames": 4,
-      "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
-    },
-    {
-      "id": "2ec8b6f5f45993f2",
-      "name": "CCTV-15 音乐",
       "group": "央视",
       "status": "decoded",
       "frames": 4,
@@ -50,16 +57,8 @@
       "initial_status": "failed"
     },
     {
-      "id": "f127446280cbfecb",
-      "name": "CCTV-16 奥林匹克",
-      "group": "央视",
-      "status": "decoded",
-      "frames": 4,
-      "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
-    },
-    {
-      "id": "39ef377ab4bdb6f3",
-      "name": "CCTV-17 农业农村",
+      "id": "23de52391e61e33f",
+      "name": "CCTV-14 少儿",
       "group": "央视",
       "status": "failed",
       "reason": "云端 16 秒内未完成采样，需家庭网络复核",
@@ -67,7 +66,31 @@
       "initial_status": "failed"
     },
     {
-      "id": "0c59fe2bf23c8cd1",
+      "id": "4d213f4a7956aaea",
+      "name": "CCTV-15 音乐",
+      "group": "央视",
+      "status": "decoded",
+      "frames": 4,
+      "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
+    },
+    {
+      "id": "92b7fdc2a044f9c4",
+      "name": "CCTV-16 奥林匹克",
+      "group": "央视",
+      "status": "decoded",
+      "frames": 4,
+      "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
+    },
+    {
+      "id": "2b89c953294ebe81",
+      "name": "CCTV-17 农业农村",
+      "group": "央视",
+      "status": "decoded",
+      "frames": 4,
+      "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
+    },
+    {
+      "id": "0a12bb07fd01f1e4",
       "name": "CCTV-2 财经",
       "group": "央视",
       "status": "decoded",
@@ -75,7 +98,7 @@
       "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
     },
     {
-      "id": "1ad8211684f411d9",
+      "id": "267bb671002ad4fc",
       "name": "CCTV-3 综艺",
       "group": "央视",
       "status": "decoded",
@@ -83,7 +106,7 @@
       "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
     },
     {
-      "id": "e12d89082368aac5",
+      "id": "a55a059f3bc0ec0d",
       "name": "CCTV-4 America",
       "group": "央视",
       "status": "decoded",
@@ -99,7 +122,7 @@
       "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
     },
     {
-      "id": "c9b3e336079fe548",
+      "id": "0984641e0ac8e790",
       "name": "CCTV-4 Europe",
       "group": "央视",
       "status": "decoded",
@@ -107,52 +130,16 @@
       "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
     },
     {
-      "id": "00a03448f5b44509",
+      "id": "45f16921666d267d",
       "name": "CCTV-4 中文国际",
       "group": "央视",
       "status": "decoded",
       "frames": 4,
-      "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告",
-      "attempts": 2,
-      "initial_status": "failed"
+      "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
     },
     {
-      "id": "62dce4bcb2b9c79a",
+      "id": "fe24e362aa11e08b",
       "name": "CCTV-4K",
-      "group": "央视",
-      "status": "decoded",
-      "frames": 4,
-      "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
-    },
-    {
-      "id": "7972bae952d4cba0",
-      "name": "CCTV-5 体育",
-      "group": "央视",
-      "status": "failed",
-      "reason": "云端 16 秒内未完成采样，需家庭网络复核",
-      "attempts": 2,
-      "initial_status": "failed"
-    },
-    {
-      "id": "816bfd2eebb8deef",
-      "name": "CCTV-5+ 体育赛事",
-      "group": "央视",
-      "status": "failed",
-      "reason": "云端 16 秒内未完成采样，需家庭网络复核",
-      "attempts": 2,
-      "initial_status": "failed"
-    },
-    {
-      "id": "4e15ac09ee179ecf",
-      "name": "CCTV-6 电影",
-      "group": "央视",
-      "status": "decoded",
-      "frames": 4,
-      "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
-    },
-    {
-      "id": "13ef45e90838961c",
-      "name": "CCTV-7 国防军事",
       "group": "央视",
       "status": "failed",
       "frames": 0,
@@ -161,57 +148,64 @@
       "initial_status": "failed"
     },
     {
-      "id": "0b90ca1c881bfb6d",
-      "name": "CCTV-8 电视剧",
+      "id": "091ebf0168d8a06c",
+      "name": "CCTV-5 体育",
       "group": "央视",
-      "status": "failed",
-      "reason": "云端 16 秒内未完成采样，需家庭网络复核",
-      "attempts": 2,
-      "initial_status": "failed"
+      "status": "decoded",
+      "frames": 4,
+      "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
     },
     {
-      "id": "dca8a45e1baae259",
-      "name": "NMBTV",
+      "id": "1dc342c3dd39488a",
+      "name": "CCTV-5+ 体育赛事",
+      "group": "央视",
+      "status": "decoded",
+      "frames": 4,
+      "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
+    },
+    {
+      "id": "4870e6641a611876",
+      "name": "3TV",
       "group": "美国",
       "status": "decoded",
       "frames": 4,
       "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
     },
     {
-      "id": "bc96c07a7261e78a",
-      "name": "NOST",
+      "id": "a73cabdae05b9062",
+      "name": "48 Hours（CA）",
       "group": "美国",
       "status": "decoded",
       "frames": 4,
       "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
     },
     {
-      "id": "20e1f838d5695b63",
-      "name": "NRBTV",
+      "id": "6a9b811f7c80a885",
+      "name": "48 Hours（US）",
       "group": "美国",
       "status": "decoded",
       "frames": 4,
       "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
     },
     {
-      "id": "7e0b42546088efdc",
-      "name": "NTD TV",
+      "id": "9e92b98ac5b5b8ec",
+      "name": "5 Cops",
       "group": "美国",
       "status": "decoded",
       "frames": 4,
       "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
     },
     {
-      "id": "cb2d2af29b6b1ab9",
-      "name": "NTD TV Canada（东部版）",
+      "id": "b515b6931a0fe1e0",
+      "name": "50 Cent Action",
       "group": "美国",
       "status": "decoded",
       "frames": 4,
       "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
     },
     {
-      "id": "7068108e0d86d815",
-      "name": "NTD TV Canada（西部版）",
+      "id": "d351f3638160baf1",
+      "name": "6 Wise Tv",
       "group": "美国",
       "status": "decoded",
       "frames": 4,
