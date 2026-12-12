@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-11T11:42:07+00:00",
+  "checked_at": "2026-12-12T11:58:20+00:00",
   "policy": {
     "recheck_days": 7,
     "suspend_days": 14,
@@ -12,65 +12,65 @@
   "sampled": 8,
   "attempts": 10,
   "counts": {
-    "decoded": 5,
-    "failed": 3
+    "decoded": 7,
+    "failed": 1
   },
   "state_changes": {
-    "active": 5,
-    "suspended": 3
+    "active": 7,
+    "suspended": 1
   },
-  "suspended_total": 9,
+  "suspended_total": 10,
   "rule": "两不同日期失败、距最近成功超过14天才停用；未抽到的源不因过期直接删除；受限或跳过不计失败；停用源可自动恢复。",
   "results": [
     {
-      "id": "3deac71191ef8912",
-      "name": "广州综合",
+      "id": "9f4fefacd1a1f22a",
+      "name": "CCTV-9",
       "status": "decoded",
       "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
     },
     {
-      "id": "92bb289e8785ca44",
-      "name": "CCTV-7",
+      "id": "d7573ee5e2ad0f05",
+      "name": "CCTV-5",
       "status": "decoded",
       "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
     },
     {
-      "id": "76b42d6d9e9a2514",
-      "name": "北京卫视",
+      "id": "d8e72ab03f3e15f8",
+      "name": "山东卫视",
       "status": "decoded",
       "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
     },
     {
-      "id": "790d9e209a7f0bd0",
+      "id": "e759f8f929760f59",
+      "name": "东方卫视",
+      "status": "decoded",
+      "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
+    },
+    {
+      "id": "73643ecd47673bfb",
+      "name": "新昌生活",
+      "status": "decoded",
+      "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告",
+      "attempts": 2
+    },
+    {
+      "id": "cb0c22528223989f",
+      "name": "四川卫视",
+      "status": "decoded",
+      "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
+    },
+    {
+      "id": "d2ab8716a3f6a332",
       "name": "吉林卫视",
       "status": "decoded",
       "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
     },
     {
-      "id": "581ae05fbae0c153",
-      "name": "广东珠江",
+      "id": "e18948a1b0ad4abb",
+      "name": "山东教育",
       "status": "failed",
       "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
       "attempts": 2
-    },
-    {
-      "id": "3dd65a32f83e0f21",
-      "name": "广东民生",
-      "status": "failed",
-      "reason": "云端 16 秒内未完成采样，需家庭网络复核",
-      "attempts": 2
-    },
-    {
-      "id": "37704c682b0e4d9d",
-      "name": "CCTV-8",
-      "status": "failed",
-      "reason": "云端未完成至少 3 帧解码，需家庭网络复核"
-    },
-    {
-      "id": "816a2d994a0e428e",
-      "name": "广东民生",
-      "status": "decoded",
-      "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
     }
   ],
   "renewed_by_formal_checks": 0

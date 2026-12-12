@@ -1,13 +1,13 @@
 {
-  "checked_at": "2026-12-11T11:41:42+00:00",
+  "checked_at": "2026-12-12T11:57:44+00:00",
   "mode": "daily_movie_targeted",
   "environment": "GitHub 标准 Linux 云端",
-  "catalog_entries": 375,
+  "catalog_entries": 369,
   "sampled": 12,
-  "attempts": 13,
+  "attempts": 16,
   "counts": {
-    "decoded": 11,
-    "failed": 1
+    "decoded": 6,
+    "failed": 6
   },
   "family_channels_tested": [],
   "candidate_channels_tested": [
@@ -15,19 +15,19 @@
     "CHC动作电影",
     "CHC家庭影院",
     "Hallmark Movies & More",
-    "IPTV经典电影",
-    "Kids Movie Club",
-    "Lifetime Movies",
-    "Magnificent Movies Network",
     "Maverick Black Cinema",
-    "MovieSphere Gold WFXT",
-    "MovieSphere（AU）",
-    "MovieSphere（SD）"
+    "MovieSphere（UK）",
+    "MovieSphere（US）",
+    "东方影视",
+    "东森洋片台",
+    "东森电影",
+    "东阳影视生活",
+    "南宁影视娱乐"
   ],
   "boundary": "视频与音频分别进行短时解码；不识别电影片名或节目身份，不证明家庭网络可用、版权许可或长期稳定。",
   "results": [
     {
-      "id": "479bfd980beccf5e",
+      "id": "68d24e57a0efd682",
       "name": "CCTV-6 电影",
       "group": "央视",
       "video_status": "decoded",
@@ -36,44 +36,8 @@
       "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
     },
     {
-      "id": "62e21c7196e5492a",
-      "name": "Lifetime Movies",
-      "group": "美国",
-      "video_status": "decoded",
-      "audio_status": "decoded",
-      "status": "decoded",
-      "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
-    },
-    {
-      "id": "ea5717a4a39ecf10",
+      "id": "ee6033675c7dee17",
       "name": "CHC动作电影",
-      "group": "其他",
-      "video_status": "decoded",
-      "audio_status": "decoded",
-      "status": "decoded",
-      "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
-    },
-    {
-      "id": "7bfa02c6b3da0848",
-      "name": "CHC家庭影院",
-      "group": "其他",
-      "video_status": "decoded",
-      "audio_status": "decoded",
-      "status": "decoded",
-      "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
-    },
-    {
-      "id": "07399376e9200280",
-      "name": "Hallmark Movies & More",
-      "group": "美国",
-      "video_status": "decoded",
-      "audio_status": "decoded",
-      "status": "decoded",
-      "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
-    },
-    {
-      "id": "245e049977bffd03",
-      "name": "IPTV经典电影",
       "group": "其他",
       "video_status": "failed",
       "audio_status": "not_checked",
@@ -83,8 +47,17 @@
       "initial_status": "failed"
     },
     {
-      "id": "2ebb3a7b9c00ad9a",
-      "name": "Kids Movie Club",
+      "id": "ae830aa00923c9bf",
+      "name": "CHC家庭影院",
+      "group": "其他",
+      "video_status": "decoded",
+      "audio_status": "decoded",
+      "status": "decoded",
+      "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
+    },
+    {
+      "id": "50b1e638086fa5b0",
+      "name": "Hallmark Movies & More",
       "group": "美国",
       "video_status": "decoded",
       "audio_status": "decoded",
@@ -92,17 +65,19 @@
       "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
     },
     {
-      "id": "5dafddee88aafabf",
+      "id": "7f71f349c387733e",
       "name": "Maverick Black Cinema",
       "group": "美国",
-      "video_status": "decoded",
-      "audio_status": "decoded",
-      "status": "decoded",
-      "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
+      "video_status": "failed",
+      "audio_status": "not_checked",
+      "status": "failed",
+      "reason": "视频未通过：云端未完成至少 3 帧解码，需家庭网络复核",
+      "attempts": 2,
+      "initial_status": "failed"
     },
     {
-      "id": "59be7cf4c4dc85ef",
-      "name": "Magnificent Movies Network",
+      "id": "3a9d2bde55aa680d",
+      "name": "MovieSphere（UK）",
       "group": "美国",
       "video_status": "decoded",
       "audio_status": "decoded",
@@ -110,8 +85,8 @@
       "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
     },
     {
-      "id": "2fe548044905e1fb",
-      "name": "MovieSphere Gold WFXT",
+      "id": "1d38b36d6fa62f51",
+      "name": "MovieSphere（US）",
       "group": "美国",
       "video_status": "decoded",
       "audio_status": "decoded",
@@ -119,18 +94,49 @@
       "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
     },
     {
-      "id": "39db662054d6aa09",
-      "name": "MovieSphere（AU）",
-      "group": "美国",
-      "video_status": "decoded",
-      "audio_status": "decoded",
-      "status": "decoded",
-      "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
+      "id": "1627c731974046bb",
+      "name": "东方影视",
+      "group": "其他",
+      "video_status": "failed",
+      "audio_status": "not_checked",
+      "status": "failed",
+      "reason": "视频未通过：云端未完成至少 3 帧解码，需家庭网络复核",
+      "attempts": 2,
+      "initial_status": "failed"
     },
     {
-      "id": "202ed62425c57071",
-      "name": "MovieSphere（SD）",
-      "group": "美国",
+      "id": "3ea71f2d9a6e3115",
+      "name": "东森洋片台",
+      "group": "台湾",
+      "video_status": "failed",
+      "audio_status": "not_checked",
+      "status": "failed",
+      "reason": "视频未通过：云端未完成至少 3 帧解码，需家庭网络复核",
+      "attempts": 2,
+      "initial_status": "failed"
+    },
+    {
+      "id": "598c97107f865641",
+      "name": "东森电影",
+      "group": "其他",
+      "video_status": "failed",
+      "audio_status": "not_checked",
+      "status": "failed",
+      "reason": "视频未通过：云端未完成至少 3 帧解码，需家庭网络复核"
+    },
+    {
+      "id": "f43cfeeb8658fa27",
+      "name": "东阳影视生活",
+      "group": "地方",
+      "video_status": "failed",
+      "audio_status": "not_checked",
+      "status": "failed",
+      "reason": "视频未通过：云端 16 秒内未完成采样，需家庭网络复核"
+    },
+    {
+      "id": "d5e53c48f269db30",
+      "name": "南宁影视娱乐",
+      "group": "地方",
       "video_status": "decoded",
       "audio_status": "decoded",
       "status": "decoded",
