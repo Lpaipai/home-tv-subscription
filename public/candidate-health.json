@@ -1,33 +1,40 @@
 {
-  "checked_at": "2026-12-12T11:57:21+00:00",
+  "checked_at": "2026-12-13T09:46:05+00:00",
   "mode": "candidate_decode_then_publish",
   "sampled": 12,
   "attempts": 16,
   "counts": {
+    "failed": 9,
     "blocked": 2,
-    "failed": 8,
-    "decoded": 2
+    "decoded": 1
   },
   "visual_checked": 1,
   "visual_counts": {
-    "unknown": 1,
-    "unsupported": 1
+    "unknown": 1
   },
   "visual_holds_total": 0,
   "visual_note": "每轮最多3条候选做 OCR；疑似错台跨轮拦截，直到重新识别匹配。未知或未测不能解除旧拦截；截图不上传。",
-  "eligible_for_auto_publish": 2,
+  "eligible_for_auto_publish": 1,
   "rule": "启用的候选本次最终解码通过后自动加入原订阅；排除名单优先；未核对节目身份，错台由用户反馈后排除。",
   "results": [
     {
-      "id": "8bb3e9ba95bff6ae",
-      "name": "广东新闻",
-      "group": "地方",
-      "status": "blocked",
-      "reason": "云端遇到授权、地区限制或限流；不扣健康分",
+      "id": "8ea992b7d71e2908",
+      "name": "宁夏卫视",
+      "group": "卫视",
+      "status": "failed",
+      "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
       "visual_blocked": false
     },
     {
-      "id": "f0c624145f07ddcf",
+      "id": "6e79faaf4ec65edb",
+      "name": "宁夏卫视",
+      "group": "卫视",
+      "status": "failed",
+      "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
+      "visual_blocked": false
+    },
+    {
+      "id": "8e0120ea5932dd7c",
       "name": "海南卫视",
       "group": "卫视",
       "status": "failed",
@@ -35,40 +42,56 @@
       "visual_blocked": false
     },
     {
-      "id": "f587807d50945539",
-      "name": "广东珠江",
+      "id": "30b5db94718b3c87",
+      "name": "深圳电视剧",
       "group": "地方",
       "status": "failed",
       "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
       "visual_blocked": false
     },
     {
-      "id": "7d9e1b83f25adf12",
-      "name": "广东珠江",
+      "id": "3b6161b457e1eb5c",
+      "name": "深圳都市",
       "group": "地方",
       "status": "failed",
       "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
       "visual_blocked": false
     },
     {
-      "id": "86e9da0aab990c0f",
-      "name": "云南卫视",
+      "id": "425b406e95c5d23a",
+      "name": "广东少儿",
+      "group": "地方",
+      "status": "blocked",
+      "reason": "云端遇到授权、地区限制或限流；不扣健康分",
+      "visual_blocked": false
+    },
+    {
+      "id": "c4c58e3fc5b33831",
+      "name": "西藏卫视",
       "group": "卫视",
       "status": "failed",
       "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
       "visual_blocked": false
     },
     {
-      "id": "8ce66c6df8962c70",
-      "name": "大湾区卫视",
+      "id": "ec8413e3f001e6f3",
+      "name": "香港卫视",
       "group": "卫视",
       "status": "failed",
       "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
       "visual_blocked": false
     },
     {
-      "id": "9733cfb12bf2b08e",
-      "name": "山西卫视",
+      "id": "ed2a8cb377787733",
+      "name": "河南卫视",
+      "group": "卫视",
+      "status": "failed",
+      "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
+      "visual_blocked": false
+    },
+    {
+      "id": "f57d471e3f2759b4",
+      "name": "江苏卫视",
       "group": "卫视",
       "status": "decoded",
       "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告",
@@ -77,53 +100,27 @@
       "frame_count": 2
     },
     {
-      "id": "9d53280dd787219c",
-      "name": "CCTV-8",
-      "group": "央视",
+      "id": "bf1223c56f18d5ad",
+      "name": "汶川新闻综合",
+      "group": "其他",
       "status": "failed",
       "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
       "visual_blocked": false
     },
     {
-      "id": "9d88961efae58cd7",
-      "name": "安多卫视",
-      "group": "卫视",
-      "status": "failed",
-      "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
-      "visual_blocked": false
-    },
-    {
-      "id": "b11752c5a00d7d8b",
-      "name": "香港卫视",
-      "group": "卫视",
+      "id": "bf5ff8f6a25005ac",
+      "name": "光山综合",
+      "group": "其他",
       "status": "blocked",
       "reason": "云端遇到授权、地区限制或限流；不扣健康分",
       "visual_blocked": false
-    },
-    {
-      "id": "4caa398426629279",
-      "name": "河南民生",
-      "group": "其他",
-      "status": "failed",
-      "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
-      "visual_blocked": false
-    },
-    {
-      "id": "4ce56818c1b86da9",
-      "name": "广德生活",
-      "group": "其他",
-      "status": "decoded",
-      "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告",
-      "visual_status": "unsupported",
-      "visual_blocked": false
     }
   ],
-  "promoted": 2,
-  "promoted_decoded": 2,
+  "promoted": 1,
+  "promoted_decoded": 1,
   "promoted_ipv6_unverified": 0,
   "promoted_ids": [
-    "9733cfb12bf2b08e",
-    "4ce56818c1b86da9"
+    "f57d471e3f2759b4"
   ],
   "visual_mismatch_blocked": 0
 }
