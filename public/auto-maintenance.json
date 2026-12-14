@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-13T09:46:57+00:00",
+  "checked_at": "2026-12-14T10:09:20+00:00",
   "policy": {
     "recheck_days": 7,
     "suspend_days": 14,
@@ -12,66 +12,67 @@
   "sampled": 8,
   "attempts": 10,
   "counts": {
-    "failed": 4,
-    "decoded": 4
+    "failed": 3,
+    "decoded": 5
   },
   "state_changes": {
-    "suspended": 4,
-    "active": 4
+    "probation": 1,
+    "active": 5,
+    "suspended": 2
   },
   "suspended_total": 11,
   "rule": "两不同日期失败、距最近成功超过14天才停用；未抽到的源不因过期直接删除；受限或跳过不计失败；停用源可自动恢复。",
   "results": [
     {
-      "id": "05d21895aecfe44e",
-      "name": "风云足球",
+      "id": "211e977d779c5fac",
+      "name": "大湾区卫视",
       "status": "failed",
       "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
       "attempts": 2
     },
     {
-      "id": "a150a65fb87e955b",
-      "name": "CCTV-9",
+      "id": "7d6c671a57bc4031",
+      "name": "风云剧场",
       "status": "decoded",
       "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
     },
     {
-      "id": "a176a2a47cafbe4d",
-      "name": "陕西卫视",
+      "id": "21eb89f15fb38c41",
+      "name": "黑龙江卫视",
       "status": "decoded",
       "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
     },
     {
-      "id": "c6f76fb9c32bf5d2",
-      "name": "吉林卫视",
+      "id": "45fad1a5d2bc20e4",
+      "name": "CCTV-1",
       "status": "decoded",
       "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
     },
     {
-      "id": "2fecc4a11b14e089",
-      "name": "广东影视",
+      "id": "7d9e1b83f25adf12",
+      "name": "广东珠江",
       "status": "failed",
       "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
       "attempts": 2
     },
     {
-      "id": "e53e706808fdd4dd",
-      "name": "天龙八部",
-      "status": "failed",
-      "reason": "云端 16 秒内未完成采样，需家庭网络复核"
-    },
-    {
-      "id": "f1f99c31c9bd23bc",
-      "name": "广东新闻",
+      "id": "20c8dd9d42ddef98",
+      "name": "大湾区卫视",
       "status": "failed",
       "reason": "云端未完成至少 3 帧解码，需家庭网络复核"
     },
     {
-      "id": "e9d07c68bbcd50e7",
-      "name": "东南卫视",
+      "id": "48e7368c9e088a12",
+      "name": "CCTV-13",
+      "status": "decoded",
+      "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
+    },
+    {
+      "id": "596a46bcac426eba",
+      "name": "湖北卫视",
       "status": "decoded",
       "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
     }
   ],
-  "renewed_by_formal_checks": 0
+  "renewed_by_formal_checks": 2
 }

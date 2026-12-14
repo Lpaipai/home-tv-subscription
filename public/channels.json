@@ -4,18 +4,18 @@
     "channels": [
       {
         "name": "CCTV-1 综合",
-        "lines": 6,
-        "txt_lines": 6
+        "lines": 8,
+        "txt_lines": 8
       },
       {
         "name": "CCTV-2 财经",
-        "lines": 9,
-        "txt_lines": 9
+        "lines": 11,
+        "txt_lines": 11
       },
       {
         "name": "CCTV-3 综艺",
-        "lines": 8,
-        "txt_lines": 8
+        "lines": 10,
+        "txt_lines": 10
       },
       {
         "name": "CCTV-4 America",
@@ -39,8 +39,8 @@
       },
       {
         "name": "CCTV-5 体育",
-        "lines": 8,
-        "txt_lines": 8
+        "lines": 9,
+        "txt_lines": 9
       },
       {
         "name": "CCTV-5+ 体育赛事",
@@ -54,8 +54,8 @@
       },
       {
         "name": "CCTV-7 国防军事",
-        "lines": 11,
-        "txt_lines": 11
+        "lines": 10,
+        "txt_lines": 10
       },
       {
         "name": "CCTV-8 电视剧",
@@ -74,13 +74,13 @@
       },
       {
         "name": "CCTV-11 戏曲",
-        "lines": 10,
-        "txt_lines": 10
+        "lines": 9,
+        "txt_lines": 9
       },
       {
         "name": "CCTV-12 社会与法",
-        "lines": 11,
-        "txt_lines": 11
+        "lines": 12,
+        "txt_lines": 12
       },
       {
         "name": "CCTV-13 新闻",
@@ -99,13 +99,13 @@
       },
       {
         "name": "CCTV-16 奥林匹克",
-        "lines": 9,
-        "txt_lines": 9
+        "lines": 8,
+        "txt_lines": 8
       },
       {
         "name": "CCTV-17 农业农村",
-        "lines": 9,
-        "txt_lines": 9
+        "lines": 10,
+        "txt_lines": 10
       },
       {
         "name": "CCTV+ 1",
@@ -129,6 +129,21 @@
       },
       {
         "name": "CCTV-8K",
+        "lines": 1,
+        "txt_lines": 1
+      },
+      {
+        "name": "CCTV第一剧场",
+        "lines": 2,
+        "txt_lines": 2
+      },
+      {
+        "name": "CCTV怀旧剧场",
+        "lines": 1,
+        "txt_lines": 1
+      },
+      {
+        "name": "CCTV文化精品",
         "lines": 1,
         "txt_lines": 1
       },
@@ -204,8 +219,8 @@
       },
       {
         "name": "北京卫视",
-        "lines": 12,
-        "txt_lines": 12
+        "lines": 14,
+        "txt_lines": 14
       },
       {
         "name": "兵团卫视",
@@ -219,18 +234,18 @@
       },
       {
         "name": "东方卫视",
-        "lines": 9,
-        "txt_lines": 9
+        "lines": 8,
+        "txt_lines": 8
       },
       {
         "name": "东方卫视4K",
-        "lines": 1,
-        "txt_lines": 1
+        "lines": 2,
+        "txt_lines": 2
       },
       {
         "name": "东南卫视",
-        "lines": 9,
-        "txt_lines": 9
+        "lines": 10,
+        "txt_lines": 10
       },
       {
         "name": "甘肃卫视",
@@ -239,8 +254,8 @@
       },
       {
         "name": "广东卫视",
-        "lines": 10,
-        "txt_lines": 10
+        "lines": 11,
+        "txt_lines": 11
       },
       {
         "name": "广西卫视",
@@ -249,13 +264,13 @@
       },
       {
         "name": "贵州卫视",
-        "lines": 11,
-        "txt_lines": 11
+        "lines": 13,
+        "txt_lines": 13
       },
       {
         "name": "海南卫视",
-        "lines": 4,
-        "txt_lines": 4
+        "lines": 5,
+        "txt_lines": 5
       },
       {
         "name": "河北卫视",
@@ -269,8 +284,8 @@
       },
       {
         "name": "黑龙江卫视",
-        "lines": 14,
-        "txt_lines": 14
+        "lines": 13,
+        "txt_lines": 13
       },
       {
         "name": "湖北卫视",
@@ -279,13 +294,13 @@
       },
       {
         "name": "湖南卫视",
-        "lines": 12,
-        "txt_lines": 12
+        "lines": 13,
+        "txt_lines": 13
       },
       {
         "name": "吉林卫视",
-        "lines": 9,
-        "txt_lines": 9
+        "lines": 11,
+        "txt_lines": 11
       },
       {
         "name": "江苏卫视",
@@ -294,8 +309,8 @@
       },
       {
         "name": "江西卫视",
-        "lines": 19,
-        "txt_lines": 19
+        "lines": 18,
+        "txt_lines": 18
       },
       {
         "name": "康巴卫视",
@@ -304,13 +319,13 @@
       },
       {
         "name": "辽宁卫视",
-        "lines": 22,
-        "txt_lines": 22
+        "lines": 21,
+        "txt_lines": 21
       },
       {
         "name": "内蒙古卫视",
-        "lines": 13,
-        "txt_lines": 12
+        "lines": 14,
+        "txt_lines": 13
       },
       {
         "name": "宁夏卫视",
@@ -323,14 +338,19 @@
         "txt_lines": 12
       },
       {
+        "name": "人间卫视",
+        "lines": 1,
+        "txt_lines": 1
+      },
+      {
         "name": "三沙卫视",
         "lines": 4,
         "txt_lines": 4
       },
       {
         "name": "山东卫视",
-        "lines": 19,
-        "txt_lines": 19
+        "lines": 18,
+        "txt_lines": 18
       },
       {
         "name": "山西卫视",
@@ -339,18 +359,18 @@
       },
       {
         "name": "陕西卫视",
-        "lines": 10,
-        "txt_lines": 10
+        "lines": 11,
+        "txt_lines": 11
       },
       {
         "name": "深圳卫视",
-        "lines": 17,
-        "txt_lines": 17
+        "lines": 16,
+        "txt_lines": 16
       },
       {
         "name": "四川卫视",
-        "lines": 14,
-        "txt_lines": 14
+        "lines": 15,
+        "txt_lines": 15
       },
       {
         "name": "天津卫视",
@@ -369,13 +389,13 @@
       },
       {
         "name": "新疆卫视",
-        "lines": 11,
-        "txt_lines": 11
+        "lines": 12,
+        "txt_lines": 12
       },
       {
         "name": "延边卫视",
-        "lines": 8,
-        "txt_lines": 8
+        "lines": 7,
+        "txt_lines": 7
       },
       {
         "name": "云南卫视",
@@ -397,11 +417,6 @@
   {
     "name": "广西",
     "channels": [
-      {
-        "name": "广西国际",
-        "lines": 1,
-        "txt_lines": 1
-      },
       {
         "name": "广西新闻",
         "lines": 1,
@@ -448,6 +463,11 @@
         "txt_lines": 1
       },
       {
+        "name": "兵器科技",
+        "lines": 2,
+        "txt_lines": 2
+      },
+      {
         "name": "昌黎综合",
         "lines": 1,
         "txt_lines": 1
@@ -459,6 +479,11 @@
       },
       {
         "name": "潮州公共",
+        "lines": 1,
+        "txt_lines": 1
+      },
+      {
+        "name": "成龙电影",
         "lines": 1,
         "txt_lines": 1
       },
@@ -493,17 +518,17 @@
         "txt_lines": 1
       },
       {
+        "name": "创世纪",
+        "lines": 1,
+        "txt_lines": 1
+      },
+      {
         "name": "春晚2025",
         "lines": 1,
         "txt_lines": 1
       },
       {
         "name": "大时代",
-        "lines": 1,
-        "txt_lines": 1
-      },
-      {
-        "name": "大唐双龙传",
         "lines": 1,
         "txt_lines": 1
       },
@@ -608,11 +633,6 @@
         "txt_lines": 1
       },
       {
-        "name": "东阳影视生活",
-        "lines": 1,
-        "txt_lines": 1
-      },
-      {
         "name": "东莞新闻综合",
         "lines": 2,
         "txt_lines": 2
@@ -628,6 +648,11 @@
         "txt_lines": 1
       },
       {
+        "name": "封神榜",
+        "lines": 1,
+        "txt_lines": 1
+      },
+      {
         "name": "风尚购物",
         "lines": 1,
         "txt_lines": 1
@@ -639,8 +664,8 @@
       },
       {
         "name": "风云音乐",
-        "lines": 1,
-        "txt_lines": 1
+        "lines": 2,
+        "txt_lines": 2
       },
       {
         "name": "风云足球",
@@ -659,8 +684,8 @@
       },
       {
         "name": "福建旅游",
-        "lines": 1,
-        "txt_lines": 1
+        "lines": 4,
+        "txt_lines": 4
       },
       {
         "name": "福建综合",
@@ -669,6 +694,11 @@
       },
       {
         "name": "福州少儿",
+        "lines": 1,
+        "txt_lines": 1
+      },
+      {
+        "name": "福州生活",
         "lines": 1,
         "txt_lines": 1
       },
@@ -684,8 +714,8 @@
       },
       {
         "name": "固镇新闻",
-        "lines": 2,
-        "txt_lines": 2
+        "lines": 1,
+        "txt_lines": 1
       },
       {
         "name": "怪兽电影",
@@ -724,18 +754,13 @@
       },
       {
         "name": "哈尔滨新闻综合",
-        "lines": 2,
-        "txt_lines": 2
+        "lines": 1,
+        "txt_lines": 1
       },
       {
         "name": "哈尔滨影视",
         "lines": 2,
         "txt_lines": 2
-      },
-      {
-        "name": "海宁新闻综合",
-        "lines": 1,
-        "txt_lines": 1
       },
       {
         "name": "邯郸公共频道",
@@ -749,11 +774,6 @@
       },
       {
         "name": "邯郸新闻",
-        "lines": 1,
-        "txt_lines": 1
-      },
-      {
-        "name": "韩国BBS佛教广播",
         "lines": 1,
         "txt_lines": 1
       },
@@ -818,11 +838,6 @@
         "txt_lines": 1
       },
       {
-        "name": "湖州新闻综合",
-        "lines": 1,
-        "txt_lines": 1
-      },
-      {
         "name": "黄渤电影",
         "lines": 1,
         "txt_lines": 1
@@ -854,8 +869,8 @@
       },
       {
         "name": "嘉兴新闻综合",
-        "lines": 2,
-        "txt_lines": 2
+        "lines": 1,
+        "txt_lines": 1
       },
       {
         "name": "江津新闻",
@@ -924,13 +939,13 @@
       },
       {
         "name": "金川新闻综合",
-        "lines": 2,
-        "txt_lines": 2
+        "lines": 1,
+        "txt_lines": 1
       },
       {
         "name": "金鹰卡通",
-        "lines": 7,
-        "txt_lines": 7
+        "lines": 6,
+        "txt_lines": 6
       },
       {
         "name": "金枝欲孽",
@@ -949,6 +964,11 @@
       },
       {
         "name": "句容影院",
+        "lines": 1,
+        "txt_lines": 1
+      },
+      {
+        "name": "开化新闻综合",
         "lines": 1,
         "txt_lines": 1
       },
@@ -978,7 +998,17 @@
         "txt_lines": 1
       },
       {
+        "name": "林正英电影",
+        "lines": 1,
+        "txt_lines": 1
+      },
+      {
         "name": "刘德华电影",
+        "lines": 1,
+        "txt_lines": 1
+      },
+      {
+        "name": "龙游新闻综合",
         "lines": 1,
         "txt_lines": 1
       },
@@ -988,12 +1018,12 @@
         "txt_lines": 1
       },
       {
-        "name": "玛纳斯综合",
+        "name": "玛纳斯",
         "lines": 1,
         "txt_lines": 1
       },
       {
-        "name": "妙手仁心",
+        "name": "玛纳斯综合",
         "lines": 1,
         "txt_lines": 1
       },
@@ -1013,17 +1043,7 @@
         "txt_lines": 1
       },
       {
-        "name": "南国都市",
-        "lines": 2,
-        "txt_lines": 2
-      },
-      {
         "name": "南京新闻综合",
-        "lines": 1,
-        "txt_lines": 1
-      },
-      {
-        "name": "南宁影视娱乐",
         "lines": 1,
         "txt_lines": 1
       },
@@ -1054,16 +1074,6 @@
       },
       {
         "name": "平泉综合",
-        "lines": 1,
-        "txt_lines": 1
-      },
-      {
-        "name": "七台河新闻综合",
-        "lines": 1,
-        "txt_lines": 1
-      },
-      {
-        "name": "祁门综合",
         "lines": 1,
         "txt_lines": 1
       },
@@ -1168,7 +1178,7 @@
         "txt_lines": 1
       },
       {
-        "name": "上虞新闻综合",
+        "name": "上虞文化影院",
         "lines": 1,
         "txt_lines": 1
       },
@@ -1198,6 +1208,16 @@
         "txt_lines": 1
       },
       {
+        "name": "松潘新闻综合",
+        "lines": 2,
+        "txt_lines": 2
+      },
+      {
+        "name": "松阳综合",
+        "lines": 1,
+        "txt_lines": 1
+      },
+      {
         "name": "苏州4K",
         "lines": 1,
         "txt_lines": 1
@@ -1218,9 +1238,14 @@
         "txt_lines": 1
       },
       {
+        "name": "遂昌综合",
+        "lines": 1,
+        "txt_lines": 1
+      },
+      {
         "name": "太谷新闻综合",
-        "lines": 2,
-        "txt_lines": 2
+        "lines": 1,
+        "txt_lines": 1
       },
       {
         "name": "天元围棋",
@@ -1233,7 +1258,17 @@
         "txt_lines": 2
       },
       {
+        "name": "陀枪师姐",
+        "lines": 1,
+        "txt_lines": 1
+      },
+      {
         "name": "万荣综合",
+        "lines": 1,
+        "txt_lines": 1
+      },
+      {
+        "name": "王晶电影",
         "lines": 1,
         "txt_lines": 1
       },
@@ -1268,22 +1303,7 @@
         "txt_lines": 1
       },
       {
-        "name": "洗冤录",
-        "lines": 1,
-        "txt_lines": 1
-      },
-      {
-        "name": "象山综合",
-        "lines": 1,
-        "txt_lines": 1
-      },
-      {
         "name": "萧山生活",
-        "lines": 1,
-        "txt_lines": 1
-      },
-      {
-        "name": "笑看风云",
         "lines": 1,
         "txt_lines": 1
       },
@@ -1313,11 +1333,6 @@
         "txt_lines": 1
       },
       {
-        "name": "新闻综合",
-        "lines": 1,
-        "txt_lines": 1
-      },
-      {
         "name": "兴隆综合",
         "lines": 1,
         "txt_lines": 1
@@ -1329,8 +1344,8 @@
       },
       {
         "name": "邢台综合",
-        "lines": 2,
-        "txt_lines": 2
+        "lines": 1,
+        "txt_lines": 1
       },
       {
         "name": "徐州经济生活",
@@ -1339,11 +1354,6 @@
       },
       {
         "name": "玄幻电影",
-        "lines": 1,
-        "txt_lines": 1
-      },
-      {
-        "name": "雅安新闻综合",
         "lines": 1,
         "txt_lines": 1
       },
@@ -1369,6 +1379,11 @@
       },
       {
         "name": "余杭未来E",
+        "lines": 2,
+        "txt_lines": 2
+      },
+      {
+        "name": "余杭综合",
         "lines": 1,
         "txt_lines": 1
       },
@@ -1379,13 +1394,8 @@
       },
       {
         "name": "余姚综合",
-        "lines": 1,
-        "txt_lines": 1
-      },
-      {
-        "name": "云和新闻综合",
-        "lines": 1,
-        "txt_lines": 1
+        "lines": 2,
+        "txt_lines": 2
       },
       {
         "name": "云南都市",
@@ -1394,8 +1404,8 @@
       },
       {
         "name": "云霄综合",
-        "lines": 4,
-        "txt_lines": 4
+        "lines": 2,
+        "txt_lines": 2
       },
       {
         "name": "枣强综合",
@@ -1404,6 +1414,11 @@
       },
       {
         "name": "战争电影",
+        "lines": 1,
+        "txt_lines": 1
+      },
+      {
+        "name": "张掖新闻综合",
         "lines": 1,
         "txt_lines": 1
       },
@@ -1454,8 +1469,8 @@
       },
       {
         "name": "浙江钱江都市",
-        "lines": 3,
-        "txt_lines": 3
+        "lines": 2,
+        "txt_lines": 2
       },
       {
         "name": "浙江钱江频道",
@@ -1468,9 +1483,14 @@
         "txt_lines": 4
       },
       {
+        "name": "浙江遂昌",
+        "lines": 1,
+        "txt_lines": 1
+      },
+      {
         "name": "浙江新闻",
-        "lines": 4,
-        "txt_lines": 4
+        "lines": 3,
+        "txt_lines": 3
       },
       {
         "name": "浙江休闲台",
@@ -1479,11 +1499,6 @@
       },
       {
         "name": "甄子丹电影",
-        "lines": 1,
-        "txt_lines": 1
-      },
-      {
-        "name": "镇江新闻综合",
         "lines": 1,
         "txt_lines": 1
       },
@@ -1498,11 +1513,6 @@
         "txt_lines": 1
       },
       {
-        "name": "周星驰电影",
-        "lines": 1,
-        "txt_lines": 1
-      },
-      {
         "name": "罪犯电影",
         "lines": 1,
         "txt_lines": 1
@@ -1513,17 +1523,12 @@
         "txt_lines": 2
       },
       {
-        "name": "衢江新闻综合",
+        "name": "嵊州新闻综合",
         "lines": 1,
         "txt_lines": 1
       },
       {
         "name": "汶川新闻综合",
-        "lines": 1,
-        "txt_lines": 1
-      },
-      {
-        "name": "泸县新闻综合",
         "lines": 1,
         "txt_lines": 1
       },
@@ -1628,11 +1633,6 @@
         "txt_lines": 1
       },
       {
-        "name": "KIX",
-        "lines": 1,
-        "txt_lines": 1
-      },
-      {
         "name": "Qianjiang Channel",
         "lines": 1,
         "txt_lines": 1
@@ -1724,8 +1724,8 @@
     "channels": [
       {
         "name": "CGTN",
-        "lines": 8,
-        "txt_lines": 8
+        "lines": 7,
+        "txt_lines": 7
       },
       {
         "name": "CGTN Arabic",
@@ -1764,8 +1764,8 @@
       },
       {
         "name": "CGTN纪录",
-        "lines": 3,
-        "txt_lines": 3
+        "lines": 2,
+        "txt_lines": 2
       },
       {
         "name": "金砖电视中文频道",
@@ -1804,6 +1804,11 @@
       },
       {
         "name": "HOY 资讯台",
+        "lines": 1,
+        "txt_lines": 1
+      },
+      {
+        "name": "KIX",
         "lines": 1,
         "txt_lines": 1
       },
@@ -2944,8 +2949,8 @@
       },
       {
         "name": "Animal Planet Latin America",
-        "lines": 3,
-        "txt_lines": 3
+        "lines": 2,
+        "txt_lines": 2
       },
       {
         "name": "Animation+",
@@ -4099,8 +4104,8 @@
       },
       {
         "name": "Christian Youth Channel CYC",
-        "lines": 2,
-        "txt_lines": 2
+        "lines": 3,
+        "txt_lines": 3
       },
       {
         "name": "Cine Adrenalina",

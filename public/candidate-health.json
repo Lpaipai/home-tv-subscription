@@ -1,40 +1,25 @@
 {
-  "checked_at": "2026-12-13T09:46:05+00:00",
+  "checked_at": "2026-12-14T10:08:02+00:00",
   "mode": "candidate_decode_then_publish",
   "sampled": 12,
   "attempts": 16,
   "counts": {
-    "failed": 9,
+    "failed": 7,
     "blocked": 2,
-    "decoded": 1
+    "decoded": 3
   },
-  "visual_checked": 1,
+  "visual_checked": 2,
   "visual_counts": {
-    "unknown": 1
+    "unknown": 2,
+    "unsupported": 1
   },
   "visual_holds_total": 0,
   "visual_note": "每轮最多3条候选做 OCR；疑似错台跨轮拦截，直到重新识别匹配。未知或未测不能解除旧拦截；截图不上传。",
-  "eligible_for_auto_publish": 1,
+  "eligible_for_auto_publish": 3,
   "rule": "启用的候选本次最终解码通过后自动加入原订阅；排除名单优先；未核对节目身份，错台由用户反馈后排除。",
   "results": [
     {
-      "id": "8ea992b7d71e2908",
-      "name": "宁夏卫视",
-      "group": "卫视",
-      "status": "failed",
-      "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
-      "visual_blocked": false
-    },
-    {
-      "id": "6e79faaf4ec65edb",
-      "name": "宁夏卫视",
-      "group": "卫视",
-      "status": "failed",
-      "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
-      "visual_blocked": false
-    },
-    {
-      "id": "8e0120ea5932dd7c",
+      "id": "4fa1fdcad2618d85",
       "name": "海南卫视",
       "group": "卫视",
       "status": "failed",
@@ -42,7 +27,31 @@
       "visual_blocked": false
     },
     {
-      "id": "30b5db94718b3c87",
+      "id": "6c09f916468ab58b",
+      "name": "广东珠江",
+      "group": "地方",
+      "status": "failed",
+      "reason": "云端 16 秒内未完成采样，需家庭网络复核",
+      "visual_blocked": false
+    },
+    {
+      "id": "70434fff3b5e03df",
+      "name": "深圳电视剧",
+      "group": "地方",
+      "status": "blocked",
+      "reason": "云端遇到授权、地区限制或限流；不扣健康分",
+      "visual_blocked": false
+    },
+    {
+      "id": "28037e926a0cafab",
+      "name": "海南卫视",
+      "group": "卫视",
+      "status": "failed",
+      "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
+      "visual_blocked": false
+    },
+    {
+      "id": "300b911962d03115",
       "name": "深圳电视剧",
       "group": "地方",
       "status": "failed",
@@ -50,48 +59,16 @@
       "visual_blocked": false
     },
     {
-      "id": "3b6161b457e1eb5c",
-      "name": "深圳都市",
+      "id": "30624c63b7dc5a13",
+      "name": "广东珠江",
       "group": "地方",
       "status": "failed",
       "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
       "visual_blocked": false
     },
     {
-      "id": "425b406e95c5d23a",
-      "name": "广东少儿",
-      "group": "地方",
-      "status": "blocked",
-      "reason": "云端遇到授权、地区限制或限流；不扣健康分",
-      "visual_blocked": false
-    },
-    {
-      "id": "c4c58e3fc5b33831",
-      "name": "西藏卫视",
-      "group": "卫视",
-      "status": "failed",
-      "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
-      "visual_blocked": false
-    },
-    {
-      "id": "ec8413e3f001e6f3",
-      "name": "香港卫视",
-      "group": "卫视",
-      "status": "failed",
-      "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
-      "visual_blocked": false
-    },
-    {
-      "id": "ed2a8cb377787733",
-      "name": "河南卫视",
-      "group": "卫视",
-      "status": "failed",
-      "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
-      "visual_blocked": false
-    },
-    {
-      "id": "f57d471e3f2759b4",
-      "name": "江苏卫视",
+      "id": "bd175a85b3038283",
+      "name": "新疆卫视",
       "group": "卫视",
       "status": "decoded",
       "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告",
@@ -100,27 +77,56 @@
       "frame_count": 2
     },
     {
-      "id": "bf1223c56f18d5ad",
-      "name": "汶川新闻综合",
-      "group": "其他",
+      "id": "fac12c2fbbc6dcdc",
+      "name": "CCTV-1",
+      "group": "央视",
+      "status": "decoded",
+      "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告",
+      "visual_status": "unknown",
+      "visual_blocked": false,
+      "frame_count": 2
+    },
+    {
+      "id": "fea9f06e007b1195",
+      "name": "江西卫视",
+      "group": "卫视",
       "status": "failed",
       "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
       "visual_blocked": false
     },
     {
-      "id": "bf5ff8f6a25005ac",
-      "name": "光山综合",
+      "id": "1c89f126daab9b8e",
+      "name": "东南卫视",
+      "group": "卫视",
+      "status": "decoded",
+      "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告",
+      "visual_status": "unsupported",
+      "visual_blocked": false
+    },
+    {
+      "id": "dcb430dc3dd7fb15",
+      "name": "甘肃都市",
       "group": "其他",
       "status": "blocked",
       "reason": "云端遇到授权、地区限制或限流；不扣健康分",
       "visual_blocked": false
+    },
+    {
+      "id": "dcb84287012bd4b2",
+      "name": "绍兴新闻综合",
+      "group": "其他",
+      "status": "failed",
+      "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
+      "visual_blocked": false
     }
   ],
-  "promoted": 1,
-  "promoted_decoded": 1,
+  "promoted": 3,
+  "promoted_decoded": 3,
   "promoted_ipv6_unverified": 0,
   "promoted_ids": [
-    "f57d471e3f2759b4"
+    "bd175a85b3038283",
+    "fac12c2fbbc6dcdc",
+    "1c89f126daab9b8e"
   ],
   "visual_mismatch_blocked": 0
 }
