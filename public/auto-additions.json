@@ -46,9 +46,9 @@
       "admission": "video_decoded",
       "accepted_at": "2026-10-23T06:24:30+00:00",
       "content_verified": false,
-      "state": "due",
-      "last_decoded_at": "2026-11-24T06:14:32+00:00",
-      "last_attempt_at": "2026-11-24T06:14:32+00:00",
+      "state": "active",
+      "last_decoded_at": "2026-12-15T16:10:24+00:00",
+      "last_attempt_at": "2026-12-15T16:10:24+00:00",
       "last_attempt_status": "decoded",
       "failure_days": []
     },
@@ -201,11 +201,11 @@
       "accepted_at": "2026-10-23T09:17:58+00:00",
       "content_verified": false,
       "visual_status": "unknown",
-      "last_decoded_at": "2026-11-23T02:59:15+00:00",
-      "last_attempt_at": "2026-11-23T02:59:15+00:00",
+      "last_decoded_at": "2026-12-15T16:10:24+00:00",
+      "last_attempt_at": "2026-12-15T16:10:24+00:00",
       "last_attempt_status": "decoded",
       "failure_days": [],
-      "state": "due"
+      "state": "active"
     },
     "aa15d2f93f975073": {
       "name": "西藏卫视",
@@ -286,7 +286,7 @@
       "last_attempt_at": "2026-12-08T07:50:22+00:00",
       "last_attempt_status": "decoded",
       "failure_days": [],
-      "state": "active"
+      "state": "due"
     },
     "ba35645b3510da63": {
       "name": "昌黎综合",
@@ -602,7 +602,7 @@
       "last_attempt_at": "2026-12-08T07:49:25+00:00",
       "last_attempt_status": "decoded",
       "failure_days": [],
-      "state": "active"
+      "state": "due"
     },
     "11ce20a3cd46751f": {
       "name": "CCTV-17",
@@ -1013,11 +1013,11 @@
       "accepted_at": "2026-10-23T09:58:31+00:00",
       "content_verified": false,
       "visual_status": "unsupported",
-      "last_decoded_at": "2026-11-23T02:59:15+00:00",
-      "last_attempt_at": "2026-11-23T02:59:15+00:00",
+      "last_decoded_at": "2026-12-15T16:10:24+00:00",
+      "last_attempt_at": "2026-12-15T16:10:24+00:00",
       "last_attempt_status": "decoded",
       "failure_days": [],
-      "state": "due"
+      "state": "active"
     },
     "6537000fd55598b9": {
       "name": "海南卫视",
@@ -1092,11 +1092,11 @@
       "accepted_at": "2026-10-23T14:11:03+00:00",
       "content_verified": false,
       "visual_status": "unknown",
-      "last_decoded_at": "2026-11-23T02:59:15+00:00",
-      "last_attempt_at": "2026-11-23T02:59:15+00:00",
+      "last_decoded_at": "2026-12-15T16:10:24+00:00",
+      "last_attempt_at": "2026-12-15T16:10:24+00:00",
       "last_attempt_status": "decoded",
       "failure_days": [],
-      "state": "due"
+      "state": "active"
     },
     "02cb3d9d6781b11c": {
       "name": "大湾区卫视",
@@ -1201,11 +1201,11 @@
       "accepted_at": "2026-10-23T14:56:36+00:00",
       "content_verified": false,
       "visual_status": "unknown",
-      "last_decoded_at": "2026-11-24T06:14:32+00:00",
-      "last_attempt_at": "2026-11-24T06:14:32+00:00",
+      "last_decoded_at": "2026-12-15T16:10:24+00:00",
+      "last_attempt_at": "2026-12-15T16:10:24+00:00",
       "last_attempt_status": "decoded",
       "failure_days": [],
-      "state": "due"
+      "state": "active"
     },
     "3fb8352753cb3dc4": {
       "name": "甘肃卫视",
@@ -2828,7 +2828,7 @@
       "last_attempt_at": "2026-12-08T07:50:22+00:00",
       "last_attempt_status": "decoded",
       "failure_days": [],
-      "state": "active"
+      "state": "due"
     },
     "20c8dd9d42ddef98": {
       "name": "大湾区卫视",
@@ -3302,7 +3302,7 @@
       "last_attempt_at": "2026-12-08T07:50:22+00:00",
       "last_attempt_status": "decoded",
       "failure_days": [],
-      "state": "active"
+      "state": "due"
     },
     "d3bd9fd08facd4b3": {
       "name": "厦门卫视",
@@ -3972,7 +3972,7 @@
       "last_attempt_at": "2026-12-08T07:50:22+00:00",
       "last_attempt_status": "decoded",
       "failure_days": [],
-      "state": "active"
+      "state": "due"
     },
     "1d2b6e45373a5133": {
       "name": "浙江卫视",
@@ -3999,7 +3999,7 @@
       "last_attempt_at": "2026-12-08T07:50:22+00:00",
       "last_attempt_status": "decoded",
       "failure_days": [],
-      "state": "active"
+      "state": "due"
     },
     "1ee513c8eaf645ab": {
       "name": "江西卫视",
@@ -4026,7 +4026,7 @@
       "last_attempt_at": "2026-12-08T07:50:22+00:00",
       "last_attempt_status": "decoded",
       "failure_days": [],
-      "state": "active"
+      "state": "due"
     },
     "2005e92c21793e83": {
       "name": "东方卫视",
@@ -4292,11 +4292,11 @@
       "accepted_at": "2026-11-10T09:45:36+00:00",
       "content_verified": false,
       "visual_status": "not_checked_budget",
-      "last_decoded_at": "2026-11-23T02:59:15+00:00",
-      "last_attempt_at": "2026-11-23T02:59:15+00:00",
+      "last_decoded_at": "2026-12-15T16:10:24+00:00",
+      "last_attempt_at": "2026-12-15T16:10:24+00:00",
       "last_attempt_status": "decoded",
       "failure_days": [],
-      "state": "due"
+      "state": "active"
     },
     "45fad1a5d2bc20e4": {
       "name": "CCTV-1",
@@ -4875,7 +4875,8 @@
       "source": "candidate-guovin-gd",
       "region": "cn",
       "origins": [
-        "https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/result.m3u"
+        "https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/result.m3u",
+        "https://raw.githubusercontent.com/Lightconer/TVBox-Sources/main/output/live.txt"
       ],
       "admission": "video_decoded",
       "accepted_at": "2026-11-16T02:18:54+00:00",
@@ -5048,7 +5049,7 @@
       "last_attempt_at": "2026-12-08T07:50:22+00:00",
       "last_attempt_status": "decoded",
       "failure_days": [],
-      "state": "active"
+      "state": "due"
     },
     "350834cd033ed76a": {
       "name": "CCTV-3",
@@ -5074,7 +5075,7 @@
       "last_attempt_at": "2026-12-08T07:50:22+00:00",
       "last_attempt_status": "decoded",
       "failure_days": [],
-      "state": "active"
+      "state": "due"
     },
     "ade9d9dfbd9b8cb1": {
       "name": "广西卫视",
@@ -5306,10 +5307,12 @@
       "content_verified": false,
       "visual_status": "unsupported",
       "last_decoded_at": "2026-11-24T06:13:42+00:00",
-      "last_attempt_at": "2026-11-24T06:13:42+00:00",
-      "last_attempt_status": "decoded",
-      "failure_days": [],
-      "state": "due"
+      "last_attempt_at": "2026-12-15T16:10:24+00:00",
+      "last_attempt_status": "failed",
+      "failure_days": [
+        "2026-12-15"
+      ],
+      "state": "probation"
     },
     "9a23b312bf76ea6d": {
       "name": "浙江卫视",
@@ -5331,11 +5334,11 @@
       "accepted_at": "2026-11-24T06:13:42+00:00",
       "content_verified": false,
       "visual_status": "unknown",
-      "last_decoded_at": "2026-11-24T06:13:42+00:00",
-      "last_attempt_at": "2026-11-24T06:13:42+00:00",
+      "last_decoded_at": "2026-12-15T16:10:24+00:00",
+      "last_attempt_at": "2026-12-15T16:10:24+00:00",
       "last_attempt_status": "decoded",
       "failure_days": [],
-      "state": "due"
+      "state": "active"
     },
     "b0b3e7930ef8431f": {
       "name": "青海卫视",
@@ -6132,7 +6135,7 @@
       "last_attempt_at": "2026-12-08T07:49:26+00:00",
       "last_attempt_status": "decoded",
       "failure_days": [],
-      "state": "active"
+      "state": "due"
     },
     "2f31fe292ce6ab10": {
       "name": "三沙卫视",
@@ -6158,7 +6161,7 @@
       "last_attempt_at": "2026-12-08T07:49:26+00:00",
       "last_attempt_status": "decoded",
       "failure_days": [],
-      "state": "active"
+      "state": "due"
     },
     "365c146a39c4634d": {
       "name": "东方卫视",
@@ -6184,7 +6187,7 @@
       "last_attempt_at": "2026-12-08T07:49:26+00:00",
       "last_attempt_status": "decoded",
       "failure_days": [],
-      "state": "active"
+      "state": "due"
     },
     "13a41cfebde0c4e5": {
       "name": "天元围棋",
@@ -6210,7 +6213,7 @@
       "last_attempt_at": "2026-12-08T07:49:26+00:00",
       "last_attempt_status": "decoded",
       "failure_days": [],
-      "state": "active"
+      "state": "due"
     },
     "ed9068adec8f8711": {
       "name": "北京卫视",
