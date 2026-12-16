@@ -1,29 +1,63 @@
 {
-  "checked_at": "2026-12-15T16:09:37+00:00",
+  "checked_at": "2026-12-16T09:57:56+00:00",
   "mode": "candidate_decode_then_publish",
   "sampled": 12,
   "attempts": 16,
   "counts": {
-    "failed": 10,
-    "blocked": 2
+    "failed": 11,
+    "decoded": 1
   },
-  "visual_checked": 0,
-  "visual_counts": {},
+  "visual_checked": 1,
+  "visual_counts": {
+    "unknown": 1
+  },
   "visual_holds_total": 0,
   "visual_note": "每轮最多3条候选做 OCR；疑似错台跨轮拦截，直到重新识别匹配。未知或未测不能解除旧拦截；截图不上传。",
-  "eligible_for_auto_publish": 0,
+  "eligible_for_auto_publish": 1,
   "rule": "启用的候选本次最终解码通过后自动加入原订阅；排除名单优先；未核对节目身份，错台由用户反馈后排除。",
   "results": [
     {
-      "id": "71e6d646cbeaf0bf",
-      "name": "大湾区卫视",
-      "group": "卫视",
+      "id": "e014e9cb5a1fd45e",
+      "name": "广东珠江",
+      "group": "地方",
       "status": "failed",
       "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
       "visual_blocked": false
     },
     {
-      "id": "af8c6e15fcf39192",
+      "id": "e187f9b0d499d31a",
+      "name": "广东新闻",
+      "group": "地方",
+      "status": "failed",
+      "reason": "云端 16 秒内未完成采样，需家庭网络复核",
+      "visual_blocked": false
+    },
+    {
+      "id": "f1f99c31c9bd23bc",
+      "name": "广东新闻",
+      "group": "地方",
+      "status": "failed",
+      "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
+      "visual_blocked": false
+    },
+    {
+      "id": "1b1946c73250837b",
+      "name": "广东珠江",
+      "group": "地方",
+      "status": "failed",
+      "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
+      "visual_blocked": false
+    },
+    {
+      "id": "1bc4ce53cbd70dd0",
+      "name": "广东珠江",
+      "group": "地方",
+      "status": "failed",
+      "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
+      "visual_blocked": false
+    },
+    {
+      "id": "5acdc253b4512d2b",
       "name": "海南卫视",
       "group": "卫视",
       "status": "failed",
@@ -31,63 +65,7 @@
       "visual_blocked": false
     },
     {
-      "id": "edbae6bb490301ea",
-      "name": "广东少儿",
-      "group": "地方",
-      "status": "failed",
-      "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
-      "visual_blocked": false
-    },
-    {
-      "id": "0daaae523ad8cd73",
-      "name": "CCTV-16 4K",
-      "group": "央视",
-      "status": "failed",
-      "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
-      "visual_blocked": false
-    },
-    {
-      "id": "12a5d177f70fab51",
-      "name": "广东少儿",
-      "group": "地方",
-      "status": "failed",
-      "reason": "云端 16 秒内未完成采样，需家庭网络复核",
-      "visual_blocked": false
-    },
-    {
-      "id": "1548c5a2bd3b73fb",
-      "name": "广东珠江",
-      "group": "地方",
-      "status": "blocked",
-      "reason": "云端遇到授权、地区限制或限流；不扣健康分",
-      "visual_blocked": false
-    },
-    {
-      "id": "831876fa4cd970dd",
-      "name": "CCTV-9",
-      "group": "央视",
-      "status": "failed",
-      "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
-      "visual_blocked": false
-    },
-    {
-      "id": "85741c64a1add5d9",
-      "name": "福建海峡卫视",
-      "group": "卫视",
-      "status": "failed",
-      "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
-      "visual_blocked": false
-    },
-    {
-      "id": "b662092317d278d2",
-      "name": "CCTV-10 科教",
-      "group": "央视",
-      "status": "failed",
-      "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
-      "visual_blocked": false
-    },
-    {
-      "id": "bb599abbab92e174",
+      "id": "3d3e1de12248947f",
       "name": "星空卫视",
       "group": "卫视",
       "status": "failed",
@@ -95,25 +73,53 @@
       "visual_blocked": false
     },
     {
-      "id": "361dcc6900b99d4b",
-      "name": "南京教科",
+      "id": "3de3958fa3118b72",
+      "name": "CCTV-5 体育",
+      "group": "央视",
+      "status": "failed",
+      "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
+      "visual_blocked": false
+    },
+    {
+      "id": "3e362061801ec5ff",
+      "name": "CCTV-10 科教",
+      "group": "央视",
+      "status": "failed",
+      "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
+      "visual_blocked": false
+    },
+    {
+      "id": "4c8e18e5526c91a1",
+      "name": "浙江卫视",
+      "group": "卫视",
+      "status": "decoded",
+      "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告",
+      "visual_status": "unknown",
+      "visual_blocked": false,
+      "frame_count": 2
+    },
+    {
+      "id": "35cb9c1a6f61c8e0",
+      "name": "福建综合",
       "group": "其他",
       "status": "failed",
       "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
       "visual_blocked": false
     },
     {
-      "id": "363b99f2158b7a16",
-      "name": "内蒙农牧",
+      "id": "36708cf275ff0726",
+      "name": "山东教育",
       "group": "其他",
-      "status": "blocked",
-      "reason": "云端遇到授权、地区限制或限流；不扣健康分",
+      "status": "failed",
+      "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
       "visual_blocked": false
     }
   ],
-  "promoted": 0,
-  "promoted_decoded": 0,
+  "promoted": 1,
+  "promoted_decoded": 1,
   "promoted_ipv6_unverified": 0,
-  "promoted_ids": [],
+  "promoted_ids": [
+    "4c8e18e5526c91a1"
+  ],
   "visual_mismatch_blocked": 0
 }

@@ -1,39 +1,29 @@
 {
-  "checked_at": "2026-12-16T00:09:36+08:00",
+  "checked_at": "2026-12-16T17:57:55+08:00",
   "mode": "daily",
   "environment": "GitHub 标准 Linux 云端",
-  "catalog_entries": 4270,
+  "catalog_entries": 4338,
   "sampled": 24,
   "counts": {
-    "decoded": 20,
-    "failed": 4
+    "decoded": 17,
+    "failed": 7
   },
   "ipv6_literal_deferred": 55,
   "network_policy": "IPv6 字面量跳过云端检测，家庭测试前不作失败判定；主机名地址仍按云端实际结果记录。",
-  "attempts": 29,
-  "recovered_on_retry": 1,
+  "attempts": 31,
+  "recovered_on_retry": 0,
   "boundary": "轮换抽检；IPv6 待家庭复核；失败不等于家庭网络不可用；不识别广告或错误频道；不自动删源",
   "results": [
     {
-      "id": "25376bc4da8e04ae",
-      "name": "CCTV-4 中文国际",
+      "id": "052c656af30710da",
+      "name": "CCTV-4K",
       "group": "央视",
       "status": "decoded",
       "frames": 4,
       "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
     },
     {
-      "id": "fe24e362aa11e08b",
-      "name": "CCTV-4K",
-      "group": "央视",
-      "status": "failed",
-      "frames": 0,
-      "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
-      "attempts": 2,
-      "initial_status": "failed"
-    },
-    {
-      "id": "1c40edcc3027d030",
+      "id": "268e25af64461b5b",
       "name": "CCTV-5 体育",
       "group": "央视",
       "status": "decoded",
@@ -41,7 +31,7 @@
       "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
     },
     {
-      "id": "1dc342c3dd39488a",
+      "id": "158e67dcf697fb0b",
       "name": "CCTV-5+ 体育赛事",
       "group": "央视",
       "status": "decoded",
@@ -49,25 +39,25 @@
       "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
     },
     {
-      "id": "0b4eb643968e16c6",
+      "id": "22c6ca19a388959b",
       "name": "CCTV-6 电影",
       "group": "央视",
-      "status": "decoded",
-      "frames": 4,
-      "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告",
+      "status": "failed",
+      "reason": "云端 16 秒内未完成采样，需家庭网络复核",
       "attempts": 2,
       "initial_status": "failed"
     },
     {
-      "id": "7ac4cc4800c674bd",
+      "id": "3ffc98aece44c434",
       "name": "CCTV-7 国防军事",
       "group": "央视",
-      "status": "decoded",
-      "frames": 4,
-      "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
+      "status": "failed",
+      "reason": "云端 16 秒内未完成采样，需家庭网络复核",
+      "attempts": 2,
+      "initial_status": "failed"
     },
     {
-      "id": "3a0279749fc569fc",
+      "id": "14abb40e03a23b75",
       "name": "CCTV-8 电视剧",
       "group": "央视",
       "status": "decoded",
@@ -83,12 +73,13 @@
       "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
     },
     {
-      "id": "0b9379d7294f7664",
+      "id": "09fba1a1e8a65c6b",
       "name": "CCTV-9 纪录",
       "group": "央视",
-      "status": "decoded",
-      "frames": 4,
-      "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
+      "status": "failed",
+      "reason": "云端 16 秒内未完成采样，需家庭网络复核",
+      "attempts": 2,
+      "initial_status": "failed"
     },
     {
       "id": "94595bf08ae4f1fa",
@@ -111,7 +102,7 @@
       "initial_status": "failed"
     },
     {
-      "id": "2896ce07d2702eb4",
+      "id": "2995d7c0cad2eb32",
       "name": "CCTV第一剧场",
       "group": "央视",
       "status": "failed",
@@ -153,12 +144,14 @@
       "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
     },
     {
-      "id": "73487ea107c9c1ce",
+      "id": "0c01ef55eb528f13",
       "name": "央视女性时尚",
       "group": "央视",
-      "status": "decoded",
-      "frames": 4,
-      "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
+      "status": "failed",
+      "frames": 0,
+      "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
+      "attempts": 2,
+      "initial_status": "failed"
     },
     {
       "id": "7b90e89bb22727ff",
@@ -169,48 +162,56 @@
       "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
     },
     {
-      "id": "21b06214b03f89b9",
-      "name": "Telemundo Internacional（CentralAmerica）",
+      "id": "34c9250d762aff48",
+      "name": "央视文化精品",
+      "group": "央视",
+      "status": "decoded",
+      "frames": 4,
+      "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
+    },
+    {
+      "id": "02a83291ba0fffeb",
+      "name": "CBS WFSB",
       "group": "美国",
       "status": "decoded",
       "frames": 4,
       "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
     },
     {
-      "id": "860dc4aada1c7056",
-      "name": "Telemundo Internacional（South）",
+      "id": "9accfcc0b307d862",
+      "name": "CBS WHIO-TV",
       "group": "美国",
       "status": "decoded",
       "frames": 4,
       "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
     },
     {
-      "id": "aa478ad2132f6e09",
-      "name": "Telemundo Telenovelas Clasicas",
+      "id": "a46b87ce3c77b0c9",
+      "name": "CBS WJAX-TV",
       "group": "美国",
       "status": "decoded",
       "frames": 4,
       "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
     },
     {
-      "id": "1217177e46a3dfe7",
-      "name": "Television Caribe",
+      "id": "ff38a0ef57d6c20e",
+      "name": "CBS WKYT-TV",
       "group": "美国",
       "status": "decoded",
       "frames": 4,
       "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
     },
     {
-      "id": "75c900cc5df6e89e",
-      "name": "Temecula TV",
+      "id": "e29d5218e2add377",
+      "name": "CBS WTKR",
       "group": "美国",
       "status": "decoded",
       "frames": 4,
       "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
     },
     {
-      "id": "bf68b28c04923d5b",
-      "name": "Tempe 11",
+      "id": "8416e451276bdcb2",
+      "name": "CBS WTVR-TV",
       "group": "美国",
       "status": "decoded",
       "frames": 4,
