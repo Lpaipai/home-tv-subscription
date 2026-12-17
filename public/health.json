@@ -1,90 +1,162 @@
 {
-  "checked_at": "2026-12-16T17:57:55+08:00",
+  "checked_at": "2026-12-17T10:39:11+08:00",
   "mode": "daily",
   "environment": "GitHub 标准 Linux 云端",
-  "catalog_entries": 4338,
+  "catalog_entries": 4358,
   "sampled": 24,
   "counts": {
-    "decoded": 17,
-    "failed": 7
+    "decoded": 19,
+    "failed": 1,
+    "blocked": 4
   },
   "ipv6_literal_deferred": 55,
   "network_policy": "IPv6 字面量跳过云端检测，家庭测试前不作失败判定；主机名地址仍按云端实际结果记录。",
-  "attempts": 31,
-  "recovered_on_retry": 0,
+  "attempts": 26,
+  "recovered_on_retry": 1,
   "boundary": "轮换抽检；IPv6 待家庭复核；失败不等于家庭网络不可用；不识别广告或错误频道；不自动删源",
   "results": [
     {
-      "id": "052c656af30710da",
-      "name": "CCTV-4K",
+      "id": "3df5e41c22e9ff3b",
+      "name": "央视风云剧场",
       "group": "央视",
       "status": "decoded",
       "frames": 4,
       "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
     },
     {
-      "id": "268e25af64461b5b",
-      "name": "CCTV-5 体育",
+      "id": "f84c7d990210c7c6",
+      "name": "央视风云足球",
       "group": "央视",
       "status": "decoded",
       "frames": 4,
       "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
     },
     {
-      "id": "158e67dcf697fb0b",
-      "name": "CCTV-5+ 体育赛事",
+      "id": "94254fb8a1a692b8",
+      "name": "央视风云音乐",
       "group": "央视",
       "status": "decoded",
       "frames": 4,
       "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
     },
     {
-      "id": "22c6ca19a388959b",
-      "name": "CCTV-6 电影",
+      "id": "a4d7e5e5f29c7268",
+      "name": "央视高尔夫网球",
       "group": "央视",
-      "status": "failed",
-      "reason": "云端 16 秒内未完成采样，需家庭网络复核",
+      "status": "decoded",
+      "frames": 4,
+      "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
+    },
+    {
+      "id": "111ace19358a8a04",
+      "name": "三沙卫视",
+      "group": "卫视",
+      "status": "decoded",
+      "frames": 4,
+      "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
+    },
+    {
+      "id": "01cc34f40c776940",
+      "name": "东南卫视",
+      "group": "卫视",
+      "status": "decoded",
+      "frames": 4,
+      "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
+    },
+    {
+      "id": "71d850de43ee7dc5",
+      "name": "东方卫视",
+      "group": "卫视",
+      "status": "decoded",
+      "frames": 4,
+      "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
+    },
+    {
+      "id": "9bc82174a453d2c4",
+      "name": "东方卫视4K",
+      "group": "卫视",
+      "status": "decoded",
+      "frames": 4,
+      "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
+    },
+    {
+      "id": "40e28b6d5164b235",
+      "name": "云南卫视",
+      "group": "卫视",
+      "status": "decoded",
+      "frames": 4,
+      "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
+    },
+    {
+      "id": "bc0a05628a818d99",
+      "name": "人间卫视",
+      "group": "卫视",
+      "status": "decoded",
+      "frames": 4,
+      "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
+    },
+    {
+      "id": "2cd7cbfaf55fa124",
+      "name": "兵团卫视",
+      "group": "卫视",
+      "status": "decoded",
+      "frames": 4,
+      "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
+    },
+    {
+      "id": "167d097fa17833ef",
+      "name": "内蒙古卫视",
+      "group": "卫视",
+      "status": "decoded",
+      "frames": 4,
+      "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
+    },
+    {
+      "id": "03e639c9fc34b507",
+      "name": "北京卫视",
+      "group": "卫视",
+      "status": "decoded",
+      "frames": 4,
+      "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告",
       "attempts": 2,
       "initial_status": "failed"
     },
     {
-      "id": "3ffc98aece44c434",
-      "name": "CCTV-7 国防军事",
-      "group": "央视",
-      "status": "failed",
-      "reason": "云端 16 秒内未完成采样，需家庭网络复核",
-      "attempts": 2,
-      "initial_status": "failed"
-    },
-    {
-      "id": "14abb40e03a23b75",
-      "name": "CCTV-8 电视剧",
-      "group": "央视",
+      "id": "965947dcf85b156b",
+      "name": "厦门卫视",
+      "group": "卫视",
       "status": "decoded",
       "frames": 4,
       "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
     },
     {
-      "id": "1bdcf09d06c66f40",
-      "name": "CCTV-8K",
-      "group": "央视",
+      "id": "0e40e7fa1d937eec",
+      "name": "吉林卫视",
+      "group": "卫视",
       "status": "decoded",
       "frames": 4,
       "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
     },
     {
-      "id": "09fba1a1e8a65c6b",
-      "name": "CCTV-9 纪录",
-      "group": "央视",
-      "status": "failed",
-      "reason": "云端 16 秒内未完成采样，需家庭网络复核",
-      "attempts": 2,
-      "initial_status": "failed"
+      "id": "363b1bc36314aff1",
+      "name": "四川卫视",
+      "group": "卫视",
+      "status": "decoded",
+      "frames": 4,
+      "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
     },
     {
-      "id": "94595bf08ae4f1fa",
-      "name": "CCTV怀旧剧场",
-      "group": "央视",
+      "id": "02cb3d9d6781b11c",
+      "name": "大湾区卫视",
+      "group": "卫视",
+      "status": "decoded",
+      "frames": 4,
+      "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
+    },
+    {
+      "id": "20573fa9e47ab53c",
+      "name": "天津卫视",
+      "group": "卫视",
       "status": "failed",
       "frames": 0,
       "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
@@ -92,130 +164,48 @@
       "initial_status": "failed"
     },
     {
-      "id": "d52ab48a077c69ab",
-      "name": "CCTV文化精品",
-      "group": "央视",
-      "status": "failed",
-      "frames": 0,
-      "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
-      "attempts": 2,
-      "initial_status": "failed"
-    },
-    {
-      "id": "2995d7c0cad2eb32",
-      "name": "CCTV第一剧场",
-      "group": "央视",
-      "status": "failed",
-      "frames": 0,
-      "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
-      "attempts": 2,
-      "initial_status": "failed"
-    },
-    {
-      "id": "28570e470e6a7304",
-      "name": "央视世界地理",
-      "group": "央视",
-      "status": "decoded",
-      "frames": 4,
-      "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
-    },
-    {
-      "id": "36575d1f87e38356",
-      "name": "央视兵器科技",
-      "group": "央视",
-      "status": "decoded",
-      "frames": 4,
-      "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
-    },
-    {
-      "id": "a803576f0c9bfe39",
-      "name": "央视卫生健康",
-      "group": "央视",
-      "status": "decoded",
-      "frames": 4,
-      "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
-    },
-    {
-      "id": "a29705b007736055",
-      "name": "央视台球",
-      "group": "央视",
-      "status": "decoded",
-      "frames": 4,
-      "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
-    },
-    {
-      "id": "0c01ef55eb528f13",
-      "name": "央视女性时尚",
-      "group": "央视",
-      "status": "failed",
-      "frames": 0,
-      "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
-      "attempts": 2,
-      "initial_status": "failed"
-    },
-    {
-      "id": "7b90e89bb22727ff",
-      "name": "央视怀旧剧场",
-      "group": "央视",
-      "status": "decoded",
-      "frames": 4,
-      "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
-    },
-    {
-      "id": "34c9250d762aff48",
-      "name": "央视文化精品",
-      "group": "央视",
-      "status": "decoded",
-      "frames": 4,
-      "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
-    },
-    {
-      "id": "02a83291ba0fffeb",
-      "name": "CBS WFSB",
+      "id": "6298e41fd2ce5bd3",
+      "name": "CC-TV",
       "group": "美国",
       "status": "decoded",
       "frames": 4,
       "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
     },
     {
-      "id": "9accfcc0b307d862",
-      "name": "CBS WHIO-TV",
+      "id": "957bd9a52899a02f",
+      "name": "CCX1",
+      "group": "美国",
+      "status": "blocked",
+      "reason": "云端遇到授权、地区限制或限流；不扣健康分"
+    },
+    {
+      "id": "f771a2b857194cdb",
+      "name": "CFM TV Channel 98",
       "group": "美国",
       "status": "decoded",
       "frames": 4,
       "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
     },
     {
-      "id": "a46b87ce3c77b0c9",
-      "name": "CBS WJAX-TV",
+      "id": "02ee0c5a74c2ce9c",
+      "name": "CGTV",
       "group": "美国",
-      "status": "decoded",
-      "frames": 4,
-      "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
+      "status": "blocked",
+      "reason": "云端遇到授权、地区限制或限流；不扣健康分"
     },
     {
-      "id": "ff38a0ef57d6c20e",
-      "name": "CBS WKYT-TV",
+      "id": "30d2a625d3a5765e",
+      "name": "CMAC 1",
       "group": "美国",
-      "status": "decoded",
-      "frames": 4,
-      "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
+      "status": "blocked",
+      "reason": "云端遇到授权、地区限制或限流；不扣健康分"
     },
     {
-      "id": "e29d5218e2add377",
-      "name": "CBS WTKR",
+      "id": "bad474058f8bf04a",
+      "name": "CMAC 2",
       "group": "美国",
-      "status": "decoded",
-      "frames": 4,
-      "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
-    },
-    {
-      "id": "8416e451276bdcb2",
-      "name": "CBS WTVR-TV",
-      "group": "美国",
-      "status": "decoded",
-      "frames": 4,
-      "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
+      "status": "blocked",
+      "reason": "云端遇到授权、地区限制或限流；不扣健康分"
     }
   ]
 }

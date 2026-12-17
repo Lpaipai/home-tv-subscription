@@ -1,10 +1,11 @@
 {
-  "checked_at": "2026-12-16T09:57:56+00:00",
+  "checked_at": "2026-12-17T02:39:11+00:00",
   "mode": "candidate_decode_then_publish",
   "sampled": 12,
   "attempts": 16,
   "counts": {
-    "failed": 11,
+    "failed": 8,
+    "blocked": 3,
     "decoded": 1
   },
   "visual_checked": 1,
@@ -17,81 +18,73 @@
   "rule": "启用的候选本次最终解码通过后自动加入原订阅；排除名单优先；未核对节目身份，错台由用户反馈后排除。",
   "results": [
     {
-      "id": "e014e9cb5a1fd45e",
-      "name": "广东珠江",
-      "group": "地方",
-      "status": "failed",
-      "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
-      "visual_blocked": false
-    },
-    {
-      "id": "e187f9b0d499d31a",
-      "name": "广东新闻",
-      "group": "地方",
-      "status": "failed",
-      "reason": "云端 16 秒内未完成采样，需家庭网络复核",
-      "visual_blocked": false
-    },
-    {
-      "id": "f1f99c31c9bd23bc",
-      "name": "广东新闻",
-      "group": "地方",
-      "status": "failed",
-      "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
-      "visual_blocked": false
-    },
-    {
-      "id": "1b1946c73250837b",
-      "name": "广东珠江",
-      "group": "地方",
-      "status": "failed",
-      "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
-      "visual_blocked": false
-    },
-    {
-      "id": "1bc4ce53cbd70dd0",
-      "name": "广东珠江",
-      "group": "地方",
-      "status": "failed",
-      "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
-      "visual_blocked": false
-    },
-    {
-      "id": "5acdc253b4512d2b",
-      "name": "海南卫视",
+      "id": "5ef6ca5f4a2e66f9",
+      "name": "大湾区卫视",
       "group": "卫视",
       "status": "failed",
       "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
       "visual_blocked": false
     },
     {
-      "id": "3d3e1de12248947f",
-      "name": "星空卫视",
+      "id": "5f29836261bd7ca7",
+      "name": "大湾区卫视",
       "group": "卫视",
       "status": "failed",
       "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
       "visual_blocked": false
     },
     {
-      "id": "3de3958fa3118b72",
-      "name": "CCTV-5 体育",
+      "id": "e3fdb60dab45a95b",
+      "name": "CCTV-16 4K",
       "group": "央视",
       "status": "failed",
       "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
       "visual_blocked": false
     },
     {
-      "id": "3e362061801ec5ff",
-      "name": "CCTV-10 科教",
-      "group": "央视",
+      "id": "55680f2607f01869",
+      "name": "宁夏卫视",
+      "group": "卫视",
+      "status": "blocked",
+      "reason": "云端遇到授权、地区限制或限流；不扣健康分",
+      "visual_blocked": false
+    },
+    {
+      "id": "66462c9fe3ce66da",
+      "name": "深圳都市",
+      "group": "地方",
+      "status": "blocked",
+      "reason": "云端遇到授权、地区限制或限流；不扣健康分",
+      "visual_blocked": false
+    },
+    {
+      "id": "67187b5449a54c85",
+      "name": "深圳都市",
+      "group": "地方",
       "status": "failed",
       "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
       "visual_blocked": false
     },
     {
-      "id": "4c8e18e5526c91a1",
-      "name": "浙江卫视",
+      "id": "bbfcbbed609e1f1f",
+      "name": "河南卫视",
       "group": "卫视",
+      "status": "failed",
+      "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
+      "visual_blocked": false
+    },
+    {
+      "id": "3ce7a246e1381826",
+      "name": "湖北卫视",
+      "group": "卫视",
+      "status": "failed",
+      "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
+      "visual_blocked": false
+    },
+    {
+      "id": "6d4194986c96ef0c",
+      "name": "CCTV-14",
+      "group": "央视",
       "status": "decoded",
       "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告",
       "visual_status": "unknown",
@@ -99,16 +92,24 @@
       "frame_count": 2
     },
     {
-      "id": "35cb9c1a6f61c8e0",
-      "name": "福建综合",
-      "group": "其他",
+      "id": "cb5054c28e162cd3",
+      "name": "CCTV-7",
+      "group": "央视",
       "status": "failed",
       "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
       "visual_blocked": false
     },
     {
-      "id": "36708cf275ff0726",
-      "name": "山东教育",
+      "id": "d4d71e89b9cad3cb",
+      "name": "无锡都市资讯",
+      "group": "其他",
+      "status": "blocked",
+      "reason": "云端遇到授权、地区限制或限流；不扣健康分",
+      "visual_blocked": false
+    },
+    {
+      "id": "d51860223aba91f1",
+      "name": "滁州新闻综合",
       "group": "其他",
       "status": "failed",
       "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
@@ -119,7 +120,7 @@
   "promoted_decoded": 1,
   "promoted_ipv6_unverified": 0,
   "promoted_ids": [
-    "4c8e18e5526c91a1"
+    "6d4194986c96ef0c"
   ],
   "visual_mismatch_blocked": 0
 }
