@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-17T10:38:14+08:00",
+  "fetched_at": "2026-12-18T09:38:08+08:00",
   "mode": "discovery_before_decode",
   "disclaimer": "未测候选仅公开指纹；启用自动收录的地址解码通过后加入原订阅，不代表节目身份已核对。",
   "source_summaries": [
@@ -85,7 +85,7 @@
     },
     {
       "id": "jiandantv-platforms",
-      "items": 2750,
+      "items": 2591,
       "cached": false,
       "rights": "unverified",
       "mode": "decode_then_publish",
@@ -94,9 +94,9 @@
   ],
   "failures": [],
   "total_unique": 1790,
-  "not_in_main": 1359,
+  "not_in_main": 1357,
   "ipv6_literal": 115,
-  "priority_unlisted": 287,
+  "priority_unlisted": 291,
   "preview": [
     {
       "line_id": "47e4e9fbd5f8b767",
@@ -1345,17 +1345,6 @@
       ]
     },
     {
-      "line_id": "6d4194986c96ef0c",
-      "name": "CCTV-14",
-      "network": "ipv4_literal",
-      "already_in_main": false,
-      "priority": "domestic_channel_candidate",
-      "review": "pending_video_decode_content_unverified",
-      "sources": [
-        "guovin-gd"
-      ]
-    },
-    {
       "line_id": "80f74d3d5dc105c5",
       "name": "CCTV-14 少儿",
       "network": "ipv4_literal",
@@ -1752,17 +1741,6 @@
       ]
     },
     {
-      "line_id": "0a3e7eabe7fc5849",
-      "name": "CCTV-6",
-      "network": "ipv4_literal",
-      "already_in_main": false,
-      "priority": "domestic_channel_candidate",
-      "review": "pending_video_decode_content_unverified",
-      "sources": [
-        "guovin-gd"
-      ]
-    },
-    {
       "line_id": "ddd01976c3b0b813",
       "name": "CCTV-6",
       "network": "ipv4_literal",
@@ -1859,6 +1837,28 @@
       "review": "pending_video_decode_content_unverified",
       "sources": [
         "fanmingming-index"
+      ]
+    },
+    {
+      "line_id": "831876fa4cd970dd",
+      "name": "CCTV-9",
+      "network": "ipv4_literal",
+      "already_in_main": false,
+      "priority": "domestic_channel_candidate",
+      "review": "pending_video_decode_content_unverified",
+      "sources": [
+        "guovin-gd"
+      ]
+    },
+    {
+      "line_id": "9113224871b288df",
+      "name": "CCTV-9",
+      "network": "ipv4_literal",
+      "already_in_main": false,
+      "priority": "domestic_channel_candidate",
+      "review": "pending_video_decode_content_unverified",
+      "sources": [
+        "guovin-gd"
       ]
     }
   ]
