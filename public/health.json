@@ -1,21 +1,49 @@
 {
-  "checked_at": "2026-12-18T09:39:34+08:00",
+  "checked_at": "2026-12-19T09:29:57+08:00",
   "mode": "daily",
   "environment": "GitHub 标准 Linux 云端",
-  "catalog_entries": 4394,
+  "catalog_entries": 4378,
   "sampled": 24,
   "counts": {
-    "decoded": 18,
-    "failed": 6
+    "decoded": 17,
+    "failed": 7
   },
   "ipv6_literal_deferred": 55,
   "network_policy": "IPv6 字面量跳过云端检测，家庭测试前不作失败判定；主机名地址仍按云端实际结果记录。",
-  "attempts": 30,
-  "recovered_on_retry": 0,
+  "attempts": 32,
+  "recovered_on_retry": 1,
   "boundary": "轮换抽检；IPv6 待家庭复核；失败不等于家庭网络不可用；不识别广告或错误频道；不自动删源",
   "results": [
     {
-      "id": "0e4327f7fcadac7c",
+      "id": "1dc13c3fcbddb0b0",
+      "name": "大湾区卫视",
+      "group": "卫视",
+      "status": "decoded",
+      "frames": 4,
+      "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
+    },
+    {
+      "id": "2b9edb32f1aa554f",
+      "name": "天津卫视",
+      "group": "卫视",
+      "status": "failed",
+      "frames": 0,
+      "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
+      "attempts": 2,
+      "initial_status": "failed"
+    },
+    {
+      "id": "6e79faaf4ec65edb",
+      "name": "宁夏卫视",
+      "group": "卫视",
+      "status": "failed",
+      "frames": 0,
+      "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
+      "attempts": 2,
+      "initial_status": "failed"
+    },
+    {
+      "id": "24855e5820d41603",
       "name": "安徽卫视",
       "group": "卫视",
       "status": "decoded",
@@ -23,23 +51,27 @@
       "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
     },
     {
-      "id": "44283eded5282a0c",
+      "id": "702a7409c2eccbc4",
       "name": "山东卫视",
       "group": "卫视",
-      "status": "decoded",
-      "frames": 4,
-      "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
+      "status": "failed",
+      "frames": 0,
+      "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
+      "attempts": 2,
+      "initial_status": "failed"
     },
     {
-      "id": "68ab7e4472991af6",
+      "id": "6e4c7a1cbb5013fa",
       "name": "山西卫视",
       "group": "卫视",
-      "status": "decoded",
-      "frames": 4,
-      "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
+      "status": "failed",
+      "frames": 0,
+      "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
+      "attempts": 2,
+      "initial_status": "failed"
     },
     {
-      "id": "117f443fd4a262e0",
+      "id": "abb6f83e19e27ad3",
       "name": "广东卫视",
       "group": "卫视",
       "status": "decoded",
@@ -47,13 +79,12 @@
       "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
     },
     {
-      "id": "008e9a3909d1669a",
+      "id": "4f9b4c360f34f26c",
       "name": "广西卫视",
       "group": "卫视",
-      "status": "failed",
-      "reason": "云端 16 秒内未完成采样，需家庭网络复核",
-      "attempts": 2,
-      "initial_status": "failed"
+      "status": "decoded",
+      "frames": 4,
+      "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
     },
     {
       "id": "8970b729925f0520",
@@ -64,7 +95,7 @@
       "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
     },
     {
-      "id": "4e8256a1660d00ef",
+      "id": "518719991d83e8a6",
       "name": "延边卫视",
       "group": "卫视",
       "status": "decoded",
@@ -72,7 +103,7 @@
       "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
     },
     {
-      "id": "138074888dae90a2",
+      "id": "1fee7cd27e145c3c",
       "name": "新疆卫视",
       "group": "卫视",
       "status": "decoded",
@@ -80,31 +111,37 @@
       "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
     },
     {
-      "id": "12ab88b5cfeb22bb",
+      "id": "1d820d7ee78eb987",
       "name": "江苏卫视",
       "group": "卫视",
-      "status": "decoded",
-      "frames": 4,
-      "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
+      "status": "failed",
+      "frames": 0,
+      "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
+      "attempts": 2,
+      "initial_status": "failed"
     },
     {
-      "id": "03cafe326dc8311d",
+      "id": "086d3227b5547ab6",
       "name": "江西卫视",
       "group": "卫视",
-      "status": "decoded",
-      "frames": 4,
-      "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
+      "status": "failed",
+      "frames": 0,
+      "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
+      "attempts": 2,
+      "initial_status": "failed"
     },
     {
-      "id": "0774294deb1c8efe",
+      "id": "1742672dc91cb33c",
       "name": "河北卫视",
       "group": "卫视",
       "status": "decoded",
       "frames": 4,
-      "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
+      "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告",
+      "attempts": 2,
+      "initial_status": "failed"
     },
     {
-      "id": "0d21a34c93ba1532",
+      "id": "2e36110b0a1d9eaf",
       "name": "河南卫视",
       "group": "卫视",
       "status": "decoded",
@@ -112,7 +149,7 @@
       "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
     },
     {
-      "id": "069e1bd21d215571",
+      "id": "1d9706c32e78cdf4",
       "name": "浙江卫视",
       "group": "卫视",
       "status": "failed",
@@ -122,7 +159,7 @@
       "initial_status": "failed"
     },
     {
-      "id": "61c6265c7138ca53",
+      "id": "37679059245f1217",
       "name": "海南卫视",
       "group": "卫视",
       "status": "decoded",
@@ -130,92 +167,60 @@
       "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
     },
     {
-      "id": "0ee225c1ed8dcbfb",
+      "id": "0f03e311cd0c7fb5",
       "name": "深圳卫视",
       "group": "卫视",
-      "status": "failed",
-      "frames": 0,
-      "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
-      "attempts": 2,
-      "initial_status": "failed"
-    },
-    {
-      "id": "0e9bfd48e4472885",
-      "name": "湖北卫视",
-      "group": "卫视",
       "status": "decoded",
       "frames": 4,
       "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
     },
     {
-      "id": "0042b2f2d68d282a",
-      "name": "湖南卫视",
-      "group": "卫视",
-      "status": "decoded",
-      "frames": 4,
-      "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
-    },
-    {
-      "id": "1cbc0ac1fb47e937",
-      "name": "甘肃卫视",
-      "group": "卫视",
-      "status": "decoded",
-      "frames": 4,
-      "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
-    },
-    {
-      "id": "9edf202934db2d5f",
-      "name": "Fox (United States) WXMI",
+      "id": "9ce25c8191d2d87f",
+      "name": "Alkarma TV North America & Canada",
       "group": "美国",
       "status": "decoded",
       "frames": 4,
       "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
     },
     {
-      "id": "711d6f81db99eefe",
-      "name": "Fox (United States) WXXV-TV",
+      "id": "5df9a140c1c0489f",
+      "name": "Alkarma TV Praise",
       "group": "美国",
       "status": "decoded",
       "frames": 4,
       "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
     },
     {
-      "id": "7d68346724ea5122",
-      "name": "Fox (United States) West",
-      "group": "美国",
-      "status": "failed",
-      "frames": 0,
-      "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
-      "attempts": 2,
-      "initial_status": "failed"
-    },
-    {
-      "id": "57ec15b4a673d424",
-      "name": "Fox Business Network",
-      "group": "美国",
-      "status": "failed",
-      "frames": 0,
-      "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
-      "attempts": 2,
-      "initial_status": "failed"
-    },
-    {
-      "id": "a2ce26b35f935855",
-      "name": "Fox Deportes",
+      "id": "092a4f42e0509d4c",
+      "name": "Alkarma TV Talmaza Discipleship",
       "group": "美国",
       "status": "decoded",
       "frames": 4,
       "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
     },
     {
-      "id": "71594eb37f70aa3b",
-      "name": "Fox News Channel",
+      "id": "e0df909d44dc3897",
+      "name": "Alkarma TV Youth & English",
       "group": "美国",
-      "status": "failed",
-      "frames": 0,
-      "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
-      "attempts": 2,
-      "initial_status": "failed"
+      "status": "decoded",
+      "frames": 4,
+      "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
+    },
+    {
+      "id": "321c2bb61b4e1799",
+      "name": "All Reality by WE tv",
+      "group": "美国",
+      "status": "decoded",
+      "frames": 4,
+      "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
+    },
+    {
+      "id": "87b6363390fd05a4",
+      "name": "All Weddings WE tv",
+      "group": "美国",
+      "status": "decoded",
+      "frames": 4,
+      "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
     }
   ]
 }

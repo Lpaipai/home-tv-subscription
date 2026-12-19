@@ -1,11 +1,10 @@
 {
-  "checked_at": "2026-12-18T01:39:34+00:00",
+  "checked_at": "2026-12-19T01:29:58+00:00",
   "mode": "candidate_decode_then_publish",
   "sampled": 12,
   "attempts": 16,
   "counts": {
-    "failed": 8,
-    "blocked": 1,
+    "failed": 9,
     "decoded": 3
   },
   "visual_checked": 3,
@@ -18,31 +17,31 @@
   "rule": "启用的候选本次最终解码通过后自动加入原订阅；排除名单优先；未核对节目身份，错台由用户反馈后排除。",
   "results": [
     {
-      "id": "8fe973236723dc45",
-      "name": "广东民生",
+      "id": "9666c98af7cc19cf",
+      "name": "海南卫视",
+      "group": "卫视",
+      "status": "failed",
+      "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
+      "visual_blocked": false
+    },
+    {
+      "id": "982ad274ecbd53db",
+      "name": "广东珠江",
       "group": "地方",
       "status": "failed",
       "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
       "visual_blocked": false
     },
     {
-      "id": "d8e6de3e8f7776a7",
-      "name": "广东民生",
-      "group": "地方",
+      "id": "e64f2f6f1c4eb043",
+      "name": "云南卫视",
+      "group": "卫视",
       "status": "failed",
       "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
       "visual_blocked": false
     },
     {
-      "id": "e5012f7f93604189",
-      "name": "深圳少儿",
-      "group": "地方",
-      "status": "blocked",
-      "reason": "云端遇到授权、地区限制或限流；不扣健康分",
-      "visual_blocked": false
-    },
-    {
-      "id": "20c8dd9d42ddef98",
+      "id": "21b3ba0fd0cae9a0",
       "name": "大湾区卫视",
       "group": "卫视",
       "status": "failed",
@@ -50,24 +49,42 @@
       "visual_blocked": false
     },
     {
-      "id": "940575f2e20ee64d",
-      "name": "深圳都市",
+      "id": "3dd65a32f83e0f21",
+      "name": "广东民生",
+      "group": "地方",
+      "status": "failed",
+      "reason": "云端 16 秒内未完成采样，需家庭网络复核",
+      "visual_blocked": false
+    },
+    {
+      "id": "9d829c70595f4d2f",
+      "name": "广东新闻",
       "group": "地方",
       "status": "failed",
       "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
       "visual_blocked": false
     },
     {
-      "id": "942d05bf0133ae66",
-      "name": "深圳电视剧",
-      "group": "地方",
+      "id": "cc472ec152aa79f0",
+      "name": "深圳卫视",
+      "group": "卫视",
+      "status": "decoded",
+      "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告",
+      "visual_status": "unknown",
+      "visual_blocked": false,
+      "frame_count": 2
+    },
+    {
+      "id": "cdfc5483c24c8760",
+      "name": "CCTV-5 体育",
+      "group": "央视",
       "status": "failed",
       "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
       "visual_blocked": false
     },
     {
-      "id": "36c4eefb25f987f6",
-      "name": "甘肃卫视",
+      "id": "ce91d685b082f5c3",
+      "name": "天津卫视",
       "group": "卫视",
       "status": "decoded",
       "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告",
@@ -76,8 +93,8 @@
       "frame_count": 2
     },
     {
-      "id": "3848ed8b1ff36df2",
-      "name": "河北卫视",
+      "id": "d015b58d1f11a4f3",
+      "name": "贵州卫视",
       "group": "卫视",
       "status": "decoded",
       "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告",
@@ -86,34 +103,16 @@
       "frame_count": 2
     },
     {
-      "id": "71ffe38351a908b8",
-      "name": "陕西卫视",
-      "group": "卫视",
-      "status": "failed",
-      "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
-      "visual_blocked": false
-    },
-    {
-      "id": "35fc95c99c9fa0a9",
-      "name": "吉林卫视",
-      "group": "卫视",
-      "status": "decoded",
-      "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告",
-      "visual_status": "unknown",
-      "visual_blocked": false,
-      "frame_count": 2
-    },
-    {
-      "id": "0c8cb3de26dea4f6",
-      "name": "济南教育",
+      "id": "eea1b7fc0294dea0",
+      "name": "福建经视",
       "group": "其他",
       "status": "failed",
       "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
       "visual_blocked": false
     },
     {
-      "id": "0cd8aa54d50cf8bf",
-      "name": "平湖新闻综合",
+      "id": "eecfbadfb2b82d48",
+      "name": "宁夏经济",
       "group": "其他",
       "status": "failed",
       "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
@@ -124,9 +123,9 @@
   "promoted_decoded": 3,
   "promoted_ipv6_unverified": 0,
   "promoted_ids": [
-    "36c4eefb25f987f6",
-    "3848ed8b1ff36df2",
-    "35fc95c99c9fa0a9"
+    "cc472ec152aa79f0",
+    "ce91d685b082f5c3",
+    "d015b58d1f11a4f3"
   ],
   "visual_mismatch_blocked": 0
 }

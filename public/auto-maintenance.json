@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-18T01:40:23+00:00",
+  "checked_at": "2026-12-19T01:30:51+00:00",
   "policy": {
     "recheck_days": 7,
     "suspend_days": 14,
@@ -10,67 +10,68 @@
     "selection": "live_and_suspended_split_budget_oldest_attempt_first"
   },
   "sampled": 8,
-  "attempts": 9,
+  "attempts": 10,
   "counts": {
-    "decoded": 7,
-    "failed": 1
+    "decoded": 5,
+    "failed": 3
   },
   "state_changes": {
-    "active": 7,
-    "probation": 1
+    "active": 5,
+    "suspended": 3
   },
   "suspended_total": 11,
   "rule": "两不同日期失败、距最近成功超过14天才停用；未抽到的源不因过期直接删除；受限或跳过不计失败；停用源可自动恢复。",
   "results": [
     {
-      "id": "8c8d6edc8f8103ca",
-      "name": "山西卫视",
+      "id": "89756f856f9b3b51",
+      "name": "CCTV-4",
       "status": "decoded",
       "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
     },
     {
-      "id": "9e02e732c092b7a1",
-      "name": "无线新闻",
+      "id": "8bb1548292a1c661",
+      "name": "CCTV-2",
       "status": "decoded",
       "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
     },
     {
-      "id": "05b628571b033b72",
-      "name": "永昌综合",
+      "id": "ab4efdf0bad150c7",
+      "name": "翡翠台",
+      "status": "decoded",
+      "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
+    },
+    {
+      "id": "ab518d6cdd4e50d5",
+      "name": "邢台综合",
+      "status": "decoded",
+      "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
+    },
+    {
+      "id": "581ae05fbae0c153",
+      "name": "广东珠江",
       "status": "failed",
       "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
       "attempts": 2
     },
     {
-      "id": "18bd680b1e8ac72d",
-      "name": "贵州卫视",
-      "status": "decoded",
-      "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
+      "id": "3dd65a32f83e0f21",
+      "name": "广东民生",
+      "status": "failed",
+      "reason": "云端 16 秒内未完成采样，需家庭网络复核",
+      "attempts": 2
     },
     {
-      "id": "1985a3c45cb26ebf",
-      "name": "河北卫视",
-      "status": "decoded",
-      "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
+      "id": "37704c682b0e4d9d",
+      "name": "CCTV-8",
+      "status": "failed",
+      "reason": "云端未完成至少 3 帧解码，需家庭网络复核"
     },
     {
-      "id": "2b5083e02f6a39eb",
-      "name": "中国蓝新闻",
-      "status": "decoded",
-      "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
-    },
-    {
-      "id": "4248c1ef7ba5446c",
-      "name": "四川卫视",
-      "status": "decoded",
-      "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
-    },
-    {
-      "id": "43fa6cf97fea3775",
-      "name": "江苏卫视",
+      "id": "bd6bb3e8a7dbb0bc",
+      "name": "辽宁卫视",
       "status": "decoded",
       "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
     }
   ],
-  "renewed_by_formal_checks": 0
+  "renewed_by_formal_checks": 1
 }
