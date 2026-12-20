@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-19T09:31:32+08:00",
+  "generated_at": "2026-12-20T09:17:47+08:00",
   "disclaimer": "试用列表未逐条核对节目；人工画面核对不代表播放许可、家庭网络可用或长期稳定。",
-  "preview_lines": 1153,
+  "preview_lines": 1150,
   "manual_content_checked_lines": 0,
   "missing_channels": [],
   "auto_missing_channels": [
@@ -110,19 +110,6 @@
       "rights_status": "not_verified"
     },
     {
-      "name": "CCTV-5 体育",
-      "line_id": "d7573ee5e2ad0f05",
-      "network": "ipv4_literal",
-      "cloud_decoded_recently": true,
-      "selection_mode": "fixed",
-      "line_role": "backup_trial",
-      "source_note": "candidate-guovin-gd",
-      "cloud_checked_at": "2026-11-10T04:15:27+00:00",
-      "device_verification": null,
-      "content_status": "pending_manual_review",
-      "rights_status": "not_verified"
-    },
-    {
       "name": "CCTV-5+ 体育赛事",
       "line_id": "e9cb527b073624a9",
       "network": "ipv4_literal",
@@ -208,19 +195,6 @@
       "rights_status": "not_verified"
     },
     {
-      "name": "CCTV-9 纪录",
-      "line_id": "9f4fefacd1a1f22a",
-      "network": "ipv4_literal",
-      "cloud_decoded_recently": true,
-      "selection_mode": "fixed",
-      "line_role": "backup_trial",
-      "source_note": "candidate-guovin-gd",
-      "cloud_checked_at": "2026-11-10T09:03:33+00:00",
-      "device_verification": null,
-      "content_status": "pending_manual_review",
-      "rights_status": "not_verified"
-    },
-    {
       "name": "CCTV-10 科教",
       "line_id": "18a1ecd7fecbb656",
       "network": "ipv4_literal",
@@ -268,6 +242,19 @@
         "audio_video_output": "passed_short_sample",
         "content_observation": "not_fully_verified"
       },
+      "content_status": "pending_manual_review",
+      "rights_status": "not_verified"
+    },
+    {
+      "name": "CCTV-12 社会与法",
+      "line_id": "13ecf77b45106c86",
+      "network": "ipv4_literal",
+      "cloud_decoded_recently": true,
+      "selection_mode": "fixed",
+      "line_role": "backup_trial",
+      "source_note": "candidate-guovin-gd",
+      "cloud_checked_at": "2026-11-04T15:16:29+00:00",
+      "device_verification": null,
       "content_status": "pending_manual_review",
       "rights_status": "not_verified"
     },
@@ -609,19 +596,6 @@
       "rights_status": "not_verified"
     },
     {
-      "name": "东方卫视",
-      "line_id": "e759f8f929760f59",
-      "network": "ipv4_literal",
-      "cloud_decoded_recently": true,
-      "selection_mode": "fixed",
-      "line_role": "backup_trial",
-      "source_note": "candidate-guovin-gd",
-      "cloud_checked_at": "2026-11-10T04:15:27+00:00",
-      "device_verification": null,
-      "content_status": "pending_manual_review",
-      "rights_status": "not_verified"
-    },
-    {
       "name": "西藏卫视",
       "line_id": "e2b01e46b3934cfe",
       "network": "ipv4_literal",
@@ -841,19 +815,6 @@
       "line_role": "same_source_trial",
       "source_note": "APTV 101.35.240.114:88 同源候选",
       "cloud_checked_at": null,
-      "device_verification": null,
-      "content_status": "pending_manual_review",
-      "rights_status": "not_verified"
-    },
-    {
-      "name": "山东卫视",
-      "line_id": "d8e72ab03f3e15f8",
-      "network": "ipv4_literal",
-      "cloud_decoded_recently": true,
-      "selection_mode": "fixed",
-      "line_role": "backup_trial",
-      "source_note": "candidate-guovin-gd",
-      "cloud_checked_at": "2026-11-10T04:15:27+00:00",
       "device_verification": null,
       "content_status": "pending_manual_review",
       "rights_status": "not_verified"

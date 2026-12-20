@@ -1,23 +1,33 @@
 {
-  "checked_at": "2026-12-19T01:29:58+00:00",
+  "checked_at": "2026-12-20T01:16:27+00:00",
   "mode": "candidate_decode_then_publish",
   "sampled": 12,
   "attempts": 16,
   "counts": {
-    "failed": 9,
-    "decoded": 3
+    "blocked": 2,
+    "failed": 8,
+    "decoded": 2
   },
-  "visual_checked": 3,
+  "visual_checked": 1,
   "visual_counts": {
-    "unknown": 3
+    "unsupported": 1,
+    "unknown": 1
   },
   "visual_holds_total": 0,
   "visual_note": "每轮最多3条候选做 OCR；疑似错台跨轮拦截，直到重新识别匹配。未知或未测不能解除旧拦截；截图不上传。",
-  "eligible_for_auto_publish": 3,
+  "eligible_for_auto_publish": 2,
   "rule": "启用的候选本次最终解码通过后自动加入原订阅；排除名单优先；未核对节目身份，错台由用户反馈后排除。",
   "results": [
     {
-      "id": "9666c98af7cc19cf",
+      "id": "a296729e1729edb1",
+      "name": "广东民生",
+      "group": "地方",
+      "status": "blocked",
+      "reason": "云端遇到授权、地区限制或限流；不扣健康分",
+      "visual_blocked": false
+    },
+    {
+      "id": "a7ea4a7928689192",
       "name": "海南卫视",
       "group": "卫视",
       "status": "failed",
@@ -25,23 +35,31 @@
       "visual_blocked": false
     },
     {
-      "id": "982ad274ecbd53db",
-      "name": "广东珠江",
-      "group": "地方",
-      "status": "failed",
-      "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
+      "id": "4f44dc8fb4fdfdd8",
+      "name": "兵团卫视",
+      "group": "卫视",
+      "status": "blocked",
+      "reason": "云端遇到授权、地区限制或限流；不扣健康分",
       "visual_blocked": false
     },
     {
-      "id": "e64f2f6f1c4eb043",
-      "name": "云南卫视",
+      "id": "84389090f5d26361",
+      "name": "海南卫视",
       "group": "卫视",
       "status": "failed",
       "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
       "visual_blocked": false
     },
     {
-      "id": "21b3ba0fd0cae9a0",
+      "id": "b0c16b53b82e37f9",
+      "name": "深圳少儿",
+      "group": "地方",
+      "status": "failed",
+      "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
+      "visual_blocked": false
+    },
+    {
+      "id": "d381d3c9caa0b4ee",
       "name": "大湾区卫视",
       "group": "卫视",
       "status": "failed",
@@ -49,43 +67,34 @@
       "visual_blocked": false
     },
     {
-      "id": "3dd65a32f83e0f21",
-      "name": "广东民生",
-      "group": "地方",
-      "status": "failed",
-      "reason": "云端 16 秒内未完成采样，需家庭网络复核",
-      "visual_blocked": false
-    },
-    {
-      "id": "9d829c70595f4d2f",
-      "name": "广东新闻",
-      "group": "地方",
+      "id": "d1c5b7093f4927f9",
+      "name": "河北卫视",
+      "group": "卫视",
       "status": "failed",
       "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
       "visual_blocked": false
     },
     {
-      "id": "cc472ec152aa79f0",
-      "name": "深圳卫视",
-      "group": "卫视",
-      "status": "decoded",
-      "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告",
-      "visual_status": "unknown",
-      "visual_blocked": false,
-      "frame_count": 2
-    },
-    {
-      "id": "cdfc5483c24c8760",
-      "name": "CCTV-5 体育",
+      "id": "4ce71daca94f99f6",
+      "name": "CCTV-5+ 体育赛事",
       "group": "央视",
       "status": "failed",
       "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
       "visual_blocked": false
     },
     {
-      "id": "ce91d685b082f5c3",
-      "name": "天津卫视",
+      "id": "4d9d96f9b19f2aac",
+      "name": "东南卫视",
       "group": "卫视",
+      "status": "decoded",
+      "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告",
+      "visual_status": "unsupported",
+      "visual_blocked": false
+    },
+    {
+      "id": "4e3aa14c5b5d6f55",
+      "name": "CCTV-3",
+      "group": "央视",
       "status": "decoded",
       "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告",
       "visual_status": "unknown",
@@ -93,39 +102,28 @@
       "frame_count": 2
     },
     {
-      "id": "d015b58d1f11a4f3",
-      "name": "贵州卫视",
-      "group": "卫视",
-      "status": "decoded",
-      "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告",
-      "visual_status": "unknown",
-      "visual_blocked": false,
-      "frame_count": 2
-    },
-    {
-      "id": "eea1b7fc0294dea0",
-      "name": "福建经视",
+      "id": "70fad9846cd9c7d6",
+      "name": "宿州新闻综合",
       "group": "其他",
       "status": "failed",
       "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
       "visual_blocked": false
     },
     {
-      "id": "eecfbadfb2b82d48",
-      "name": "宁夏经济",
+      "id": "718958fb729d9a67",
+      "name": "安徽国际",
       "group": "其他",
       "status": "failed",
       "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
       "visual_blocked": false
     }
   ],
-  "promoted": 3,
-  "promoted_decoded": 3,
+  "promoted": 2,
+  "promoted_decoded": 2,
   "promoted_ipv6_unverified": 0,
   "promoted_ids": [
-    "cc472ec152aa79f0",
-    "ce91d685b082f5c3",
-    "d015b58d1f11a4f3"
+    "4d9d96f9b19f2aac",
+    "4e3aa14c5b5d6f55"
   ],
   "visual_mismatch_blocked": 0
 }
