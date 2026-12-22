@@ -1,60 +1,45 @@
 {
-  "checked_at": "2026-12-21T01:29:14+00:00",
+  "checked_at": "2026-12-22T03:27:57+00:00",
   "mode": "daily_movie_targeted",
   "environment": "GitHub 标准 Linux 云端",
-  "catalog_entries": 375,
+  "catalog_entries": 374,
   "sampled": 12,
-  "attempts": 12,
+  "attempts": 13,
   "counts": {
-    "decoded": 12
+    "failed": 1,
+    "decoded": 11
   },
   "family_channels_tested": [],
   "candidate_channels_tested": [
     "CCTV-6 电影",
-    "Lifetime Movies",
-    "The Movie Channel",
-    "亮哥讲电影2",
-    "伦帝电影说",
-    "俗哥看电影",
-    "冒险电影放映厅",
-    "梁家辉电影",
-    "楚门聊电影",
-    "止戈电影",
-    "武侠电影放映厅",
-    "每日好电影V"
+    "冯小刚电影",
+    "刘哔电影",
+    "刘德华电影",
+    "前任电影",
+    "动画电影放映厅",
+    "博然讲电影",
+    "发条张的电影最TOP",
+    "古天乐电影",
+    "古装武侠电影",
+    "史泰龙电影",
+    "史诗级科幻电影-阿凡达"
   ],
   "boundary": "视频与音频分别进行短时解码；不识别电影片名或节目身份，不证明家庭网络可用、版权许可或长期稳定。",
   "results": [
     {
-      "id": "8675218a453c3371",
+      "id": "0af09c24d8ba4a4c",
       "name": "CCTV-6 电影",
       "group": "央视",
       "video_status": "decoded",
-      "audio_status": "decoded",
-      "status": "decoded",
-      "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
+      "audio_status": "failed",
+      "status": "failed",
+      "reason": "视频已通过，但音频未通过：未完成音频流解码，需家庭网络复核",
+      "attempts": 2,
+      "initial_status": "failed"
     },
     {
-      "id": "b18300af74232fdb",
-      "name": "Lifetime Movies",
-      "group": "美国",
-      "video_status": "decoded",
-      "audio_status": "decoded",
-      "status": "decoded",
-      "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
-    },
-    {
-      "id": "e62db498e5d22e36",
-      "name": "The Movie Channel",
-      "group": "美国",
-      "video_status": "decoded",
-      "audio_status": "decoded",
-      "status": "decoded",
-      "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
-    },
-    {
-      "id": "54564d4525d6bfc6",
-      "name": "梁家辉电影",
+      "id": "e9a531ffdbde90c8",
+      "name": "冯小刚电影",
       "group": "影人专场",
       "video_status": "decoded",
       "audio_status": "decoded",
@@ -62,8 +47,8 @@
       "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
     },
     {
-      "id": "f2ca9b496d075996",
-      "name": "楚门聊电影",
+      "id": "28d479fc31baee2d",
+      "name": "刘哔电影",
       "group": "综合影院",
       "video_status": "decoded",
       "audio_status": "decoded",
@@ -71,8 +56,17 @@
       "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
     },
     {
-      "id": "ae9fa5b0a2b87885",
-      "name": "止戈电影",
+      "id": "5d08eb3815751d80",
+      "name": "刘德华电影",
+      "group": "影人专场",
+      "video_status": "decoded",
+      "audio_status": "decoded",
+      "status": "decoded",
+      "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
+    },
+    {
+      "id": "48b6333c4e5a3193",
+      "name": "前任电影",
       "group": "综合影院",
       "video_status": "decoded",
       "audio_status": "decoded",
@@ -80,8 +74,44 @@
       "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
     },
     {
-      "id": "9b3dfcedda152a52",
-      "name": "武侠电影放映厅",
+      "id": "cbb061f870180a22",
+      "name": "动画电影放映厅",
+      "group": "综合影院",
+      "video_status": "decoded",
+      "audio_status": "decoded",
+      "status": "decoded",
+      "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
+    },
+    {
+      "id": "19d1d2c426d4e973",
+      "name": "博然讲电影",
+      "group": "综合影院",
+      "video_status": "decoded",
+      "audio_status": "decoded",
+      "status": "decoded",
+      "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
+    },
+    {
+      "id": "db2c35eaf8e09ee0",
+      "name": "发条张的电影最TOP",
+      "group": "综合影院",
+      "video_status": "decoded",
+      "audio_status": "decoded",
+      "status": "decoded",
+      "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
+    },
+    {
+      "id": "afd4cd6d902474ab",
+      "name": "古天乐电影",
+      "group": "影人专场",
+      "video_status": "decoded",
+      "audio_status": "decoded",
+      "status": "decoded",
+      "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
+    },
+    {
+      "id": "d8939829751f495b",
+      "name": "古装武侠电影",
       "group": "类型精选",
       "video_status": "decoded",
       "audio_status": "decoded",
@@ -89,45 +119,18 @@
       "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
     },
     {
-      "id": "7152ab382770d1d1",
-      "name": "每日好电影V",
-      "group": "综合影院",
+      "id": "28277d6dffb5c2bc",
+      "name": "史泰龙电影",
+      "group": "影人专场",
       "video_status": "decoded",
       "audio_status": "decoded",
       "status": "decoded",
       "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
     },
     {
-      "id": "9ce5890a7d411eda",
-      "name": "亮哥讲电影2",
-      "group": "综合影院",
-      "video_status": "decoded",
-      "audio_status": "decoded",
-      "status": "decoded",
-      "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
-    },
-    {
-      "id": "6b7163146e571766",
-      "name": "伦帝电影说",
-      "group": "综合影院",
-      "video_status": "decoded",
-      "audio_status": "decoded",
-      "status": "decoded",
-      "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
-    },
-    {
-      "id": "e10583c6d4d8d018",
-      "name": "俗哥看电影",
-      "group": "综合影院",
-      "video_status": "decoded",
-      "audio_status": "decoded",
-      "status": "decoded",
-      "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
-    },
-    {
-      "id": "0cd29ebafeec70ea",
-      "name": "冒险电影放映厅",
-      "group": "综合影院",
+      "id": "8e33b39ae2e8cb7a",
+      "name": "史诗级科幻电影-阿凡达",
+      "group": "类型精选",
       "video_status": "decoded",
       "audio_status": "decoded",
       "status": "decoded",

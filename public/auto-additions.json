@@ -21,7 +21,7 @@
       "admission": "video_decoded",
       "accepted_at": "2026-10-23T06:24:30+00:00",
       "content_verified": false,
-      "state": "active",
+      "state": "due",
       "last_decoded_at": "2026-12-14T10:09:20+00:00",
       "last_attempt_at": "2026-12-14T10:09:20+00:00",
       "last_attempt_status": "decoded",
@@ -73,9 +73,9 @@
       "admission": "video_decoded",
       "accepted_at": "2026-10-23T06:24:30+00:00",
       "content_verified": false,
-      "state": "due",
-      "last_decoded_at": "2026-11-28T04:05:45+00:00",
-      "last_attempt_at": "2026-11-28T04:05:45+00:00",
+      "state": "active",
+      "last_decoded_at": "2026-12-22T03:28:37+00:00",
+      "last_attempt_at": "2026-12-22T03:28:37+00:00",
       "last_attempt_status": "decoded",
       "failure_days": []
     },
@@ -337,11 +337,11 @@
       "accepted_at": "2026-10-23T09:23:16+00:00",
       "content_verified": false,
       "visual_status": "unknown",
-      "last_decoded_at": "2026-11-28T04:05:45+00:00",
-      "last_attempt_at": "2026-11-28T04:05:45+00:00",
+      "last_decoded_at": "2026-12-22T03:28:37+00:00",
+      "last_attempt_at": "2026-12-22T03:28:37+00:00",
       "last_attempt_status": "decoded",
       "failure_days": [],
-      "state": "due"
+      "state": "active"
     },
     "92bb289e8785ca44": {
       "name": "CCTV-7",
@@ -2849,12 +2849,13 @@
       "content_verified": false,
       "visual_status": "unsupported",
       "last_decoded_at": "2026-11-08T02:38:20+00:00",
-      "last_attempt_at": "2026-12-14T10:09:20+00:00",
+      "last_attempt_at": "2026-12-22T03:28:37+00:00",
       "last_attempt_status": "failed",
       "failure_days": [
         "2026-11-18",
         "2026-12-07",
-        "2026-12-14"
+        "2026-12-14",
+        "2026-12-22"
       ],
       "state": "suspended"
     },
@@ -2910,7 +2911,7 @@
       "last_attempt_at": "2026-12-14T10:09:20+00:00",
       "last_attempt_status": "decoded",
       "failure_days": [],
-      "state": "active"
+      "state": "due"
     },
     "3a4df0615638abcd": {
       "name": "风云足球",
@@ -3032,13 +3033,14 @@
       "content_verified": false,
       "visual_status": "unsupported",
       "last_decoded_at": "2026-11-05T02:39:48+00:00",
-      "last_attempt_at": "2026-12-14T10:09:20+00:00",
+      "last_attempt_at": "2026-12-22T03:28:37+00:00",
       "last_attempt_status": "failed",
       "failure_days": [
         "2026-11-14",
         "2026-11-30",
         "2026-12-07",
-        "2026-12-14"
+        "2026-12-14",
+        "2026-12-22"
       ],
       "state": "suspended"
     },
@@ -3434,11 +3436,11 @@
       "accepted_at": "2026-11-04T02:32:17+00:00",
       "content_verified": false,
       "visual_status": "unsupported",
-      "last_decoded_at": "2026-12-06T04:09:44+00:00",
-      "last_attempt_at": "2026-12-06T04:09:44+00:00",
+      "last_decoded_at": "2026-12-22T03:27:50+00:00",
+      "last_attempt_at": "2026-12-22T03:27:50+00:00",
       "last_attempt_status": "decoded",
       "failure_days": [],
-      "state": "due"
+      "state": "active"
     },
     "89756f856f9b3b51": {
       "name": "CCTV-4",
@@ -3596,11 +3598,11 @@
       "accepted_at": "2026-11-04T15:16:29+00:00",
       "content_verified": false,
       "visual_status": "unknown",
-      "last_decoded_at": "2026-11-28T04:05:45+00:00",
-      "last_attempt_at": "2026-11-28T04:05:45+00:00",
+      "last_decoded_at": "2026-12-22T03:28:37+00:00",
+      "last_attempt_at": "2026-12-22T03:28:37+00:00",
       "last_attempt_status": "decoded",
       "failure_days": [],
-      "state": "due"
+      "state": "active"
     },
     "677b40648f553652": {
       "name": "黑龙江卫视",
@@ -4329,7 +4331,7 @@
       "last_attempt_at": "2026-12-14T10:09:20+00:00",
       "last_attempt_status": "decoded",
       "failure_days": [],
-      "state": "active"
+      "state": "due"
     },
     "48e7368c9e088a12": {
       "name": "CCTV-13",
@@ -4356,7 +4358,7 @@
       "last_attempt_at": "2026-12-14T10:09:20+00:00",
       "last_attempt_status": "decoded",
       "failure_days": [],
-      "state": "active"
+      "state": "due"
     },
     "ea50b0666f29e011": {
       "name": "兴隆综合",
@@ -4650,11 +4652,11 @@
       "accepted_at": "2026-11-13T02:45:11+00:00",
       "content_verified": false,
       "visual_status": "unknown",
-      "last_decoded_at": "2026-11-28T04:05:45+00:00",
-      "last_attempt_at": "2026-11-28T04:05:45+00:00",
+      "last_decoded_at": "2026-12-22T03:28:37+00:00",
+      "last_attempt_at": "2026-12-22T03:28:37+00:00",
       "last_attempt_status": "decoded",
       "failure_days": [],
-      "state": "due"
+      "state": "active"
     },
     "99b7b4782679351d": {
       "name": "河北卫视",
@@ -4677,11 +4679,11 @@
       "accepted_at": "2026-11-13T02:45:11+00:00",
       "content_verified": false,
       "visual_status": "unknown",
-      "last_decoded_at": "2026-11-28T04:05:45+00:00",
-      "last_attempt_at": "2026-11-28T04:05:45+00:00",
+      "last_decoded_at": "2026-12-22T03:28:37+00:00",
+      "last_attempt_at": "2026-12-22T03:28:37+00:00",
       "last_attempt_status": "decoded",
       "failure_days": [],
-      "state": "due"
+      "state": "active"
     },
     "99d31fa756d53997": {
       "name": "CCTV-2",
@@ -4704,11 +4706,11 @@
       "accepted_at": "2026-11-13T02:45:11+00:00",
       "content_verified": false,
       "visual_status": "unknown",
-      "last_decoded_at": "2026-11-28T04:05:45+00:00",
-      "last_attempt_at": "2026-11-28T04:05:45+00:00",
+      "last_decoded_at": "2026-12-22T03:28:37+00:00",
+      "last_attempt_at": "2026-12-22T03:28:37+00:00",
       "last_attempt_status": "decoded",
       "failure_days": [],
-      "state": "due"
+      "state": "active"
     },
     "048097a46cc8d9bb": {
       "name": "贵州卫视",
@@ -5300,7 +5302,7 @@
       "last_attempt_at": "2026-12-14T10:09:20+00:00",
       "last_attempt_status": "decoded",
       "failure_days": [],
-      "state": "active"
+      "state": "due"
     },
     "5a78c867dd8e7365": {
       "name": "广东民生",
@@ -6546,7 +6548,7 @@
       "last_attempt_at": "2026-12-14T10:08:02+00:00",
       "last_attempt_status": "decoded",
       "failure_days": [],
-      "state": "active"
+      "state": "due"
     },
     "fac12c2fbbc6dcdc": {
       "name": "CCTV-1",
@@ -6572,7 +6574,7 @@
       "last_attempt_at": "2026-12-14T10:08:02+00:00",
       "last_attempt_status": "decoded",
       "failure_days": [],
-      "state": "active"
+      "state": "due"
     },
     "1c89f126daab9b8e": {
       "name": "东南卫视",
@@ -6598,7 +6600,7 @@
       "last_attempt_at": "2026-12-14T10:08:02+00:00",
       "last_attempt_status": "decoded",
       "failure_days": [],
-      "state": "active"
+      "state": "due"
     },
     "4c8e18e5526c91a1": {
       "name": "浙江卫视",
@@ -6879,7 +6881,8 @@
       "source": "candidate-guovin-gd",
       "region": "cn",
       "origins": [
-        "https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/result.m3u"
+        "https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/result.m3u",
+        "https://raw.githubusercontent.com/Lightconer/TVBox-Sources/main/output/live.txt"
       ],
       "admission": "video_decoded",
       "accepted_at": "2026-12-21T01:28:47+00:00",
@@ -6913,6 +6916,32 @@
       "visual_status": "unknown",
       "last_decoded_at": "2026-12-21T01:28:47+00:00",
       "last_attempt_at": "2026-12-21T01:28:47+00:00",
+      "last_attempt_status": "decoded",
+      "failure_days": [],
+      "state": "active"
+    },
+    "a68839d8a428679a": {
+      "name": "猫和老鼠",
+      "url": "https://live.ottiptv.cc/huya/11352879",
+      "directives": [],
+      "attrs": {
+        "tvg-id": "猫和老鼠",
+        "tvg-name": "猫和老鼠",
+        "tvg-logo": "https://www.xn--rgv465a.top/tvlogo/猫和老鼠.png",
+        "group-title": "🪁动画频道"
+      },
+      "group": "🪁动画频道",
+      "source": "candidate-guovin-gd",
+      "region": "cn",
+      "origins": [
+        "https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/result.m3u"
+      ],
+      "admission": "video_decoded",
+      "accepted_at": "2026-12-22T03:27:50+00:00",
+      "content_verified": false,
+      "visual_status": "unsupported",
+      "last_decoded_at": "2026-12-22T03:27:50+00:00",
+      "last_attempt_at": "2026-12-22T03:27:50+00:00",
       "last_attempt_status": "decoded",
       "failure_days": [],
       "state": "active"
