@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-22T11:26:08+08:00",
+  "fetched_at": "2026-12-23T10:42:52+08:00",
   "mode": "discovery_before_decode",
   "disclaimer": "未测候选仅公开指纹；启用自动收录的地址解码通过后加入原订阅，不代表节目身份已核对。",
   "source_summaries": [
@@ -85,8 +85,8 @@
     },
     {
       "id": "jiandantv-platforms",
-      "items": 2475,
-      "cached": true,
+      "items": 2508,
+      "cached": false,
       "rights": "unverified",
       "mode": "decode_then_publish",
       "homepage": "https://github.com/jiandantv/IPTV2026"
@@ -94,7 +94,7 @@
   ],
   "failures": [],
   "total_unique": 1790,
-  "not_in_main": 1372,
+  "not_in_main": 1347,
   "ipv6_literal": 115,
   "priority_unlisted": 282,
   "preview": [
