@@ -1,33 +1,33 @@
 {
-  "checked_at": "2026-12-24T02:52:23+00:00",
+  "checked_at": "2026-12-25T02:45:36+00:00",
   "mode": "daily_movie_targeted",
   "environment": "GitHub 标准 Linux 云端",
-  "catalog_entries": 372,
+  "catalog_entries": 375,
   "sampled": 12,
-  "attempts": 13,
+  "attempts": 15,
   "counts": {
-    "decoded": 11,
-    "failed": 1
+    "decoded": 9,
+    "failed": 3
   },
   "family_channels_tested": [],
   "candidate_channels_tested": [
     "CCTV-6 电影",
-    "哈尔滨影视",
-    "喜剧电影放映厅",
-    "喜剧电影笑不停",
+    "EBC Movie",
+    "Videoland Movie",
+    "now Baogu Movies",
     "国产动作电影",
-    "国产大片电影",
-    "国产电影-就是闹着玩的",
-    "国产科幻电影",
-    "夏洛特烦恼-国内电影-喜剧",
-    "大墨电影",
-    "安徽影视",
-    "小超讲电影"
+    "少年看电影",
+    "岳云鹏宋小宝也来演电影了？",
+    "崽崽撩电影",
+    "巨石强森电影",
+    "幕撩电影",
+    "广东影视",
+    "广州影视"
   ],
   "boundary": "视频与音频分别进行短时解码；不识别电影片名或节目身份，不证明家庭网络可用、版权许可或长期稳定。",
   "results": [
     {
-      "id": "8d2ccca45170d17d",
+      "id": "a091c9dcf07d071a",
       "name": "CCTV-6 电影",
       "group": "央视",
       "video_status": "decoded",
@@ -36,90 +36,27 @@
       "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
     },
     {
-      "id": "b7689c93c718983a",
-      "name": "哈尔滨影视",
-      "group": "地方",
+      "id": "41631dc2b1583d52",
+      "name": "EBC Movie",
+      "group": "台湾",
       "video_status": "decoded",
       "audio_status": "decoded",
       "status": "decoded",
       "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
     },
     {
-      "id": "a8cf8fba79d57d73",
-      "name": "喜剧电影放映厅",
-      "group": "类型精选",
+      "id": "6ecb25da795a28c6",
+      "name": "Videoland Movie",
+      "group": "台湾",
       "video_status": "decoded",
       "audio_status": "decoded",
       "status": "decoded",
       "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
     },
     {
-      "id": "bc5a99a3745827f6",
-      "name": "喜剧电影笑不停",
-      "group": "类型精选",
-      "video_status": "decoded",
-      "audio_status": "decoded",
-      "status": "decoded",
-      "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
-    },
-    {
-      "id": "65d37f0f70482c2e",
-      "name": "国产动作电影",
-      "group": "类型精选",
-      "video_status": "decoded",
-      "audio_status": "decoded",
-      "status": "decoded",
-      "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
-    },
-    {
-      "id": "f353ed3f5cbf12e9",
-      "name": "国产大片电影",
-      "group": "综合影院",
-      "video_status": "decoded",
-      "audio_status": "decoded",
-      "status": "decoded",
-      "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
-    },
-    {
-      "id": "2f8d9842382e3025",
-      "name": "国产电影-就是闹着玩的",
-      "group": "综合影院",
-      "video_status": "decoded",
-      "audio_status": "decoded",
-      "status": "decoded",
-      "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
-    },
-    {
-      "id": "2880ddda51ef4738",
-      "name": "国产科幻电影",
-      "group": "类型精选",
-      "video_status": "decoded",
-      "audio_status": "decoded",
-      "status": "decoded",
-      "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
-    },
-    {
-      "id": "024fd0419c620d00",
-      "name": "夏洛特烦恼-国内电影-喜剧",
-      "group": "综合影院",
-      "video_status": "decoded",
-      "audio_status": "decoded",
-      "status": "decoded",
-      "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
-    },
-    {
-      "id": "c8c7d1b8d6bfbf5e",
-      "name": "大墨电影",
-      "group": "综合影院",
-      "video_status": "decoded",
-      "audio_status": "decoded",
-      "status": "decoded",
-      "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
-    },
-    {
-      "id": "782bd3f152912a13",
-      "name": "安徽影视",
-      "group": "其他",
+      "id": "e944c65f820197c3",
+      "name": "now Baogu Movies",
+      "group": "香港",
       "video_status": "failed",
       "audio_status": "not_checked",
       "status": "failed",
@@ -128,13 +65,80 @@
       "initial_status": "failed"
     },
     {
-      "id": "72505fb3f4cfa434",
-      "name": "小超讲电影",
+      "id": "f72901e50b91d976",
+      "name": "国产动作电影",
+      "group": "类型精选",
+      "video_status": "decoded",
+      "audio_status": "decoded",
+      "status": "decoded",
+      "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
+    },
+    {
+      "id": "b8bb31fb9d54f394",
+      "name": "少年看电影",
       "group": "综合影院",
       "video_status": "decoded",
       "audio_status": "decoded",
       "status": "decoded",
       "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
+    },
+    {
+      "id": "86c2ec602d1bef24",
+      "name": "岳云鹏宋小宝也来演电影了？",
+      "group": "综合影院",
+      "video_status": "decoded",
+      "audio_status": "decoded",
+      "status": "decoded",
+      "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
+    },
+    {
+      "id": "56ab9aff313db388",
+      "name": "崽崽撩电影",
+      "group": "综合影院",
+      "video_status": "decoded",
+      "audio_status": "decoded",
+      "status": "decoded",
+      "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
+    },
+    {
+      "id": "ed1d175b5e32f60c",
+      "name": "巨石强森电影",
+      "group": "影人专场",
+      "video_status": "decoded",
+      "audio_status": "decoded",
+      "status": "decoded",
+      "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
+    },
+    {
+      "id": "5db5b0f567a58104",
+      "name": "幕撩电影",
+      "group": "综合影院",
+      "video_status": "decoded",
+      "audio_status": "decoded",
+      "status": "decoded",
+      "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
+    },
+    {
+      "id": "88706c94b227139d",
+      "name": "广东影视",
+      "group": "地方",
+      "video_status": "failed",
+      "audio_status": "not_checked",
+      "status": "failed",
+      "reason": "视频未通过：云端未完成至少 3 帧解码，需家庭网络复核",
+      "attempts": 2,
+      "initial_status": "failed"
+    },
+    {
+      "id": "29fa6b43fc8250cd",
+      "name": "广州影视",
+      "group": "其他",
+      "video_status": "failed",
+      "audio_status": "not_checked",
+      "status": "failed",
+      "reason": "视频未通过：云端未完成至少 3 帧解码，需家庭网络复核",
+      "attempts": 2,
+      "initial_status": "failed"
     }
   ]
 }

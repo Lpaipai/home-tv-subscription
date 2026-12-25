@@ -39,8 +39,8 @@
       },
       {
         "name": "CCTV-5 体育",
-        "lines": 5,
-        "txt_lines": 5
+        "lines": 4,
+        "txt_lines": 4
       },
       {
         "name": "CCTV-5+ 体育赛事",
@@ -49,8 +49,8 @@
       },
       {
         "name": "CCTV-6 电影",
-        "lines": 10,
-        "txt_lines": 10
+        "lines": 9,
+        "txt_lines": 9
       },
       {
         "name": "CCTV-7 国防军事",
@@ -59,8 +59,8 @@
       },
       {
         "name": "CCTV-8 电视剧",
-        "lines": 5,
-        "txt_lines": 5
+        "lines": 6,
+        "txt_lines": 6
       },
       {
         "name": "CCTV-9 纪录",
@@ -74,8 +74,8 @@
       },
       {
         "name": "CCTV-11 戏曲",
-        "lines": 11,
-        "txt_lines": 11
+        "lines": 8,
+        "txt_lines": 8
       },
       {
         "name": "CCTV-12 社会与法",
@@ -229,8 +229,8 @@
       },
       {
         "name": "兵团卫视",
-        "lines": 6,
-        "txt_lines": 6
+        "lines": 7,
+        "txt_lines": 7
       },
       {
         "name": "大湾区卫视",
@@ -249,28 +249,28 @@
       },
       {
         "name": "东南卫视",
-        "lines": 11,
-        "txt_lines": 11
-      },
-      {
-        "name": "甘肃卫视",
-        "lines": 7,
-        "txt_lines": 7
-      },
-      {
-        "name": "广东卫视",
         "lines": 9,
         "txt_lines": 9
       },
       {
-        "name": "广西卫视",
+        "name": "甘肃卫视",
+        "lines": 6,
+        "txt_lines": 6
+      },
+      {
+        "name": "广东卫视",
         "lines": 8,
         "txt_lines": 8
       },
       {
+        "name": "广西卫视",
+        "lines": 7,
+        "txt_lines": 7
+      },
+      {
         "name": "贵州卫视",
-        "lines": 13,
-        "txt_lines": 13
+        "lines": 12,
+        "txt_lines": 12
       },
       {
         "name": "海南卫视",
@@ -294,8 +294,8 @@
       },
       {
         "name": "湖北卫视",
-        "lines": 9,
-        "txt_lines": 9
+        "lines": 8,
+        "txt_lines": 8
       },
       {
         "name": "湖南卫视",
@@ -304,18 +304,18 @@
       },
       {
         "name": "吉林卫视",
-        "lines": 12,
-        "txt_lines": 12
+        "lines": 10,
+        "txt_lines": 10
       },
       {
         "name": "江苏卫视",
-        "lines": 17,
-        "txt_lines": 17
+        "lines": 16,
+        "txt_lines": 16
       },
       {
         "name": "江西卫视",
-        "lines": 20,
-        "txt_lines": 20
+        "lines": 17,
+        "txt_lines": 17
       },
       {
         "name": "康巴卫视",
@@ -324,8 +324,8 @@
       },
       {
         "name": "辽宁卫视",
-        "lines": 18,
-        "txt_lines": 18
+        "lines": 17,
+        "txt_lines": 17
       },
       {
         "name": "内蒙古卫视",
@@ -394,8 +394,8 @@
       },
       {
         "name": "新疆卫视",
-        "lines": 11,
-        "txt_lines": 11
+        "lines": 10,
+        "txt_lines": 10
       },
       {
         "name": "星空卫视",
@@ -404,29 +404,34 @@
       },
       {
         "name": "延边卫视",
-        "lines": 10,
-        "txt_lines": 10
+        "lines": 9,
+        "txt_lines": 9
       },
       {
         "name": "云南卫视",
-        "lines": 20,
-        "txt_lines": 20
+        "lines": 18,
+        "txt_lines": 18
       },
       {
         "name": "浙江卫视",
-        "lines": 22,
-        "txt_lines": 22
+        "lines": 21,
+        "txt_lines": 21
       },
       {
         "name": "重庆卫视",
-        "lines": 5,
-        "txt_lines": 5
+        "lines": 4,
+        "txt_lines": 4
       }
     ]
   },
   {
     "name": "广西",
     "channels": [
+      {
+        "name": "广西国际",
+        "lines": 1,
+        "txt_lines": 1
+      },
       {
         "name": "广西新闻",
         "lines": 1,
@@ -488,17 +493,7 @@
         "txt_lines": 1
       },
       {
-        "name": "苍南新闻综合",
-        "lines": 1,
-        "txt_lines": 1
-      },
-      {
         "name": "昌黎综合",
-        "lines": 1,
-        "txt_lines": 1
-      },
-      {
-        "name": "长子综合",
         "lines": 1,
         "txt_lines": 1
       },
@@ -543,17 +538,17 @@
         "txt_lines": 1
       },
       {
-        "name": "楚汉骄雄",
-        "lines": 1,
-        "txt_lines": 1
-      },
-      {
         "name": "楚雄新闻综合",
         "lines": 1,
         "txt_lines": 1
       },
       {
         "name": "春晚2025",
+        "lines": 1,
+        "txt_lines": 1
+      },
+      {
+        "name": "大时代",
         "lines": 1,
         "txt_lines": 1
       },
@@ -604,6 +599,11 @@
       },
       {
         "name": "电影功夫片",
+        "lines": 1,
+        "txt_lines": 1
+      },
+      {
+        "name": "电影贺岁",
         "lines": 1,
         "txt_lines": 1
       },
@@ -713,6 +713,11 @@
         "txt_lines": 1
       },
       {
+        "name": "福州生活",
+        "lines": 1,
+        "txt_lines": 1
+      },
+      {
         "name": "功夫电影",
         "lines": 1,
         "txt_lines": 1
@@ -764,13 +769,13 @@
       },
       {
         "name": "哈尔滨新闻综合",
-        "lines": 1,
-        "txt_lines": 1
+        "lines": 2,
+        "txt_lines": 2
       },
       {
         "name": "哈尔滨影视",
-        "lines": 2,
-        "txt_lines": 2
+        "lines": 1,
+        "txt_lines": 1
       },
       {
         "name": "海宁新闻综合",
@@ -959,13 +964,18 @@
       },
       {
         "name": "金川新闻综合",
-        "lines": 1,
-        "txt_lines": 1
+        "lines": 2,
+        "txt_lines": 2
       },
       {
         "name": "金鹰卡通",
-        "lines": 6,
-        "txt_lines": 6
+        "lines": 5,
+        "txt_lines": 5
+      },
+      {
+        "name": "金枝欲孽",
+        "lines": 1,
+        "txt_lines": 1
       },
       {
         "name": "精品体育",
@@ -984,11 +994,6 @@
       },
       {
         "name": "开化新闻综合",
-        "lines": 1,
-        "txt_lines": 1
-      },
-      {
-        "name": "来宾综合",
         "lines": 1,
         "txt_lines": 1
       },
@@ -1038,27 +1043,7 @@
         "txt_lines": 1
       },
       {
-        "name": "龙泉新闻综合",
-        "lines": 1,
-        "txt_lines": 1
-      },
-      {
-        "name": "龙游新闻综合",
-        "lines": 2,
-        "txt_lines": 2
-      },
-      {
         "name": "鹿鼎记",
-        "lines": 1,
-        "txt_lines": 1
-      },
-      {
-        "name": "玛纳斯",
-        "lines": 1,
-        "txt_lines": 1
-      },
-      {
-        "name": "玛纳斯综合",
         "lines": 1,
         "txt_lines": 1
       },
@@ -1109,11 +1094,6 @@
       },
       {
         "name": "萍乡新闻综合",
-        "lines": 1,
-        "txt_lines": 1
-      },
-      {
-        "name": "平湖新闻综合",
         "lines": 1,
         "txt_lines": 1
       },
@@ -1183,11 +1163,6 @@
         "txt_lines": 2
       },
       {
-        "name": "青田电视台",
-        "lines": 1,
-        "txt_lines": 1
-      },
-      {
         "name": "清河经济综艺",
         "lines": 1,
         "txt_lines": 1
@@ -1196,16 +1171,6 @@
         "name": "清苑新闻频道",
         "lines": 1,
         "txt_lines": 1
-      },
-      {
-        "name": "庆元新闻综合",
-        "lines": 1,
-        "txt_lines": 1
-      },
-      {
-        "name": "庆元综合",
-        "lines": 2,
-        "txt_lines": 2
       },
       {
         "name": "任丘综合",
@@ -1244,21 +1209,6 @@
       },
       {
         "name": "上海纪实人文",
-        "lines": 1,
-        "txt_lines": 1
-      },
-      {
-        "name": "上虞文化影院",
-        "lines": 1,
-        "txt_lines": 1
-      },
-      {
-        "name": "上虞新商都",
-        "lines": 1,
-        "txt_lines": 1
-      },
-      {
-        "name": "上虞新闻综合",
         "lines": 1,
         "txt_lines": 1
       },
@@ -1304,8 +1254,8 @@
       },
       {
         "name": "松阳综合",
-        "lines": 2,
-        "txt_lines": 2
+        "lines": 1,
+        "txt_lines": 1
       },
       {
         "name": "苏州4K",
@@ -1319,6 +1269,11 @@
       },
       {
         "name": "苏州文化生活",
+        "lines": 1,
+        "txt_lines": 1
+      },
+      {
+        "name": "苏州新闻综合",
         "lines": 1,
         "txt_lines": 1
       },
@@ -1343,9 +1298,19 @@
         "txt_lines": 1
       },
       {
+        "name": "天祝综合",
+        "lines": 1,
+        "txt_lines": 1
+      },
+      {
         "name": "通化电视台",
         "lines": 2,
         "txt_lines": 2
+      },
+      {
+        "name": "陀枪师姐",
+        "lines": 1,
+        "txt_lines": 1
       },
       {
         "name": "王晶电影",
@@ -1354,11 +1319,6 @@
       },
       {
         "name": "旺苍新闻综合",
-        "lines": 1,
-        "txt_lines": 1
-      },
-      {
-        "name": "文成新闻综合",
         "lines": 1,
         "txt_lines": 1
       },
@@ -1374,8 +1334,8 @@
       },
       {
         "name": "武义新闻综合",
-        "lines": 2,
-        "txt_lines": 2
+        "lines": 1,
+        "txt_lines": 1
       },
       {
         "name": "西安商务资讯",
@@ -1398,7 +1358,12 @@
         "txt_lines": 1
       },
       {
-        "name": "象山新闻综合",
+        "name": "洗冤录",
+        "lines": 1,
+        "txt_lines": 1
+      },
+      {
+        "name": "象山综合",
         "lines": 1,
         "txt_lines": 1
       },
@@ -1408,17 +1373,7 @@
         "txt_lines": 1
       },
       {
-        "name": "萧山新闻综合",
-        "lines": 1,
-        "txt_lines": 1
-      },
-      {
         "name": "新昌生活",
-        "lines": 1,
-        "txt_lines": 1
-      },
-      {
-        "name": "新昌新闻综合",
         "lines": 1,
         "txt_lines": 1
       },
@@ -1439,6 +1394,11 @@
       },
       {
         "name": "新疆8台",
+        "lines": 1,
+        "txt_lines": 1
+      },
+      {
+        "name": "新闻综合",
         "lines": 1,
         "txt_lines": 1
       },
@@ -1488,39 +1448,29 @@
         "txt_lines": 1
       },
       {
-        "name": "永嘉新闻综合",
-        "lines": 1,
-        "txt_lines": 1
-      },
-      {
         "name": "优漫卡通",
         "lines": 2,
         "txt_lines": 2
       },
       {
-        "name": "余杭未来E",
-        "lines": 2,
-        "txt_lines": 2
-      },
-      {
         "name": "余杭综合",
-        "lines": 2,
-        "txt_lines": 2
+        "lines": 1,
+        "txt_lines": 1
       },
       {
         "name": "余姚新闻综合",
-        "lines": 2,
-        "txt_lines": 2
+        "lines": 1,
+        "txt_lines": 1
       },
       {
         "name": "余姚综合",
-        "lines": 3,
-        "txt_lines": 3
+        "lines": 1,
+        "txt_lines": 1
       },
       {
         "name": "云和新闻综合",
-        "lines": 2,
-        "txt_lines": 2
+        "lines": 1,
+        "txt_lines": 1
       },
       {
         "name": "云南都市",
@@ -1589,8 +1539,8 @@
       },
       {
         "name": "浙江钱江",
-        "lines": 2,
-        "txt_lines": 2
+        "lines": 1,
+        "txt_lines": 1
       },
       {
         "name": "浙江钱江都市",
@@ -1608,14 +1558,9 @@
         "txt_lines": 4
       },
       {
-        "name": "浙江遂昌",
-        "lines": 1,
-        "txt_lines": 1
-      },
-      {
         "name": "浙江新闻",
-        "lines": 3,
-        "txt_lines": 3
+        "lines": 4,
+        "txt_lines": 4
       },
       {
         "name": "浙江休闲台",
@@ -1624,16 +1569,6 @@
       },
       {
         "name": "甄子丹电影",
-        "lines": 1,
-        "txt_lines": 1
-      },
-      {
-        "name": "镇江二套社会民生",
-        "lines": 1,
-        "txt_lines": 1
-      },
-      {
-        "name": "镇江新闻综合",
         "lines": 1,
         "txt_lines": 1
       },
@@ -1648,9 +1583,9 @@
         "txt_lines": 1
       },
       {
-        "name": "诸暨新闻综合",
-        "lines": 2,
-        "txt_lines": 2
+        "name": "周星驰电影",
+        "lines": 1,
+        "txt_lines": 1
       },
       {
         "name": "罪犯电影",
@@ -1658,12 +1593,12 @@
         "txt_lines": 1
       },
       {
-        "name": "嵊州新闻综合",
-        "lines": 1,
-        "txt_lines": 1
+        "name": "亳州农村",
+        "lines": 2,
+        "txt_lines": 2
       },
       {
-        "name": "衢江新闻综合",
+        "name": "嵊州新闻综合",
         "lines": 1,
         "txt_lines": 1
       },
@@ -1674,11 +1609,6 @@
       },
       {
         "name": "泸县新闻综合",
-        "lines": 1,
-        "txt_lines": 1
-      },
-      {
-        "name": "缙云新闻综合",
         "lines": 1,
         "txt_lines": 1
       },
@@ -1913,14 +1843,9 @@
         "txt_lines": 1
       },
       {
-        "name": "CGTN 纪录",
-        "lines": 1,
-        "txt_lines": 1
-      },
-      {
         "name": "CGTN纪录",
-        "lines": 1,
-        "txt_lines": 1
+        "lines": 3,
+        "txt_lines": 3
       },
       {
         "name": "金砖电视中文频道",
@@ -1953,6 +1878,21 @@
         "txt_lines": 1
       },
       {
+        "name": "HOY 76",
+        "lines": 1,
+        "txt_lines": 1
+      },
+      {
+        "name": "HOY 77",
+        "lines": 1,
+        "txt_lines": 1
+      },
+      {
+        "name": "HOY 78",
+        "lines": 1,
+        "txt_lines": 1
+      },
+      {
         "name": "HOY 娱乐台",
         "lines": 1,
         "txt_lines": 1
@@ -1973,12 +1913,32 @@
         "txt_lines": 1
       },
       {
+        "name": "now Baogu Movies",
+        "lines": 1,
+        "txt_lines": 1
+      },
+      {
+        "name": "now Baogu Superstars",
+        "lines": 1,
+        "txt_lines": 1
+      },
+      {
+        "name": "now Chinese Drama Channel",
+        "lines": 1,
+        "txt_lines": 1
+      },
+      {
         "name": "Thrill",
         "lines": 1,
         "txt_lines": 1
       },
       {
         "name": "ViuTV",
+        "lines": 1,
+        "txt_lines": 1
+      },
+      {
+        "name": "ViuTVsix",
         "lines": 1,
         "txt_lines": 1
       },
@@ -2078,6 +2038,21 @@
         "txt_lines": 1
       },
       {
+        "name": "CTi Entertainment",
+        "lines": 1,
+        "txt_lines": 1
+      },
+      {
+        "name": "EBC Movie",
+        "lines": 1,
+        "txt_lines": 1
+      },
+      {
+        "name": "EBC Variety",
+        "lines": 1,
+        "txt_lines": 1
+      },
+      {
         "name": "FTV Taiwan",
         "lines": 1,
         "txt_lines": 1
@@ -2104,6 +2079,26 @@
       },
       {
         "name": "TVBS 亚洲台",
+        "lines": 1,
+        "txt_lines": 1
+      },
+      {
+        "name": "Videoland Drama",
+        "lines": 1,
+        "txt_lines": 1
+      },
+      {
+        "name": "Videoland Max TV",
+        "lines": 1,
+        "txt_lines": 1
+      },
+      {
+        "name": "Videoland Movie",
+        "lines": 1,
+        "txt_lines": 1
+      },
+      {
+        "name": "Videoland Sports",
         "lines": 1,
         "txt_lines": 1
       },
@@ -2399,6 +2394,11 @@
       },
       {
         "name": "90s Throwback",
+        "lines": 1,
+        "txt_lines": 1
+      },
+      {
+        "name": "A&E",
         "lines": 1,
         "txt_lines": 1
       },
@@ -3463,6 +3463,11 @@
         "txt_lines": 2
       },
       {
+        "name": "beIN Sports USA",
+        "lines": 1,
+        "txt_lines": 1
+      },
+      {
         "name": "beIN SPORTS XTRA",
         "lines": 4,
         "txt_lines": 4
@@ -3758,7 +3763,7 @@
         "txt_lines": 2
       },
       {
-        "name": "Bravo",
+        "name": "Bravo (United States)",
         "lines": 1,
         "txt_lines": 1
       },
@@ -3889,8 +3894,8 @@
       },
       {
         "name": "Car Chase",
-        "lines": 1,
-        "txt_lines": 1
+        "lines": 2,
+        "txt_lines": 2
       },
       {
         "name": "Cars.TV",
@@ -4106,6 +4111,11 @@
         "name": "CBS Sports HQ",
         "lines": 2,
         "txt_lines": 2
+      },
+      {
+        "name": "CBS Sports Network USA",
+        "lines": 1,
+        "txt_lines": 1
       },
       {
         "name": "CBS WANF",
@@ -5743,7 +5753,152 @@
         "txt_lines": 1
       },
       {
-        "name": "Fox",
+        "name": "Fox (United States)",
+        "lines": 1,
+        "txt_lines": 1
+      },
+      {
+        "name": "Fox (United States) KBSI",
+        "lines": 1,
+        "txt_lines": 1
+      },
+      {
+        "name": "Fox (United States) KCPQ",
+        "lines": 1,
+        "txt_lines": 1
+      },
+      {
+        "name": "Fox (United States) KDFW",
+        "lines": 1,
+        "txt_lines": 1
+      },
+      {
+        "name": "Fox (United States) KMSP-TV",
+        "lines": 1,
+        "txt_lines": 1
+      },
+      {
+        "name": "Fox (United States) KRIV",
+        "lines": 1,
+        "txt_lines": 1
+      },
+      {
+        "name": "Fox (United States) KSAZ-TV",
+        "lines": 1,
+        "txt_lines": 1
+      },
+      {
+        "name": "Fox (United States) KSTU",
+        "lines": 1,
+        "txt_lines": 1
+      },
+      {
+        "name": "Fox (United States) KTBC",
+        "lines": 1,
+        "txt_lines": 1
+      },
+      {
+        "name": "Fox (United States) KTTV",
+        "lines": 1,
+        "txt_lines": 1
+      },
+      {
+        "name": "Fox (United States) KVVU-TV",
+        "lines": 1,
+        "txt_lines": 1
+      },
+      {
+        "name": "Fox (United States) WAGA-TV",
+        "lines": 1,
+        "txt_lines": 1
+      },
+      {
+        "name": "Fox (United States) WALA-TV",
+        "lines": 1,
+        "txt_lines": 1
+      },
+      {
+        "name": "Fox (United States) WBRC",
+        "lines": 1,
+        "txt_lines": 1
+      },
+      {
+        "name": "Fox (United States) WDRB",
+        "lines": 1,
+        "txt_lines": 1
+      },
+      {
+        "name": "Fox (United States) West",
+        "lines": 1,
+        "txt_lines": 1
+      },
+      {
+        "name": "Fox (United States) WFTX-TV",
+        "lines": 1,
+        "txt_lines": 1
+      },
+      {
+        "name": "Fox (United States) WFXT",
+        "lines": 1,
+        "txt_lines": 1
+      },
+      {
+        "name": "Fox (United States) WHBQ-TV",
+        "lines": 1,
+        "txt_lines": 1
+      },
+      {
+        "name": "Fox (United States) WHNS",
+        "lines": 1,
+        "txt_lines": 1
+      },
+      {
+        "name": "Fox (United States) WITI",
+        "lines": 1,
+        "txt_lines": 1
+      },
+      {
+        "name": "Fox (United States) WJBK",
+        "lines": 1,
+        "txt_lines": 1
+      },
+      {
+        "name": "Fox (United States) WNYW",
+        "lines": 1,
+        "txt_lines": 1
+      },
+      {
+        "name": "Fox (United States) WTTG",
+        "lines": 1,
+        "txt_lines": 1
+      },
+      {
+        "name": "Fox (United States) WTVT",
+        "lines": 1,
+        "txt_lines": 1
+      },
+      {
+        "name": "Fox (United States) WTXF-TV",
+        "lines": 1,
+        "txt_lines": 1
+      },
+      {
+        "name": "Fox (United States) WVUE-DT",
+        "lines": 1,
+        "txt_lines": 1
+      },
+      {
+        "name": "Fox (United States) WXIX-TV",
+        "lines": 1,
+        "txt_lines": 1
+      },
+      {
+        "name": "Fox (United States) WXMI",
+        "lines": 1,
+        "txt_lines": 1
+      },
+      {
+        "name": "Fox (United States) WXXV-TV",
         "lines": 1,
         "txt_lines": 1
       },
@@ -5754,56 +5909,6 @@
       },
       {
         "name": "Fox Deportes",
-        "lines": 1,
-        "txt_lines": 1
-      },
-      {
-        "name": "Fox KBSI",
-        "lines": 1,
-        "txt_lines": 1
-      },
-      {
-        "name": "Fox KCPQ",
-        "lines": 1,
-        "txt_lines": 1
-      },
-      {
-        "name": "Fox KDFW",
-        "lines": 1,
-        "txt_lines": 1
-      },
-      {
-        "name": "Fox KMSP-TV",
-        "lines": 1,
-        "txt_lines": 1
-      },
-      {
-        "name": "Fox KRIV",
-        "lines": 1,
-        "txt_lines": 1
-      },
-      {
-        "name": "Fox KSAZ-TV",
-        "lines": 1,
-        "txt_lines": 1
-      },
-      {
-        "name": "Fox KSTU",
-        "lines": 1,
-        "txt_lines": 1
-      },
-      {
-        "name": "Fox KTBC",
-        "lines": 1,
-        "txt_lines": 1
-      },
-      {
-        "name": "Fox KTTV",
-        "lines": 1,
-        "txt_lines": 1
-      },
-      {
-        "name": "Fox KVVU-TV",
         "lines": 1,
         "txt_lines": 1
       },
@@ -5838,26 +5943,6 @@
         "txt_lines": 1
       },
       {
-        "name": "Fox WAGA-TV",
-        "lines": 1,
-        "txt_lines": 1
-      },
-      {
-        "name": "Fox WALA-TV",
-        "lines": 1,
-        "txt_lines": 1
-      },
-      {
-        "name": "Fox WBRC",
-        "lines": 1,
-        "txt_lines": 1
-      },
-      {
-        "name": "Fox WDRB",
-        "lines": 1,
-        "txt_lines": 1
-      },
-      {
         "name": "Fox Weather",
         "lines": 5,
         "txt_lines": 5
@@ -5878,81 +5963,6 @@
         "txt_lines": 1
       },
       {
-        "name": "Fox West",
-        "lines": 1,
-        "txt_lines": 1
-      },
-      {
-        "name": "Fox WFTX-TV",
-        "lines": 1,
-        "txt_lines": 1
-      },
-      {
-        "name": "Fox WFXT",
-        "lines": 1,
-        "txt_lines": 1
-      },
-      {
-        "name": "Fox WHBQ-TV",
-        "lines": 1,
-        "txt_lines": 1
-      },
-      {
-        "name": "Fox WHNS",
-        "lines": 1,
-        "txt_lines": 1
-      },
-      {
-        "name": "Fox WITI",
-        "lines": 1,
-        "txt_lines": 1
-      },
-      {
-        "name": "Fox WJBK",
-        "lines": 1,
-        "txt_lines": 1
-      },
-      {
-        "name": "Fox WNYW",
-        "lines": 1,
-        "txt_lines": 1
-      },
-      {
-        "name": "Fox WTTG",
-        "lines": 1,
-        "txt_lines": 1
-      },
-      {
-        "name": "Fox WTVT",
-        "lines": 1,
-        "txt_lines": 1
-      },
-      {
-        "name": "Fox WTXF-TV",
-        "lines": 1,
-        "txt_lines": 1
-      },
-      {
-        "name": "Fox WVUE-DT",
-        "lines": 1,
-        "txt_lines": 1
-      },
-      {
-        "name": "Fox WXIX-TV",
-        "lines": 1,
-        "txt_lines": 1
-      },
-      {
-        "name": "Fox WXMI",
-        "lines": 1,
-        "txt_lines": 1
-      },
-      {
-        "name": "Fox WXXV-TV",
-        "lines": 1,
-        "txt_lines": 1
-      },
-      {
         "name": "Frasier",
         "lines": 1,
         "txt_lines": 1
@@ -5969,6 +5979,11 @@
       },
       {
         "name": "Freeform",
+        "lines": 1,
+        "txt_lines": 1
+      },
+      {
+        "name": "Freeform West",
         "lines": 1,
         "txt_lines": 1
       },
@@ -6064,8 +6079,8 @@
       },
       {
         "name": "Game Show Network",
-        "lines": 1,
-        "txt_lines": 1
+        "lines": 2,
+        "txt_lines": 2
       },
       {
         "name": "Ganj e Hozour TV",
@@ -6178,6 +6193,11 @@
         "txt_lines": 1
       },
       {
+        "name": "GOD TV USA",
+        "lines": 1,
+        "txt_lines": 1
+      },
+      {
         "name": "God's Learning Channel KPCB-DT",
         "lines": 1,
         "txt_lines": 1
@@ -6189,8 +6209,8 @@
       },
       {
         "name": "Golf Channel (United States)",
-        "lines": 1,
-        "txt_lines": 1
+        "lines": 2,
+        "txt_lines": 2
       },
       {
         "name": "Golf Channel Latin America",
@@ -7188,6 +7208,11 @@
         "txt_lines": 1
       },
       {
+        "name": "Lifetime",
+        "lines": 1,
+        "txt_lines": 1
+      },
+      {
         "name": "Lifetime Latin America（Brazil）",
         "lines": 1,
         "txt_lines": 1
@@ -7294,8 +7319,8 @@
       },
       {
         "name": "Local Now",
-        "lines": 1,
-        "txt_lines": 1
+        "lines": 2,
+        "txt_lines": 2
       },
       {
         "name": "Localish",
@@ -7593,6 +7618,11 @@
         "txt_lines": 1
       },
       {
+        "name": "MeTV",
+        "lines": 1,
+        "txt_lines": 1
+      },
+      {
         "name": "MeTV Toons",
         "lines": 1,
         "txt_lines": 1
@@ -7686,6 +7716,11 @@
         "name": "MLB",
         "lines": 2,
         "txt_lines": 2
+      },
+      {
+        "name": "MLB Network",
+        "lines": 1,
+        "txt_lines": 1
       },
       {
         "name": "MMA TV",
@@ -8203,6 +8238,16 @@
         "txt_lines": 2
       },
       {
+        "name": "NBC Sports Boston",
+        "lines": 1,
+        "txt_lines": 1
+      },
+      {
+        "name": "NBC Sports California Plus",
+        "lines": 1,
+        "txt_lines": 1
+      },
+      {
         "name": "NBC Sports NOW",
         "lines": 4,
         "txt_lines": 4
@@ -8473,9 +8518,14 @@
         "txt_lines": 2
       },
       {
-        "name": "NHL Network",
+        "name": "NFL RedZone",
         "lines": 1,
         "txt_lines": 1
+      },
+      {
+        "name": "NHL Network",
+        "lines": 2,
+        "txt_lines": 2
       },
       {
         "name": "NHRA TV",
@@ -10868,11 +10918,6 @@
         "txt_lines": 1
       },
       {
-        "name": "Stockton Gov TV",
-        "lines": 1,
-        "txt_lines": 1
-      },
-      {
         "name": "Stories by AMC",
         "lines": 1,
         "txt_lines": 1
@@ -11693,6 +11738,11 @@
         "txt_lines": 1
       },
       {
+        "name": "Travel Channel (United States)",
+        "lines": 1,
+        "txt_lines": 1
+      },
+      {
         "name": "Tribeca Channel",
         "lines": 2,
         "txt_lines": 2
@@ -11714,8 +11764,8 @@
       },
       {
         "name": "truTV",
-        "lines": 4,
-        "txt_lines": 4
+        "lines": 5,
+        "txt_lines": 5
       },
       {
         "name": "truTV West",
@@ -12008,6 +12058,11 @@
         "txt_lines": 1
       },
       {
+        "name": "UniMas West",
+        "lines": 1,
+        "txt_lines": 0
+      },
+      {
         "name": "UniMas WFUT-DT",
         "lines": 1,
         "txt_lines": 1
@@ -12089,8 +12144,8 @@
       },
       {
         "name": "USA Network",
-        "lines": 1,
-        "txt_lines": 1
+        "lines": 2,
+        "txt_lines": 2
       },
       {
         "name": "USA Network Latin America",
@@ -12548,6 +12603,11 @@
         "txt_lines": 1
       },
       {
+        "name": "WWE Network",
+        "lines": 1,
+        "txt_lines": 1
+      },
+      {
         "name": "WWON-TV Channel 48",
         "lines": 1,
         "txt_lines": 1
@@ -12779,6 +12839,11 @@
     "channels": [
       {
         "name": "ABN",
+        "lines": 1,
+        "txt_lines": 1
+      },
+      {
+        "name": "Arirang TV Korea",
         "lines": 1,
         "txt_lines": 1
       },
