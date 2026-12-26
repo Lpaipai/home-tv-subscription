@@ -1,60 +1,76 @@
 {
-  "checked_at": "2026-12-25T02:45:36+00:00",
+  "checked_at": "2026-12-26T02:32:24+00:00",
   "mode": "daily_movie_targeted",
   "environment": "GitHub 标准 Linux 云端",
-  "catalog_entries": 375,
+  "catalog_entries": 374,
   "sampled": 12,
-  "attempts": 15,
+  "attempts": 16,
   "counts": {
-    "decoded": 9,
-    "failed": 3
+    "skipped": 1,
+    "failed": 9,
+    "decoded": 2
   },
   "family_channels_tested": [],
   "candidate_channels_tested": [
     "CCTV-6 电影",
+    "Celestial Classic Movies",
     "EBC Movie",
     "Videoland Movie",
     "now Baogu Movies",
-    "国产动作电影",
-    "少年看电影",
-    "岳云鹏宋小宝也来演电影了？",
-    "崽崽撩电影",
-    "巨石强森电影",
-    "幕撩电影",
+    "安徽影视",
     "广东影视",
-    "广州影视"
+    "广州影视",
+    "广西影视",
+    "怪兽马提尼电影",
+    "怪味爆米花电影",
+    "恐怖喜剧电影"
   ],
   "boundary": "视频与音频分别进行短时解码；不识别电影片名或节目身份，不证明家庭网络可用、版权许可或长期稳定。",
   "results": [
     {
-      "id": "a091c9dcf07d071a",
+      "id": "d774c30d571866be",
       "name": "CCTV-6 电影",
       "group": "央视",
-      "video_status": "decoded",
-      "audio_status": "decoded",
-      "status": "decoded",
-      "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
+      "video_status": "skipped",
+      "audio_status": "not_checked",
+      "status": "skipped",
+      "reason": "视频未通过：IPv6 字面量地址未在本云端验证，须在家庭网络复核"
     },
     {
-      "id": "41631dc2b1583d52",
+      "id": "ca730c65bb864339",
+      "name": "Celestial Classic Movies",
+      "group": "国内其他",
+      "video_status": "failed",
+      "audio_status": "not_checked",
+      "status": "failed",
+      "reason": "视频未通过：云端未完成至少 3 帧解码，需家庭网络复核",
+      "attempts": 2,
+      "initial_status": "failed"
+    },
+    {
+      "id": "a0102142bbe005a0",
       "name": "EBC Movie",
       "group": "台湾",
-      "video_status": "decoded",
-      "audio_status": "decoded",
-      "status": "decoded",
-      "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
+      "video_status": "failed",
+      "audio_status": "not_checked",
+      "status": "failed",
+      "reason": "视频未通过：云端未完成至少 3 帧解码，需家庭网络复核",
+      "attempts": 2,
+      "initial_status": "failed"
     },
     {
-      "id": "6ecb25da795a28c6",
+      "id": "29946f752d0da94e",
       "name": "Videoland Movie",
       "group": "台湾",
-      "video_status": "decoded",
-      "audio_status": "decoded",
-      "status": "decoded",
-      "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
+      "video_status": "failed",
+      "audio_status": "not_checked",
+      "status": "failed",
+      "reason": "视频未通过：云端未完成至少 3 帧解码，需家庭网络复核",
+      "attempts": 2,
+      "initial_status": "failed"
     },
     {
-      "id": "e944c65f820197c3",
+      "id": "5d73c3762162ef1c",
       "name": "now Baogu Movies",
       "group": "香港",
       "video_status": "failed",
@@ -65,80 +81,67 @@
       "initial_status": "failed"
     },
     {
-      "id": "f72901e50b91d976",
-      "name": "国产动作电影",
-      "group": "类型精选",
-      "video_status": "decoded",
-      "audio_status": "decoded",
-      "status": "decoded",
-      "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
+      "id": "c75fb130ee210f1e",
+      "name": "广西影视",
+      "group": "地方",
+      "video_status": "failed",
+      "audio_status": "not_checked",
+      "status": "failed",
+      "reason": "视频未通过：云端未完成至少 3 帧解码，需家庭网络复核"
     },
     {
-      "id": "b8bb31fb9d54f394",
-      "name": "少年看电影",
-      "group": "综合影院",
-      "video_status": "decoded",
-      "audio_status": "decoded",
-      "status": "decoded",
-      "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
+      "id": "cb639fbf43e36846",
+      "name": "安徽影视",
+      "group": "其他",
+      "video_status": "failed",
+      "audio_status": "not_checked",
+      "status": "failed",
+      "reason": "视频未通过：云端未完成至少 3 帧解码，需家庭网络复核"
     },
     {
-      "id": "86c2ec602d1bef24",
-      "name": "岳云鹏宋小宝也来演电影了？",
-      "group": "综合影院",
-      "video_status": "decoded",
-      "audio_status": "decoded",
-      "status": "decoded",
-      "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
-    },
-    {
-      "id": "56ab9aff313db388",
-      "name": "崽崽撩电影",
-      "group": "综合影院",
-      "video_status": "decoded",
-      "audio_status": "decoded",
-      "status": "decoded",
-      "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
-    },
-    {
-      "id": "ed1d175b5e32f60c",
-      "name": "巨石强森电影",
-      "group": "影人专场",
-      "video_status": "decoded",
-      "audio_status": "decoded",
-      "status": "decoded",
-      "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
-    },
-    {
-      "id": "5db5b0f567a58104",
-      "name": "幕撩电影",
-      "group": "综合影院",
-      "video_status": "decoded",
-      "audio_status": "decoded",
-      "status": "decoded",
-      "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
-    },
-    {
-      "id": "88706c94b227139d",
+      "id": "a75a6c93e78676fe",
       "name": "广东影视",
       "group": "地方",
       "video_status": "failed",
       "audio_status": "not_checked",
       "status": "failed",
-      "reason": "视频未通过：云端未完成至少 3 帧解码，需家庭网络复核",
-      "attempts": 2,
-      "initial_status": "failed"
+      "reason": "视频未通过：云端未完成至少 3 帧解码，需家庭网络复核"
     },
     {
-      "id": "29fa6b43fc8250cd",
+      "id": "881794dbfae978df",
       "name": "广州影视",
       "group": "其他",
       "video_status": "failed",
       "audio_status": "not_checked",
       "status": "failed",
-      "reason": "视频未通过：云端未完成至少 3 帧解码，需家庭网络复核",
-      "attempts": 2,
-      "initial_status": "failed"
+      "reason": "视频未通过：云端未完成至少 3 帧解码，需家庭网络复核"
+    },
+    {
+      "id": "e5986d65418c5616",
+      "name": "怪兽马提尼电影",
+      "group": "综合影院",
+      "video_status": "decoded",
+      "audio_status": "decoded",
+      "status": "decoded",
+      "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
+    },
+    {
+      "id": "c30f0c68b4c72be3",
+      "name": "怪味爆米花电影",
+      "group": "综合影院",
+      "video_status": "failed",
+      "audio_status": "not_checked",
+      "status": "failed",
+      "reason": "视频未通过：云端 16 秒内未完成采样，需家庭网络复核"
+    },
+    {
+      "id": "3350892d510362ba",
+      "name": "恐怖喜剧电影",
+      "group": "类型精选",
+      "video_status": "decoded",
+      "audio_status": "decoded",
+      "status": "decoded",
+      "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
     }
   ]
 }

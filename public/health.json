@@ -1,93 +1,36 @@
 {
-  "checked_at": "2026-12-25T10:44:50+08:00",
+  "checked_at": "2026-12-26T10:32:15+08:00",
   "mode": "daily",
   "environment": "GitHub 标准 Linux 云端",
-  "catalog_entries": 4297,
+  "catalog_entries": 4262,
   "sampled": 24,
   "counts": {
-    "decoded": 22,
-    "failed": 2
+    "decoded": 24
   },
   "ipv6_literal_deferred": 55,
   "network_policy": "IPv6 字面量跳过云端检测，家庭测试前不作失败判定；主机名地址仍按云端实际结果记录。",
-  "attempts": 29,
-  "recovered_on_retry": 3,
+  "attempts": 25,
+  "recovered_on_retry": 1,
   "boundary": "轮换抽检；IPv6 待家庭复核；失败不等于家庭网络不可用；不识别广告或错误频道；不自动删源",
   "results": [
     {
-      "id": "2864e4ee9316e47b",
-      "name": "江苏卫视",
-      "group": "卫视",
-      "status": "decoded",
-      "frames": 4,
-      "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告",
-      "attempts": 2,
-      "initial_status": "failed"
-    },
-    {
-      "id": "03cafe326dc8311d",
-      "name": "江西卫视",
-      "group": "卫视",
-      "status": "decoded",
-      "frames": 4,
-      "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
-    },
-    {
-      "id": "0ff4c65ffe0d8701",
-      "name": "河北卫视",
-      "group": "卫视",
-      "status": "decoded",
-      "frames": 4,
-      "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告",
-      "attempts": 2,
-      "initial_status": "failed"
-    },
-    {
-      "id": "24ba55748b5cdff0",
-      "name": "河南卫视",
-      "group": "卫视",
-      "status": "decoded",
-      "frames": 4,
-      "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
-    },
-    {
-      "id": "1ec2b80315c5c395",
-      "name": "浙江卫视",
-      "group": "卫视",
-      "status": "decoded",
-      "frames": 4,
-      "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
-    },
-    {
-      "id": "5f20c6a872c8d2a5",
-      "name": "海南卫视",
-      "group": "卫视",
-      "status": "decoded",
-      "frames": 4,
-      "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
-    },
-    {
-      "id": "4e7bd051853b633a",
+      "id": "593e46c0d781fcd0",
       "name": "深圳卫视",
       "group": "卫视",
-      "status": "failed",
-      "frames": 0,
-      "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
-      "attempts": 2,
-      "initial_status": "failed"
+      "status": "decoded",
+      "frames": 4,
+      "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
     },
     {
-      "id": "1ace420e520100d5",
+      "id": "b9db36530f3e980e",
       "name": "湖北卫视",
       "group": "卫视",
       "status": "decoded",
       "frames": 4,
-      "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告",
-      "attempts": 2,
-      "initial_status": "failed"
+      "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
     },
     {
-      "id": "3f8936a5c819185f",
+      "id": "4f0f408cf66eb013",
       "name": "湖南卫视",
       "group": "卫视",
       "status": "decoded",
@@ -95,7 +38,7 @@
       "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
     },
     {
-      "id": "5b6ae77c5bddb246",
+      "id": "1cbc0ac1fb47e937",
       "name": "甘肃卫视",
       "group": "卫视",
       "status": "decoded",
@@ -103,7 +46,7 @@
       "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
     },
     {
-      "id": "6bca2f18c8996209",
+      "id": "daee9e47efbb97a2",
       "name": "西藏卫视",
       "group": "卫视",
       "status": "decoded",
@@ -111,7 +54,7 @@
       "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
     },
     {
-      "id": "84301213ff9a1a30",
+      "id": "9d51fc934080da20",
       "name": "贵州卫视",
       "group": "卫视",
       "status": "decoded",
@@ -119,16 +62,15 @@
       "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
     },
     {
-      "id": "df2d902fd50f1312",
+      "id": "a27db82e4038e00f",
       "name": "辽宁卫视",
       "group": "卫视",
-      "status": "failed",
-      "reason": "云端 16 秒内未完成采样，需家庭网络复核",
-      "attempts": 2,
-      "initial_status": "failed"
+      "status": "decoded",
+      "frames": 4,
+      "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
     },
     {
-      "id": "67eb246ccb1458f2",
+      "id": "01c11244a7810351",
       "name": "重庆卫视",
       "group": "卫视",
       "status": "decoded",
@@ -136,7 +78,7 @@
       "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
     },
     {
-      "id": "08104aa7a41213c2",
+      "id": "01080c011bb8e225",
       "name": "陕西卫视",
       "group": "卫视",
       "status": "decoded",
@@ -144,7 +86,7 @@
       "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
     },
     {
-      "id": "628d5b758a9c17e8",
+      "id": "87d305caa3668ec5",
       "name": "青海卫视",
       "group": "卫视",
       "status": "decoded",
@@ -152,7 +94,7 @@
       "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
     },
     {
-      "id": "2c1adc3b819ff31b",
+      "id": "2695f5cb39a4db61",
       "name": "黑龙江卫视",
       "group": "卫视",
       "status": "decoded",
@@ -168,48 +110,98 @@
       "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
     },
     {
-      "id": "73ebe52c49e0eee3",
-      "name": "Didgah TV",
+      "id": "458a94732156c13e",
+      "name": "CCTV+ 2",
+      "group": "央视",
+      "status": "decoded",
+      "frames": 4,
+      "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
+    },
+    {
+      "id": "5a238be9015cdb32",
+      "name": "CCTV-1 综合",
+      "group": "央视",
+      "status": "decoded",
+      "frames": 4,
+      "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
+    },
+    {
+      "id": "47ca8955c9c5cff7",
+      "name": "CCTV-10 科教",
+      "group": "央视",
+      "status": "decoded",
+      "frames": 4,
+      "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
+    },
+    {
+      "id": "d121c28d87c6bc48",
+      "name": "CCTV-11 戏曲",
+      "group": "央视",
+      "status": "decoded",
+      "frames": 4,
+      "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
+    },
+    {
+      "id": "297140209a2a9a24",
+      "name": "CCTV-12 社会与法",
+      "group": "央视",
+      "status": "decoded",
+      "frames": 4,
+      "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告",
+      "attempts": 2,
+      "initial_status": "failed"
+    },
+    {
+      "id": "24b8227eed13528d",
+      "name": "CCTV-13 新闻",
+      "group": "央视",
+      "status": "decoded",
+      "frames": 4,
+      "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
+    },
+    {
+      "id": "e7d8387cb01ecfef",
+      "name": "The Monterey Channel",
       "group": "美国",
       "status": "decoded",
       "frames": 4,
       "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
     },
     {
-      "id": "bff1ab7508c5d164",
-      "name": "Diff'rent Strokes Arnold",
+      "id": "e62db498e5d22e36",
+      "name": "The Movie Channel",
       "group": "美国",
       "status": "decoded",
       "frames": 4,
       "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
     },
     {
-      "id": "bc1bb17a87fe4f21",
-      "name": "Discovery Channel (United States)",
+      "id": "2aef1a0c91f4aae2",
+      "name": "The Nanny",
       "group": "美国",
       "status": "decoded",
       "frames": 4,
       "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
     },
     {
-      "id": "5a96522b25d09ebd",
-      "name": "Discovery Channel Latin America（Panregional）",
+      "id": "1b851fdabb5b4680",
+      "name": "The Nest",
       "group": "美国",
       "status": "decoded",
       "frames": 4,
       "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
     },
     {
-      "id": "5d48bb584a4a540f",
-      "name": "Discovery Channel Latin America（South）",
+      "id": "154c625340e7bc68",
+      "name": "The New Detectives（CA）",
       "group": "美国",
       "status": "decoded",
       "frames": 4,
       "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
     },
     {
-      "id": "262e1cdf31f4e269",
-      "name": "Discovery Channel Middle East & Africa",
+      "id": "350e5d800a0627c3",
+      "name": "The New Detectives（LatAm）",
       "group": "美国",
       "status": "decoded",
       "frames": 4,
