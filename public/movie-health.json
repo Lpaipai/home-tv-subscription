@@ -1,77 +1,43 @@
 {
-  "checked_at": "2026-12-26T02:32:24+00:00",
+  "checked_at": "2026-12-27T01:49:09+00:00",
   "mode": "daily_movie_targeted",
   "environment": "GitHub 标准 Linux 云端",
   "catalog_entries": 374,
   "sampled": 12,
-  "attempts": 16,
+  "attempts": 13,
   "counts": {
-    "skipped": 1,
-    "failed": 9,
-    "decoded": 2
+    "decoded": 11,
+    "failed": 1
   },
   "family_channels_tested": [],
   "candidate_channels_tested": [
+    "8090.电影一哥",
     "CCTV-6 电影",
     "Celestial Classic Movies",
-    "EBC Movie",
-    "Videoland Movie",
-    "now Baogu Movies",
-    "安徽影视",
-    "广东影视",
-    "广州影视",
-    "广西影视",
-    "怪兽马提尼电影",
-    "怪味爆米花电影",
-    "恐怖喜剧电影"
+    "FMH Movies",
+    "Maverick Black Cinema",
+    "MovieSphere（US）",
+    "恐怖电影",
+    "悠悠爱电影",
+    "悬疑电影放映厅",
+    "惊悚电影放映厅",
+    "成龙电影",
+    "我是吃泡面看电影"
   ],
   "boundary": "视频与音频分别进行短时解码；不识别电影片名或节目身份，不证明家庭网络可用、版权许可或长期稳定。",
   "results": [
     {
-      "id": "d774c30d571866be",
+      "id": "ddd01976c3b0b813",
       "name": "CCTV-6 电影",
       "group": "央视",
-      "video_status": "skipped",
-      "audio_status": "not_checked",
-      "status": "skipped",
-      "reason": "视频未通过：IPv6 字面量地址未在本云端验证，须在家庭网络复核"
+      "video_status": "decoded",
+      "audio_status": "decoded",
+      "status": "decoded",
+      "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
     },
     {
-      "id": "ca730c65bb864339",
+      "id": "f9a060a1a6df072e",
       "name": "Celestial Classic Movies",
-      "group": "国内其他",
-      "video_status": "failed",
-      "audio_status": "not_checked",
-      "status": "failed",
-      "reason": "视频未通过：云端未完成至少 3 帧解码，需家庭网络复核",
-      "attempts": 2,
-      "initial_status": "failed"
-    },
-    {
-      "id": "a0102142bbe005a0",
-      "name": "EBC Movie",
-      "group": "台湾",
-      "video_status": "failed",
-      "audio_status": "not_checked",
-      "status": "failed",
-      "reason": "视频未通过：云端未完成至少 3 帧解码，需家庭网络复核",
-      "attempts": 2,
-      "initial_status": "failed"
-    },
-    {
-      "id": "29946f752d0da94e",
-      "name": "Videoland Movie",
-      "group": "台湾",
-      "video_status": "failed",
-      "audio_status": "not_checked",
-      "status": "failed",
-      "reason": "视频未通过：云端未完成至少 3 帧解码，需家庭网络复核",
-      "attempts": 2,
-      "initial_status": "failed"
-    },
-    {
-      "id": "5d73c3762162ef1c",
-      "name": "now Baogu Movies",
       "group": "香港",
       "video_status": "failed",
       "audio_status": "not_checked",
@@ -81,44 +47,8 @@
       "initial_status": "failed"
     },
     {
-      "id": "c75fb130ee210f1e",
-      "name": "广西影视",
-      "group": "地方",
-      "video_status": "failed",
-      "audio_status": "not_checked",
-      "status": "failed",
-      "reason": "视频未通过：云端未完成至少 3 帧解码，需家庭网络复核"
-    },
-    {
-      "id": "cb639fbf43e36846",
-      "name": "安徽影视",
-      "group": "其他",
-      "video_status": "failed",
-      "audio_status": "not_checked",
-      "status": "failed",
-      "reason": "视频未通过：云端未完成至少 3 帧解码，需家庭网络复核"
-    },
-    {
-      "id": "a75a6c93e78676fe",
-      "name": "广东影视",
-      "group": "地方",
-      "video_status": "failed",
-      "audio_status": "not_checked",
-      "status": "failed",
-      "reason": "视频未通过：云端未完成至少 3 帧解码，需家庭网络复核"
-    },
-    {
-      "id": "881794dbfae978df",
-      "name": "广州影视",
-      "group": "其他",
-      "video_status": "failed",
-      "audio_status": "not_checked",
-      "status": "failed",
-      "reason": "视频未通过：云端未完成至少 3 帧解码，需家庭网络复核"
-    },
-    {
-      "id": "e5986d65418c5616",
-      "name": "怪兽马提尼电影",
+      "id": "e65577250f83de3e",
+      "name": "恐怖电影",
       "group": "综合影院",
       "video_status": "decoded",
       "audio_status": "decoded",
@@ -126,18 +56,81 @@
       "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
     },
     {
-      "id": "c30f0c68b4c72be3",
-      "name": "怪味爆米花电影",
+      "id": "6eeacdd5097440d1",
+      "name": "悠悠爱电影",
       "group": "综合影院",
-      "video_status": "failed",
-      "audio_status": "not_checked",
-      "status": "failed",
-      "reason": "视频未通过：云端 16 秒内未完成采样，需家庭网络复核"
+      "video_status": "decoded",
+      "audio_status": "decoded",
+      "status": "decoded",
+      "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
     },
     {
-      "id": "3350892d510362ba",
-      "name": "恐怖喜剧电影",
+      "id": "7d8e8dd86f0ade8e",
+      "name": "悬疑电影放映厅",
       "group": "类型精选",
+      "video_status": "decoded",
+      "audio_status": "decoded",
+      "status": "decoded",
+      "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
+    },
+    {
+      "id": "9f51527feb1c9f0e",
+      "name": "惊悚电影放映厅",
+      "group": "综合影院",
+      "video_status": "decoded",
+      "audio_status": "decoded",
+      "status": "decoded",
+      "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
+    },
+    {
+      "id": "a34feedcb277d098",
+      "name": "成龙电影",
+      "group": "影人专场",
+      "video_status": "decoded",
+      "audio_status": "decoded",
+      "status": "decoded",
+      "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
+    },
+    {
+      "id": "17d86fdf312de016",
+      "name": "我是吃泡面看电影",
+      "group": "综合影院",
+      "video_status": "decoded",
+      "audio_status": "decoded",
+      "status": "decoded",
+      "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
+    },
+    {
+      "id": "606b1e675ad5a3d2",
+      "name": "8090.电影一哥",
+      "group": "综合影院",
+      "video_status": "decoded",
+      "audio_status": "decoded",
+      "status": "decoded",
+      "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
+    },
+    {
+      "id": "419e122040c3c92f",
+      "name": "FMH Movies",
+      "group": "美国",
+      "video_status": "decoded",
+      "audio_status": "decoded",
+      "status": "decoded",
+      "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
+    },
+    {
+      "id": "3c89beea4bc1148f",
+      "name": "Maverick Black Cinema",
+      "group": "美国",
+      "video_status": "decoded",
+      "audio_status": "decoded",
+      "status": "decoded",
+      "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
+    },
+    {
+      "id": "48d47170159a97bd",
+      "name": "MovieSphere（US）",
+      "group": "美国",
       "video_status": "decoded",
       "audio_status": "decoded",
       "status": "decoded",
