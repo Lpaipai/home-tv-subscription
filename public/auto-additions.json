@@ -314,7 +314,7 @@
       "last_attempt_at": "2026-12-20T02:08:41+00:00",
       "last_attempt_status": "decoded",
       "failure_days": [],
-      "state": "active"
+      "state": "due"
     },
     "90f56986d19d37cc": {
       "name": "CCTV-16",
@@ -763,7 +763,7 @@
       "last_attempt_at": "2026-12-20T02:08:41+00:00",
       "last_attempt_status": "decoded",
       "failure_days": [],
-      "state": "active"
+      "state": "due"
     },
     "1442ba4b1509ed78": {
       "name": "广东卫视",
@@ -790,7 +790,7 @@
       "last_attempt_at": "2026-12-21T01:29:27+00:00",
       "last_attempt_status": "decoded",
       "failure_days": [],
-      "state": "active"
+      "state": "due"
     },
     "155a48f6fc2a839c": {
       "name": "宁夏卫视",
@@ -843,7 +843,7 @@
       "last_attempt_at": "2026-12-21T01:29:27+00:00",
       "last_attempt_status": "decoded",
       "failure_days": [],
-      "state": "active"
+      "state": "due"
     },
     "281da65d89453770": {
       "name": "厦门卫视",
@@ -914,14 +914,14 @@
       "content_verified": false,
       "visual_status": "unsupported",
       "last_decoded_at": "2026-11-02T01:39:26+00:00",
-      "last_attempt_at": "2026-12-21T01:29:27+00:00",
+      "last_attempt_at": "2026-12-28T02:19:03+00:00",
       "last_attempt_status": "failed",
       "failure_days": [
-        "2026-11-21",
         "2026-11-29",
         "2026-12-06",
         "2026-12-13",
-        "2026-12-21"
+        "2026-12-21",
+        "2026-12-28"
       ],
       "state": "suspended"
     },
@@ -1013,7 +1013,7 @@
       "last_attempt_at": "2026-12-20T02:08:41+00:00",
       "last_attempt_status": "decoded",
       "failure_days": [],
-      "state": "active"
+      "state": "due"
     },
     "6537000fd55598b9": {
       "name": "海南卫视",
@@ -1035,11 +1035,11 @@
       "accepted_at": "2026-10-23T14:11:03+00:00",
       "content_verified": false,
       "visual_status": "unsupported",
-      "last_decoded_at": "2026-12-04T11:12:11+00:00",
-      "last_attempt_at": "2026-12-04T11:12:11+00:00",
+      "last_decoded_at": "2026-12-28T02:19:03+00:00",
+      "last_attempt_at": "2026-12-28T02:19:03+00:00",
       "last_attempt_status": "decoded",
       "failure_days": [],
-      "state": "due"
+      "state": "active"
     },
     "e3c684ab5debe8e7": {
       "name": "广东卫视",
@@ -1169,12 +1169,13 @@
       "content_verified": false,
       "visual_status": "unsupported",
       "last_decoded_at": "2026-11-10T09:04:21+00:00",
-      "last_attempt_at": "2026-12-21T01:29:27+00:00",
+      "last_attempt_at": "2026-12-28T02:19:03+00:00",
       "last_attempt_status": "failed",
       "failure_days": [
         "2026-11-22",
         "2026-12-13",
-        "2026-12-21"
+        "2026-12-21",
+        "2026-12-28"
       ],
       "state": "suspended"
     },
@@ -3095,7 +3096,7 @@
       "last_attempt_at": "2026-12-21T01:29:27+00:00",
       "last_attempt_status": "decoded",
       "failure_days": [],
-      "state": "active"
+      "state": "due"
     },
     "0eb45d3effb89cc7": {
       "name": "CCTV-15",
@@ -3336,7 +3337,7 @@
       "last_attempt_at": "2026-12-21T01:28:47+00:00",
       "last_attempt_status": "decoded",
       "failure_days": [],
-      "state": "active"
+      "state": "due"
     },
     "d7573ee5e2ad0f05": {
       "name": "CCTV-5",
@@ -3407,14 +3408,14 @@
       "content_verified": false,
       "visual_status": "unsupported",
       "last_decoded_at": "2026-11-03T03:33:11+00:00",
-      "last_attempt_at": "2026-12-21T01:29:27+00:00",
+      "last_attempt_at": "2026-12-28T02:19:03+00:00",
       "last_attempt_status": "failed",
       "failure_days": [
-        "2026-11-22",
         "2026-11-29",
         "2026-12-06",
         "2026-12-13",
-        "2026-12-21"
+        "2026-12-21",
+        "2026-12-28"
       ],
       "state": "suspended"
     },
@@ -4897,11 +4898,11 @@
       "accepted_at": "2026-11-16T02:18:54+00:00",
       "content_verified": false,
       "visual_status": "unknown",
-      "last_decoded_at": "2026-12-04T11:12:11+00:00",
-      "last_attempt_at": "2026-12-04T11:12:11+00:00",
+      "last_decoded_at": "2026-12-28T02:19:03+00:00",
+      "last_attempt_at": "2026-12-28T02:19:03+00:00",
       "last_attempt_status": "decoded",
       "failure_days": [],
-      "state": "due"
+      "state": "active"
     },
     "3b9d0756267c5d73": {
       "name": "汶川新闻综合",
@@ -5280,7 +5281,7 @@
       "last_attempt_at": "2026-12-20T02:08:41+00:00",
       "last_attempt_status": "decoded",
       "failure_days": [],
-      "state": "active"
+      "state": "due"
     },
     "7d6c671a57bc4031": {
       "name": "风云剧场",
@@ -5516,7 +5517,7 @@
       "last_attempt_at": "2026-12-20T02:08:41+00:00",
       "last_attempt_status": "decoded",
       "failure_days": [],
-      "state": "active"
+      "state": "due"
     },
     "bd6bb3e8a7dbb0bc": {
       "name": "辽宁卫视",
@@ -5649,7 +5650,7 @@
       "last_attempt_at": "2026-12-21T01:29:27+00:00",
       "last_attempt_status": "decoded",
       "failure_days": [],
-      "state": "active"
+      "state": "due"
     },
     "5584610edd71c1eb": {
       "name": "苏州文化生活",
@@ -5675,7 +5676,7 @@
       "last_attempt_at": "2026-12-21T01:29:27+00:00",
       "last_attempt_status": "decoded",
       "failure_days": [],
-      "state": "active"
+      "state": "due"
     },
     "ef555d4f5cad6c5f": {
       "name": "CCTV-11",
@@ -5940,11 +5941,11 @@
       "accepted_at": "2026-12-05T03:46:13+00:00",
       "content_verified": false,
       "visual_status": "unknown",
-      "last_decoded_at": "2026-12-05T03:46:13+00:00",
-      "last_attempt_at": "2026-12-05T03:46:13+00:00",
+      "last_decoded_at": "2026-12-28T02:19:03+00:00",
+      "last_attempt_at": "2026-12-28T02:19:03+00:00",
       "last_attempt_status": "decoded",
       "failure_days": [],
-      "state": "due"
+      "state": "active"
     },
     "5c6972a0940cf814": {
       "name": "CCTV-16",
@@ -5967,11 +5968,11 @@
       "accepted_at": "2026-12-05T03:46:13+00:00",
       "content_verified": false,
       "visual_status": "unknown",
-      "last_decoded_at": "2026-12-05T03:46:13+00:00",
-      "last_attempt_at": "2026-12-05T03:46:13+00:00",
+      "last_decoded_at": "2026-12-28T02:19:03+00:00",
+      "last_attempt_at": "2026-12-28T02:19:03+00:00",
       "last_attempt_status": "decoded",
       "failure_days": [],
-      "state": "due"
+      "state": "active"
     },
     "70ac235c788b6b61": {
       "name": "CCTV-7",
@@ -5993,11 +5994,11 @@
       "accepted_at": "2026-12-05T03:46:13+00:00",
       "content_verified": false,
       "visual_status": "unknown",
-      "last_decoded_at": "2026-12-05T03:46:13+00:00",
-      "last_attempt_at": "2026-12-05T03:46:13+00:00",
+      "last_decoded_at": "2026-12-28T02:19:03+00:00",
+      "last_attempt_at": "2026-12-28T02:19:03+00:00",
       "last_attempt_status": "decoded",
       "failure_days": [],
-      "state": "due"
+      "state": "active"
     },
     "29bbb907d576f879": {
       "name": "湖南卫视",
@@ -6183,7 +6184,7 @@
       "last_attempt_at": "2026-12-21T01:28:47+00:00",
       "last_attempt_status": "decoded",
       "failure_days": [],
-      "state": "active"
+      "state": "due"
     },
     "365c146a39c4634d": {
       "name": "东方卫视",
@@ -6366,11 +6367,11 @@
       "accepted_at": "2026-12-10T10:37:29+00:00",
       "content_verified": false,
       "visual_status": "unsupported",
-      "last_decoded_at": "2026-12-10T10:37:29+00:00",
-      "last_attempt_at": "2026-12-10T10:37:29+00:00",
+      "last_decoded_at": "2026-12-28T02:18:20+00:00",
+      "last_attempt_at": "2026-12-28T02:18:20+00:00",
       "last_attempt_status": "decoded",
       "failure_days": [],
-      "state": "due"
+      "state": "active"
     },
     "7185bdcd92bfcff0": {
       "name": "陕西卫视",
@@ -6503,7 +6504,7 @@
       "last_attempt_at": "2026-12-20T02:08:41+00:00",
       "last_attempt_status": "decoded",
       "failure_days": [],
-      "state": "active"
+      "state": "due"
     },
     "f57d471e3f2759b4": {
       "name": "江苏卫视",
@@ -6903,7 +6904,7 @@
       "last_attempt_at": "2026-12-21T01:28:47+00:00",
       "last_attempt_status": "decoded",
       "failure_days": [],
-      "state": "active"
+      "state": "due"
     },
     "5010302d89fd7e81": {
       "name": "江苏卫视",
@@ -6929,7 +6930,7 @@
       "last_attempt_at": "2026-12-21T01:28:47+00:00",
       "last_attempt_status": "decoded",
       "failure_days": [],
-      "state": "active"
+      "state": "due"
     },
     "a68839d8a428679a": {
       "name": "猫和老鼠",
@@ -7084,6 +7085,58 @@
       "visual_status": "unsupported",
       "last_decoded_at": "2026-12-27T01:48:32+00:00",
       "last_attempt_at": "2026-12-27T01:48:32+00:00",
+      "last_attempt_status": "decoded",
+      "failure_days": [],
+      "state": "active"
+    },
+    "94bcb4b670245d7f": {
+      "name": "CCTV-10",
+      "url": "http://204.12.221.218:8181/3m1080p/cctv10.m3u8",
+      "directives": [],
+      "attrs": {
+        "tvg-id": "CCTV-10",
+        "tvg-name": "CCTV-10",
+        "tvg-logo": "https://www.xn--rgv465a.top/tvlogo/CCTV-10.png",
+        "group-title": "📺央视频道"
+      },
+      "group": "📺央视频道",
+      "source": "candidate-guovin-gd",
+      "region": "cn",
+      "origins": [
+        "https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/result.m3u"
+      ],
+      "admission": "video_decoded",
+      "accepted_at": "2026-12-28T02:18:20+00:00",
+      "content_verified": false,
+      "visual_status": "unknown",
+      "last_decoded_at": "2026-12-28T02:18:20+00:00",
+      "last_attempt_at": "2026-12-28T02:18:20+00:00",
+      "last_attempt_status": "decoded",
+      "failure_days": [],
+      "state": "active"
+    },
+    "4eb72dfee05689ea": {
+      "name": "广安公共",
+      "url": "http://live1.gatv.com.cn:85/live/GGPD_ggpdzm.m3u8?zsicd",
+      "directives": [],
+      "attrs": {
+        "tvg-id": "广安公共",
+        "tvg-name": "广安公共",
+        "tvg-logo": "https://www.xn--rgv465a.top/tvlogo/广安公共.png",
+        "group-title": "☘️四川频道"
+      },
+      "group": "☘️四川频道",
+      "source": "candidate-guovin-gd",
+      "region": "cn",
+      "origins": [
+        "https://raw.githubusercontent.com/Guovin/iptv-api/gd/output/result.m3u"
+      ],
+      "admission": "video_decoded",
+      "accepted_at": "2026-12-28T02:18:20+00:00",
+      "content_verified": false,
+      "visual_status": "unsupported",
+      "last_decoded_at": "2026-12-28T02:18:20+00:00",
+      "last_attempt_at": "2026-12-28T02:18:20+00:00",
       "last_attempt_status": "decoded",
       "failure_days": [],
       "state": "active"

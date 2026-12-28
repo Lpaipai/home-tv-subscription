@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-27T09:47:16+08:00",
+  "fetched_at": "2026-12-28T10:17:41+08:00",
   "mode": "discovery_before_decode",
   "disclaimer": "未测候选仅公开指纹；启用自动收录的地址解码通过后加入原订阅，不代表节目身份已核对。",
   "source_summaries": [
@@ -85,7 +85,7 @@
     },
     {
       "id": "jiandantv-platforms",
-      "items": 2503,
+      "items": 2686,
       "cached": false,
       "rights": "unverified",
       "mode": "decode_then_publish",
@@ -94,9 +94,9 @@
   ],
   "failures": [],
   "total_unique": 1790,
-  "not_in_main": 1398,
+  "not_in_main": 1371,
   "ipv6_literal": 115,
-  "priority_unlisted": 296,
+  "priority_unlisted": 294,
   "preview": [
     {
       "line_id": "47e4e9fbd5f8b767",
@@ -1015,6 +1015,17 @@
       ]
     },
     {
+      "line_id": "e403490dda50fae4",
+      "name": "海南卫视",
+      "network": "hostname_unresolved",
+      "already_in_main": false,
+      "priority": "target_missing_channel",
+      "review": "pending_video_decode_content_unverified",
+      "sources": [
+        "htv-guangdong-tvm"
+      ]
+    },
+    {
       "line_id": "f0c624145f07ddcf",
       "name": "海南卫视",
       "network": "ipv4_literal",
@@ -1727,17 +1738,6 @@
       "review": "pending_video_decode_content_unverified",
       "sources": [
         "fanmingming-index"
-      ]
-    },
-    {
-      "line_id": "235d870f8844f206",
-      "name": "CCTV-5+",
-      "network": "ipv4_literal",
-      "already_in_main": false,
-      "priority": "domestic_channel_candidate",
-      "review": "pending_video_decode_content_unverified",
-      "sources": [
-        "guovin-gd"
       ]
     },
     {

@@ -1,100 +1,82 @@
 {
-  "checked_at": "2026-12-27T01:48:32+00:00",
+  "checked_at": "2026-12-28T02:18:20+00:00",
   "mode": "candidate_decode_then_publish",
   "sampled": 12,
   "attempts": 16,
   "counts": {
-    "failed": 8,
+    "failed": 9,
     "blocked": 1,
-    "decoded": 3
+    "decoded": 2
   },
-  "visual_checked": 2,
+  "visual_checked": 1,
   "visual_counts": {
-    "unknown": 2,
+    "unknown": 1,
     "unsupported": 1
   },
   "visual_holds_total": 0,
   "visual_note": "每轮最多3条候选做 OCR；疑似错台跨轮拦截，直到重新识别匹配。未知或未测不能解除旧拦截；截图不上传。",
-  "eligible_for_auto_publish": 3,
+  "eligible_for_auto_publish": 2,
   "rule": "启用的候选本次最终解码通过后自动加入原订阅；排除名单优先；未核对节目身份，错台由用户反馈后排除。",
   "results": [
     {
-      "id": "e014e9cb5a1fd45e",
-      "name": "广东珠江",
-      "group": "地方",
-      "status": "failed",
-      "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
-      "visual_blocked": false
-    },
-    {
-      "id": "e187f9b0d499d31a",
-      "name": "广东新闻",
-      "group": "地方",
-      "status": "failed",
-      "reason": "云端 16 秒内未完成采样，需家庭网络复核",
-      "visual_blocked": false
-    },
-    {
-      "id": "f1f99c31c9bd23bc",
-      "name": "广东新闻",
-      "group": "地方",
-      "status": "failed",
-      "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
-      "visual_blocked": false
-    },
-    {
-      "id": "55680f2607f01869",
-      "name": "宁夏卫视",
+      "id": "e403490dda50fae4",
+      "name": "海南卫视",
       "group": "卫视",
+      "status": "failed",
+      "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
+      "visual_blocked": false
+    },
+    {
+      "id": "66462c9fe3ce66da",
+      "name": "深圳都市",
+      "group": "地方",
       "status": "blocked",
       "reason": "云端遇到授权、地区限制或限流；不扣健康分",
       "visual_blocked": false
     },
     {
-      "id": "5ef6ca5f4a2e66f9",
-      "name": "大湾区卫视",
-      "group": "卫视",
+      "id": "67187b5449a54c85",
+      "name": "深圳都市",
+      "group": "地方",
       "status": "failed",
       "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
       "visual_blocked": false
     },
     {
-      "id": "5f29836261bd7ca7",
-      "name": "大湾区卫视",
-      "group": "卫视",
-      "status": "failed",
-      "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
-      "visual_blocked": false
-    },
-    {
-      "id": "aade915538f09d88",
-      "name": "CCTV-13",
+      "id": "e3fdb60dab45a95b",
+      "name": "CCTV-16 4K",
       "group": "央视",
       "status": "failed",
       "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
       "visual_blocked": false
     },
     {
-      "id": "ad58ab961f6501bd",
-      "name": "甘肃卫视",
-      "group": "卫视",
-      "status": "decoded",
-      "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告",
-      "visual_status": "unknown",
-      "visual_blocked": false,
-      "frame_count": 2
-    },
-    {
-      "id": "ade2888b058c2e61",
-      "name": "内蒙古卫视",
+      "id": "20c8dd9d42ddef98",
+      "name": "大湾区卫视",
       "group": "卫视",
       "status": "failed",
       "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
       "visual_blocked": false
     },
     {
-      "id": "9113224871b288df",
-      "name": "CCTV-9",
+      "id": "8fe973236723dc45",
+      "name": "广东民生",
+      "group": "地方",
+      "status": "failed",
+      "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
+      "visual_blocked": false
+    },
+    {
+      "id": "92440263128be561",
+      "name": "CCTV-16",
+      "group": "央视",
+      "status": "failed",
+      "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
+      "visual_blocked": false
+    },
+    {
+      "id": "94bcb4b670245d7f",
+      "name": "CCTV-10",
       "group": "央视",
       "status": "decoded",
       "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告",
@@ -103,30 +85,45 @@
       "frame_count": 2
     },
     {
-      "id": "a7fd1b0584da959b",
-      "name": "湖南教育",
-      "group": "其他",
+      "id": "13e6e1f318ec15d2",
+      "name": "黑龙江卫视",
+      "group": "卫视",
       "status": "failed",
       "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
       "visual_blocked": false
     },
     {
-      "id": "a805c8c3f5851ab5",
-      "name": "沐川综合",
+      "id": "0a7b816b062c6568",
+      "name": "广西卫视",
+      "group": "卫视",
+      "status": "failed",
+      "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
+      "visual_blocked": false
+    },
+    {
+      "id": "4eb72dfee05689ea",
+      "name": "广安公共",
       "group": "其他",
       "status": "decoded",
       "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告",
       "visual_status": "unsupported",
       "visual_blocked": false
+    },
+    {
+      "id": "4ec8ddb1b98ead13",
+      "name": "Viutv",
+      "group": "其他",
+      "status": "failed",
+      "reason": "云端 16 秒内未完成采样，需家庭网络复核",
+      "visual_blocked": false
     }
   ],
-  "promoted": 3,
-  "promoted_decoded": 3,
+  "promoted": 2,
+  "promoted_decoded": 2,
   "promoted_ipv6_unverified": 0,
   "promoted_ids": [
-    "ad58ab961f6501bd",
-    "9113224871b288df",
-    "a805c8c3f5851ab5"
+    "94bcb4b670245d7f",
+    "4eb72dfee05689ea"
   ],
   "visual_mismatch_blocked": 0
 }
