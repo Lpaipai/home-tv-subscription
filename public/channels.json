@@ -4,18 +4,18 @@
     "channels": [
       {
         "name": "CCTV-1 综合",
-        "lines": 11,
-        "txt_lines": 11
+        "lines": 6,
+        "txt_lines": 6
       },
       {
         "name": "CCTV-2 财经",
-        "lines": 13,
-        "txt_lines": 13
+        "lines": 9,
+        "txt_lines": 9
       },
       {
         "name": "CCTV-3 综艺",
-        "lines": 11,
-        "txt_lines": 11
+        "lines": 8,
+        "txt_lines": 8
       },
       {
         "name": "CCTV-4 America",
@@ -34,8 +34,8 @@
       },
       {
         "name": "CCTV-4 中文国际",
-        "lines": 8,
-        "txt_lines": 8
+        "lines": 9,
+        "txt_lines": 9
       },
       {
         "name": "CCTV-5 体育",
@@ -44,38 +44,38 @@
       },
       {
         "name": "CCTV-5+ 体育赛事",
+        "lines": 10,
+        "txt_lines": 10
+      },
+      {
+        "name": "CCTV-6 电影",
+        "lines": 5,
+        "txt_lines": 5
+      },
+      {
+        "name": "CCTV-7 国防军事",
+        "lines": 7,
+        "txt_lines": 7
+      },
+      {
+        "name": "CCTV-8 电视剧",
         "lines": 9,
         "txt_lines": 9
       },
       {
-        "name": "CCTV-6 电影",
-        "lines": 4,
-        "txt_lines": 4
-      },
-      {
-        "name": "CCTV-7 国防军事",
-        "lines": 12,
-        "txt_lines": 12
-      },
-      {
-        "name": "CCTV-8 电视剧",
-        "lines": 11,
-        "txt_lines": 11
-      },
-      {
         "name": "CCTV-9 纪录",
-        "lines": 12,
-        "txt_lines": 12
+        "lines": 8,
+        "txt_lines": 8
       },
       {
         "name": "CCTV-10 科教",
-        "lines": 9,
-        "txt_lines": 8
+        "lines": 6,
+        "txt_lines": 5
       },
       {
         "name": "CCTV-11 戏曲",
-        "lines": 8,
-        "txt_lines": 8
+        "lines": 9,
+        "txt_lines": 9
       },
       {
         "name": "CCTV-12 社会与法",
@@ -84,8 +84,8 @@
       },
       {
         "name": "CCTV-13 新闻",
-        "lines": 7,
-        "txt_lines": 7
+        "lines": 8,
+        "txt_lines": 8
       },
       {
         "name": "CCTV-14 少儿",
@@ -94,18 +94,18 @@
       },
       {
         "name": "CCTV-15 音乐",
-        "lines": 12,
-        "txt_lines": 12
+        "lines": 6,
+        "txt_lines": 6
       },
       {
         "name": "CCTV-16 奥林匹克",
-        "lines": 7,
-        "txt_lines": 7
+        "lines": 8,
+        "txt_lines": 8
       },
       {
         "name": "CCTV-17 农业农村",
-        "lines": 10,
-        "txt_lines": 10
+        "lines": 7,
+        "txt_lines": 7
       },
       {
         "name": "CCTV+ 1",
@@ -119,8 +119,8 @@
       },
       {
         "name": "CCTV-4K",
-        "lines": 1,
-        "txt_lines": 1
+        "lines": 5,
+        "txt_lines": 5
       },
       {
         "name": "CCTV-5+体育赛事",
@@ -199,18 +199,18 @@
     "channels": [
       {
         "name": "安徽卫视",
-        "lines": 9,
-        "txt_lines": 9
-      },
-      {
-        "name": "北京卫视",
         "lines": 10,
         "txt_lines": 10
       },
       {
+        "name": "北京卫视",
+        "lines": 15,
+        "txt_lines": 15
+      },
+      {
         "name": "兵团卫视",
-        "lines": 4,
-        "txt_lines": 4
+        "lines": 1,
+        "txt_lines": 1
       },
       {
         "name": "大湾区卫视",
@@ -219,18 +219,13 @@
       },
       {
         "name": "东方卫视",
-        "lines": 12,
-        "txt_lines": 12
-      },
-      {
-        "name": "东方卫视4K",
-        "lines": 1,
-        "txt_lines": 1
+        "lines": 6,
+        "txt_lines": 6
       },
       {
         "name": "东南卫视",
-        "lines": 10,
-        "txt_lines": 10
+        "lines": 7,
+        "txt_lines": 7
       },
       {
         "name": "甘肃卫视",
@@ -239,18 +234,18 @@
       },
       {
         "name": "广东卫视",
-        "lines": 12,
-        "txt_lines": 12
+        "lines": 7,
+        "txt_lines": 7
       },
       {
         "name": "广西卫视",
-        "lines": 10,
-        "txt_lines": 10
+        "lines": 7,
+        "txt_lines": 7
       },
       {
         "name": "贵州卫视",
-        "lines": 16,
-        "txt_lines": 16
+        "lines": 13,
+        "txt_lines": 13
       },
       {
         "name": "海南卫视",
@@ -259,18 +254,18 @@
       },
       {
         "name": "河北卫视",
-        "lines": 11,
-        "txt_lines": 11
+        "lines": 10,
+        "txt_lines": 10
       },
       {
         "name": "河南卫视",
-        "lines": 11,
-        "txt_lines": 11
+        "lines": 7,
+        "txt_lines": 7
       },
       {
         "name": "黑龙江卫视",
-        "lines": 12,
-        "txt_lines": 12
+        "lines": 9,
+        "txt_lines": 9
       },
       {
         "name": "湖北卫视",
@@ -284,8 +279,8 @@
       },
       {
         "name": "吉林卫视",
-        "lines": 10,
-        "txt_lines": 10
+        "lines": 9,
+        "txt_lines": 9
       },
       {
         "name": "江苏卫视",
@@ -294,8 +289,8 @@
       },
       {
         "name": "江西卫视",
-        "lines": 20,
-        "txt_lines": 20
+        "lines": 19,
+        "txt_lines": 19
       },
       {
         "name": "康巴卫视",
@@ -304,8 +299,8 @@
       },
       {
         "name": "辽宁卫视",
-        "lines": 18,
-        "txt_lines": 18
+        "lines": 19,
+        "txt_lines": 19
       },
       {
         "name": "内蒙古卫视",
@@ -314,8 +309,8 @@
       },
       {
         "name": "宁夏卫视",
-        "lines": 15,
-        "txt_lines": 15
+        "lines": 13,
+        "txt_lines": 13
       },
       {
         "name": "青海卫视",
@@ -334,13 +329,13 @@
       },
       {
         "name": "山东卫视",
-        "lines": 18,
-        "txt_lines": 18
+        "lines": 21,
+        "txt_lines": 21
       },
       {
         "name": "山西卫视",
-        "lines": 10,
-        "txt_lines": 10
+        "lines": 11,
+        "txt_lines": 11
       },
       {
         "name": "陕西卫视",
@@ -349,18 +344,18 @@
       },
       {
         "name": "深圳卫视",
-        "lines": 14,
-        "txt_lines": 14
-      },
-      {
-        "name": "四川卫视",
         "lines": 16,
         "txt_lines": 16
       },
       {
+        "name": "四川卫视",
+        "lines": 14,
+        "txt_lines": 14
+      },
+      {
         "name": "天津卫视",
-        "lines": 19,
-        "txt_lines": 19
+        "lines": 17,
+        "txt_lines": 17
       },
       {
         "name": "西藏卫视",
@@ -374,18 +369,18 @@
       },
       {
         "name": "新疆卫视",
-        "lines": 9,
-        "txt_lines": 9
-      },
-      {
-        "name": "延边卫视",
         "lines": 11,
         "txt_lines": 11
       },
       {
+        "name": "延边卫视",
+        "lines": 12,
+        "txt_lines": 12
+      },
+      {
         "name": "云南卫视",
-        "lines": 18,
-        "txt_lines": 18
+        "lines": 17,
+        "txt_lines": 17
       },
       {
         "name": "浙江卫视",
@@ -394,8 +389,8 @@
       },
       {
         "name": "重庆卫视",
-        "lines": 9,
-        "txt_lines": 9
+        "lines": 6,
+        "txt_lines": 6
       }
     ]
   },
@@ -518,17 +513,7 @@
         "txt_lines": 1
       },
       {
-        "name": "楚汉骄雄",
-        "lines": 1,
-        "txt_lines": 1
-      },
-      {
         "name": "楚雄新闻综合",
-        "lines": 1,
-        "txt_lines": 1
-      },
-      {
-        "name": "创世纪",
         "lines": 1,
         "txt_lines": 1
       },
@@ -688,11 +673,6 @@
         "txt_lines": 1
       },
       {
-        "name": "福州生活",
-        "lines": 1,
-        "txt_lines": 1
-      },
-      {
         "name": "功夫电影",
         "lines": 1,
         "txt_lines": 1
@@ -783,11 +763,6 @@
         "txt_lines": 1
       },
       {
-        "name": "好消息二台",
-        "lines": 1,
-        "txt_lines": 1
-      },
-      {
         "name": "和政电视台",
         "lines": 1,
         "txt_lines": 1
@@ -834,6 +809,11 @@
       },
       {
         "name": "湖州文化娱乐",
+        "lines": 1,
+        "txt_lines": 1
+      },
+      {
+        "name": "湖州新闻综合",
         "lines": 1,
         "txt_lines": 1
       },
@@ -939,21 +919,11 @@
       },
       {
         "name": "金鹰卡通",
-        "lines": 5,
-        "txt_lines": 5
-      },
-      {
-        "name": "金庸武侠",
-        "lines": 1,
-        "txt_lines": 1
+        "lines": 4,
+        "txt_lines": 4
       },
       {
         "name": "金枝欲孽",
-        "lines": 1,
-        "txt_lines": 1
-      },
-      {
-        "name": "荆门新闻综合",
         "lines": 1,
         "txt_lines": 1
       },
@@ -974,6 +944,11 @@
       },
       {
         "name": "开化新闻综合",
+        "lines": 1,
+        "txt_lines": 1
+      },
+      {
+        "name": "奎屯汉语",
         "lines": 1,
         "txt_lines": 1
       },
@@ -1183,11 +1158,6 @@
         "txt_lines": 2
       },
       {
-        "name": "任丘综合",
-        "lines": 1,
-        "txt_lines": 1
-      },
-      {
         "name": "山东农科",
         "lines": 1,
         "txt_lines": 1
@@ -1378,11 +1348,6 @@
         "txt_lines": 1
       },
       {
-        "name": "洗冤录",
-        "lines": 1,
-        "txt_lines": 1
-      },
-      {
         "name": "象山新闻综合",
         "lines": 1,
         "txt_lines": 1
@@ -1399,6 +1364,11 @@
       },
       {
         "name": "萧山新闻综合",
+        "lines": 1,
+        "txt_lines": 1
+      },
+      {
+        "name": "笑看风云",
         "lines": 1,
         "txt_lines": 1
       },
@@ -1444,8 +1414,8 @@
       },
       {
         "name": "邢台综合",
-        "lines": 2,
-        "txt_lines": 2
+        "lines": 1,
+        "txt_lines": 1
       },
       {
         "name": "徐州经济生活",
@@ -1549,8 +1519,8 @@
       },
       {
         "name": "浙江教科影视",
-        "lines": 3,
-        "txt_lines": 3
+        "lines": 2,
+        "txt_lines": 2
       },
       {
         "name": "浙江经济",
@@ -1559,8 +1529,8 @@
       },
       {
         "name": "浙江经济生活",
-        "lines": 3,
-        "txt_lines": 3
+        "lines": 2,
+        "txt_lines": 2
       },
       {
         "name": "浙江经视",
@@ -1574,8 +1544,8 @@
       },
       {
         "name": "浙江民生休闲",
-        "lines": 2,
-        "txt_lines": 2
+        "lines": 1,
+        "txt_lines": 1
       },
       {
         "name": "浙江钱江",
@@ -1594,13 +1564,18 @@
       },
       {
         "name": "浙江少儿",
-        "lines": 4,
-        "txt_lines": 4
+        "lines": 3,
+        "txt_lines": 3
+      },
+      {
+        "name": "浙江遂昌",
+        "lines": 1,
+        "txt_lines": 1
       },
       {
         "name": "浙江新闻",
-        "lines": 4,
-        "txt_lines": 4
+        "lines": 3,
+        "txt_lines": 3
       },
       {
         "name": "浙江休闲台",
@@ -1609,11 +1584,6 @@
       },
       {
         "name": "甄子丹电影",
-        "lines": 1,
-        "txt_lines": 1
-      },
-      {
-        "name": "镇江二套社会民生",
         "lines": 1,
         "txt_lines": 1
       },
@@ -1673,12 +1643,22 @@
         "txt_lines": 2
       },
       {
+        "name": "泸县新闻综合",
+        "lines": 1,
+        "txt_lines": 1
+      },
+      {
         "name": "缙云新闻综合",
         "lines": 1,
         "txt_lines": 1
       },
       {
         "name": "缙云综合",
+        "lines": 1,
+        "txt_lines": 1
+      },
+      {
+        "name": "璧山综合",
         "lines": 1,
         "txt_lines": 1
       }
@@ -1929,8 +1909,8 @@
       },
       {
         "name": "浙江国际",
-        "lines": 6,
-        "txt_lines": 6
+        "lines": 5,
+        "txt_lines": 5
       }
     ]
   },
@@ -2448,11 +2428,6 @@
         "txt_lines": 1
       },
       {
-        "name": "A&E",
-        "lines": 1,
-        "txt_lines": 1
-      },
-      {
         "name": "A&E Latin America（Brazil）",
         "lines": 2,
         "txt_lines": 2
@@ -2709,8 +2684,8 @@
       },
       {
         "name": "ACC Network",
-        "lines": 2,
-        "txt_lines": 2
+        "lines": 1,
+        "txt_lines": 1
       },
       {
         "name": "Access 4 PAC",
@@ -3058,19 +3033,9 @@
         "txt_lines": 4
       },
       {
-        "name": "America's Voice",
-        "lines": 1,
-        "txt_lines": 1
-      },
-      {
-        "name": "America's Voice News",
-        "lines": 1,
-        "txt_lines": 1
-      },
-      {
         "name": "American Heroes Channel",
-        "lines": 2,
-        "txt_lines": 2
+        "lines": 1,
+        "txt_lines": 1
       },
       {
         "name": "American Horrors",
@@ -3379,8 +3344,8 @@
       },
       {
         "name": "AXN White（Portugal）",
-        "lines": 3,
-        "txt_lines": 2
+        "lines": 1,
+        "txt_lines": 1
       },
       {
         "name": "AXN White（SD）",
@@ -3404,8 +3369,8 @@
       },
       {
         "name": "BabyFirst Spanish",
-        "lines": 4,
-        "txt_lines": 4
+        "lines": 3,
+        "txt_lines": 3
       },
       {
         "name": "BabyTV Latin America",
@@ -3513,11 +3478,6 @@
         "txt_lines": 2
       },
       {
-        "name": "beIN Sports USA",
-        "lines": 1,
-        "txt_lines": 1
-      },
-      {
         "name": "beIN SPORTS XTRA",
         "lines": 4,
         "txt_lines": 4
@@ -3559,11 +3519,6 @@
       },
       {
         "name": "Best of The Drew Barrymore Show",
-        "lines": 1,
-        "txt_lines": 1
-      },
-      {
-        "name": "BET",
         "lines": 1,
         "txt_lines": 1
       },
@@ -3664,8 +3619,8 @@
       },
       {
         "name": "Big Ten Network",
-        "lines": 2,
-        "txt_lines": 2
+        "lines": 1,
+        "txt_lines": 1
       },
       {
         "name": "Billiard TV",
@@ -3959,8 +3914,8 @@
       },
       {
         "name": "Cartoon Network (United States) [Not 24/7;Geo-blocked]",
-        "lines": 3,
-        "txt_lines": 3
+        "lines": 2,
+        "txt_lines": 2
       },
       {
         "name": "Cartoon Network (United States) West",
@@ -4154,18 +4109,13 @@
       },
       {
         "name": "CBS Sports Golazo Network",
-        "lines": 2,
-        "txt_lines": 2
+        "lines": 3,
+        "txt_lines": 3
       },
       {
         "name": "CBS Sports HQ",
         "lines": 2,
         "txt_lines": 2
-      },
-      {
-        "name": "CBS Sports Network USA",
-        "lines": 1,
-        "txt_lines": 1
       },
       {
         "name": "CBS WANF",
@@ -4609,8 +4559,8 @@
       },
       {
         "name": "CMT",
-        "lines": 2,
-        "txt_lines": 2
+        "lines": 1,
+        "txt_lines": 1
       },
       {
         "name": "CMT Equal Play",
@@ -4623,18 +4573,13 @@
         "txt_lines": 1
       },
       {
-        "name": "CNBC World",
-        "lines": 1,
-        "txt_lines": 1
-      },
-      {
         "name": "CNN en Espanol",
         "lines": 2,
         "txt_lines": 2
       },
       {
         "name": "CNN Headlines",
-        "lines": 1,
+        "lines": 2,
         "txt_lines": 1
       },
       {
@@ -4649,11 +4594,6 @@
       },
       {
         "name": "CNN 国际台（LatinAmerica）",
-        "lines": 1,
-        "txt_lines": 1
-      },
-      {
-        "name": "CNN 国际台（MENA）",
         "lines": 1,
         "txt_lines": 1
       },
@@ -4684,8 +4624,8 @@
       },
       {
         "name": "Comedy Central (United States)",
-        "lines": 2,
-        "txt_lines": 2
+        "lines": 1,
+        "txt_lines": 1
       },
       {
         "name": "Comedy Central Animation",
@@ -5124,8 +5064,8 @@
       },
       {
         "name": "Discovery Channel (United States)",
-        "lines": 3,
-        "txt_lines": 3
+        "lines": 2,
+        "txt_lines": 2
       },
       {
         "name": "Discovery Channel Latin America（Panregional）",
@@ -5144,11 +5084,6 @@
       },
       {
         "name": "Discovery Family",
-        "lines": 1,
-        "txt_lines": 1
-      },
-      {
-        "name": "Discovery Family Middle East",
         "lines": 1,
         "txt_lines": 1
       },
@@ -5173,9 +5108,9 @@
         "txt_lines": 1
       },
       {
-        "name": "Discovery Science",
-        "lines": 2,
-        "txt_lines": 2
+        "name": "Discovery Science (United States)",
+        "lines": 1,
+        "txt_lines": 1
       },
       {
         "name": "Discovery Science Latin America",
@@ -5204,23 +5139,23 @@
       },
       {
         "name": "Discovery World（LatinAmerica）",
-        "lines": 3,
-        "txt_lines": 3
+        "lines": 2,
+        "txt_lines": 2
       },
       {
         "name": "Disney Channel (United States)",
-        "lines": 2,
-        "txt_lines": 2
+        "lines": 1,
+        "txt_lines": 1
       },
       {
         "name": "Disney Junior (United States)",
-        "lines": 3,
-        "txt_lines": 3
+        "lines": 2,
+        "txt_lines": 2
       },
       {
         "name": "Disney XD (United States)",
-        "lines": 2,
-        "txt_lines": 2
+        "lines": 1,
+        "txt_lines": 1
       },
       {
         "name": "District of Columbia Network",
@@ -5349,8 +5284,8 @@
       },
       {
         "name": "E! East",
-        "lines": 2,
-        "txt_lines": 2
+        "lines": 1,
+        "txt_lines": 1
       },
       {
         "name": "E! Latin America（Andes）",
@@ -5453,19 +5388,14 @@
         "txt_lines": 1
       },
       {
-        "name": "ESNE TV",
-        "lines": 1,
-        "txt_lines": 1
-      },
-      {
         "name": "ESPN8: The Ocho",
         "lines": 1,
         "txt_lines": 1
       },
       {
         "name": "ESPN 2",
-        "lines": 3,
-        "txt_lines": 3
+        "lines": 2,
+        "txt_lines": 2
       },
       {
         "name": "ESPN 2 Latin America（Argentina）",
@@ -5504,8 +5434,8 @@
       },
       {
         "name": "ESPN (United States)",
-        "lines": 4,
-        "txt_lines": 4
+        "lines": 3,
+        "txt_lines": 3
       },
       {
         "name": "ESPN Deportes",
@@ -5529,8 +5459,8 @@
       },
       {
         "name": "ESPNU",
-        "lines": 2,
-        "txt_lines": 2
+        "lines": 1,
+        "txt_lines": 1
       },
       {
         "name": "Estrella Games",
@@ -5619,11 +5549,6 @@
       },
       {
         "name": "Family Ties",
-        "lines": 1,
-        "txt_lines": 1
-      },
-      {
-        "name": "FanDuel TV",
         "lines": 1,
         "txt_lines": 1
       },
@@ -5728,6 +5653,11 @@
         "txt_lines": 1
       },
       {
+        "name": "Fite",
+        "lines": 1,
+        "txt_lines": 1
+      },
+      {
         "name": "FITE 24/7",
         "lines": 2,
         "txt_lines": 2
@@ -5774,21 +5704,11 @@
       },
       {
         "name": "Food Network (United States)",
-        "lines": 3,
-        "txt_lines": 3
+        "lines": 2,
+        "txt_lines": 2
       },
       {
-        "name": "Food Network EMEA",
-        "lines": 1,
-        "txt_lines": 1
-      },
-      {
-        "name": "Food Network Latin America（Brazil）",
-        "lines": 1,
-        "txt_lines": 1
-      },
-      {
-        "name": "Food Network Latin America（Panregional）",
+        "name": "Food Network Latin America",
         "lines": 1,
         "txt_lines": 1
       },
@@ -6028,11 +5948,6 @@
         "txt_lines": 1
       },
       {
-        "name": "Freeform",
-        "lines": 1,
-        "txt_lines": 1
-      },
-      {
         "name": "FrightFlix",
         "lines": 1,
         "txt_lines": 1
@@ -6069,8 +5984,8 @@
       },
       {
         "name": "FX Latin America（Panregional）",
-        "lines": 4,
-        "txt_lines": 4
+        "lines": 3,
+        "txt_lines": 3
       },
       {
         "name": "FX Latin America（South）",
@@ -6124,8 +6039,8 @@
       },
       {
         "name": "Game Show Network",
-        "lines": 2,
-        "txt_lines": 2
+        "lines": 1,
+        "txt_lines": 1
       },
       {
         "name": "Ganj e Hozour TV",
@@ -6248,14 +6163,9 @@
         "txt_lines": 1
       },
       {
-        "name": "Golazo Network",
+        "name": "Golf Channel (United States)",
         "lines": 1,
         "txt_lines": 1
-      },
-      {
-        "name": "Golf Channel (United States)",
-        "lines": 2,
-        "txt_lines": 2
       },
       {
         "name": "Golf Channel Latin America",
@@ -6388,11 +6298,6 @@
         "txt_lines": 3
       },
       {
-        "name": "HBO Comedy",
-        "lines": 1,
-        "txt_lines": 1
-      },
-      {
         "name": "HBO Family Latin America",
         "lines": 3,
         "txt_lines": 2
@@ -6419,8 +6324,8 @@
       },
       {
         "name": "HBO Xtreme Latin America",
-        "lines": 1,
-        "txt_lines": 1
+        "lines": 2,
+        "txt_lines": 2
       },
       {
         "name": "HBO+ Latin America",
@@ -6478,11 +6383,6 @@
         "txt_lines": 1
       },
       {
-        "name": "HGTV Arabia",
-        "lines": 1,
-        "txt_lines": 1
-      },
-      {
         "name": "HGTV Asia",
         "lines": 1,
         "txt_lines": 1
@@ -6529,8 +6429,8 @@
       },
       {
         "name": "History (United States)",
-        "lines": 2,
-        "txt_lines": 2
+        "lines": 1,
+        "txt_lines": 1
       },
       {
         "name": "History Asia",
@@ -6559,8 +6459,8 @@
       },
       {
         "name": "HLN",
-        "lines": 2,
-        "txt_lines": 2
+        "lines": 1,
+        "txt_lines": 1
       },
       {
         "name": "HMI PROMZ NEWS",
@@ -6584,8 +6484,8 @@
       },
       {
         "name": "Hola! TV Latin America",
-        "lines": 3,
-        "txt_lines": 3
+        "lines": 2,
+        "txt_lines": 2
       },
       {
         "name": "HollyWire",
@@ -6728,7 +6628,7 @@
         "txt_lines": 1
       },
       {
-        "name": "Imam Hussein TV 3",
+        "name": "Imam Hussein TV3 English",
         "lines": 1,
         "txt_lines": 1
       },
@@ -6803,11 +6703,6 @@
         "txt_lines": 1
       },
       {
-        "name": "Investigation Discovery Europe",
-        "lines": 1,
-        "txt_lines": 1
-      },
-      {
         "name": "Investigation Discovery Latin America（Panregional）",
         "lines": 1,
         "txt_lines": 1
@@ -6834,8 +6729,8 @@
       },
       {
         "name": "ION TV",
-        "lines": 4,
-        "txt_lines": 4
+        "lines": 3,
+        "txt_lines": 3
       },
       {
         "name": "Iran National Revolution TV",
@@ -7254,11 +7149,6 @@
       },
       {
         "name": "LGTV",
-        "lines": 1,
-        "txt_lines": 1
-      },
-      {
-        "name": "Lifetime",
         "lines": 1,
         "txt_lines": 1
       },
@@ -7763,11 +7653,6 @@
         "txt_lines": 2
       },
       {
-        "name": "MLB Network",
-        "lines": 1,
-        "txt_lines": 1
-      },
-      {
         "name": "MMA TV",
         "lines": 1,
         "txt_lines": 1
@@ -7919,8 +7804,8 @@
       },
       {
         "name": "MTV (United States)",
-        "lines": 2,
-        "txt_lines": 2
+        "lines": 1,
+        "txt_lines": 1
       },
       {
         "name": "MTV Are you the One?",
@@ -8204,8 +8089,8 @@
       },
       {
         "name": "National Geographic (United States)",
-        "lines": 1,
-        "txt_lines": 1
+        "lines": 2,
+        "txt_lines": 2
       },
       {
         "name": "National Geographic Latin America",
@@ -8279,18 +8164,8 @@
       },
       {
         "name": "NBC LX Home",
-        "lines": 2,
-        "txt_lines": 2
-      },
-      {
-        "name": "NBC Sports Boston",
-        "lines": 1,
-        "txt_lines": 1
-      },
-      {
-        "name": "NBC Sports California Plus",
-        "lines": 1,
-        "txt_lines": 1
+        "lines": 4,
+        "txt_lines": 4
       },
       {
         "name": "NBC Sports NOW",
@@ -8383,11 +8258,6 @@
         "txt_lines": 6
       },
       {
-        "name": "NBCLX",
-        "lines": 2,
-        "txt_lines": 2
-      },
-      {
         "name": "NCIS: Los Angeles",
         "lines": 1,
         "txt_lines": 1
@@ -8429,8 +8299,8 @@
       },
       {
         "name": "NESN",
-        "lines": 2,
-        "txt_lines": 2
+        "lines": 1,
+        "txt_lines": 1
       },
       {
         "name": "NEW K-POP",
@@ -8454,11 +8324,6 @@
       },
       {
         "name": "News12 Connecticut",
-        "lines": 1,
-        "txt_lines": 1
-      },
-      {
-        "name": "News12 Conneticut",
         "lines": 1,
         "txt_lines": 1
       },
@@ -8564,18 +8429,13 @@
       },
       {
         "name": "NFL Network",
-        "lines": 2,
-        "txt_lines": 2
-      },
-      {
-        "name": "NFL RedZone",
         "lines": 1,
         "txt_lines": 1
       },
       {
         "name": "NHL Network",
-        "lines": 2,
-        "txt_lines": 2
+        "lines": 1,
+        "txt_lines": 1
       },
       {
         "name": "NHRA TV",
@@ -8584,8 +8444,8 @@
       },
       {
         "name": "Nick Jr. (United States)",
-        "lines": 2,
-        "txt_lines": 2
+        "lines": 1,
+        "txt_lines": 1
       },
       {
         "name": "Nick Jr. Club（BR）",
@@ -8919,11 +8779,6 @@
       },
       {
         "name": "OWN",
-        "lines": 1,
-        "txt_lines": 1
-      },
-      {
-        "name": "Oxygen True Crime",
         "lines": 1,
         "txt_lines": 1
       },
@@ -10204,8 +10059,8 @@
       },
       {
         "name": "Real America's Voice",
-        "lines": 4,
-        "txt_lines": 4
+        "lines": 6,
+        "txt_lines": 6
       },
       {
         "name": "Real America's Voice KPVM-LD",
@@ -10244,8 +10099,8 @@
       },
       {
         "name": "Reelz",
-        "lines": 2,
-        "txt_lines": 2
+        "lines": 1,
+        "txt_lines": 1
       },
       {
         "name": "Reelz Famous & Infamous",
@@ -10519,13 +10374,13 @@
       },
       {
         "name": "SEC Network",
-        "lines": 2,
-        "txt_lines": 2
+        "lines": 1,
+        "txt_lines": 1
       },
       {
         "name": "Semillitas TV",
-        "lines": 3,
-        "txt_lines": 3
+        "lines": 2,
+        "txt_lines": 2
       },
       {
         "name": "Sensing Murder",
@@ -10613,17 +10468,7 @@
         "txt_lines": 1
       },
       {
-        "name": "Showtime 2",
-        "lines": 1,
-        "txt_lines": 1
-      },
-      {
         "name": "Showtime Family Zone",
-        "lines": 1,
-        "txt_lines": 1
-      },
-      {
-        "name": "Showtime Showcase",
         "lines": 1,
         "txt_lines": 1
       },
@@ -10874,8 +10719,8 @@
       },
       {
         "name": "Star Action",
-        "lines": 2,
-        "txt_lines": 2
+        "lines": 1,
+        "txt_lines": 1
       },
       {
         "name": "Star Channel International",
@@ -10934,16 +10779,6 @@
       },
       {
         "name": "Starz Comedy",
-        "lines": 2,
-        "txt_lines": 2
-      },
-      {
-        "name": "Starz Edge",
-        "lines": 1,
-        "txt_lines": 1
-      },
-      {
-        "name": "Starz Encore",
         "lines": 1,
         "txt_lines": 1
       },
@@ -11028,11 +10863,6 @@
         "txt_lines": 2
       },
       {
-        "name": "Sundance TV",
-        "lines": 1,
-        "txt_lines": 1
-      },
-      {
         "name": "Super Simple Songs",
         "lines": 1,
         "txt_lines": 1
@@ -11079,8 +10909,8 @@
       },
       {
         "name": "SYFY",
-        "lines": 2,
-        "txt_lines": 2
+        "lines": 1,
+        "txt_lines": 1
       },
       {
         "name": "Talkin Live Classics TV",
@@ -11169,8 +10999,8 @@
       },
       {
         "name": "TCM",
-        "lines": 3,
-        "txt_lines": 3
+        "lines": 2,
+        "txt_lines": 2
       },
       {
         "name": "TCM Latin America（Chile）",
@@ -11186,11 +11016,6 @@
         "name": "TCM Latin America（South）",
         "lines": 1,
         "txt_lines": 1
-      },
-      {
-        "name": "TCM Middle East",
-        "lines": 2,
-        "txt_lines": 2
       },
       {
         "name": "TCM West",
@@ -11244,8 +11069,8 @@
       },
       {
         "name": "Telemundo Internacional（South）",
-        "lines": 4,
-        "txt_lines": 4
+        "lines": 3,
+        "txt_lines": 3
       },
       {
         "name": "Telemundo Telenovelas Clasicas",
@@ -11428,11 +11253,6 @@
         "txt_lines": 1
       },
       {
-        "name": "The Movie Channel",
-        "lines": 1,
-        "txt_lines": 1
-      },
-      {
         "name": "The Nanny",
         "lines": 2,
         "txt_lines": 2
@@ -11539,8 +11359,8 @@
       },
       {
         "name": "The Weather Channel",
-        "lines": 3,
-        "txt_lines": 3
+        "lines": 2,
+        "txt_lines": 2
       },
       {
         "name": "The Wild Wild West",
@@ -11601,16 +11421,6 @@
         "name": "Tiny House Nation",
         "lines": 5,
         "txt_lines": 5
-      },
-      {
-        "name": "TLC",
-        "lines": 1,
-        "txt_lines": 1
-      },
-      {
-        "name": "TLC Arabia",
-        "lines": 1,
-        "txt_lines": 1
       },
       {
         "name": "TLC Latin America（Brazil）",
@@ -11703,11 +11513,6 @@
         "txt_lines": 1
       },
       {
-        "name": "TNT Series Latin America（Panregional）",
-        "lines": 1,
-        "txt_lines": 1
-      },
-      {
         "name": "TNT Series Latin America（South）",
         "lines": 1,
         "txt_lines": 0
@@ -11789,11 +11594,6 @@
       },
       {
         "name": "Tough Jobs",
-        "lines": 1,
-        "txt_lines": 1
-      },
-      {
-        "name": "Travel Channel",
         "lines": 1,
         "txt_lines": 1
       },
@@ -12134,8 +11934,8 @@
       },
       {
         "name": "Universal Cinema",
-        "lines": 2,
-        "txt_lines": 2
+        "lines": 1,
+        "txt_lines": 1
       },
       {
         "name": "Universal Comedy",
@@ -12204,8 +12004,8 @@
       },
       {
         "name": "USA Network",
-        "lines": 2,
-        "txt_lines": 2
+        "lines": 1,
+        "txt_lines": 1
       },
       {
         "name": "USA Network Latin America",
@@ -12663,11 +12463,6 @@
         "txt_lines": 1
       },
       {
-        "name": "WWE Network",
-        "lines": 1,
-        "txt_lines": 1
-      },
-      {
         "name": "WWON-TV Channel 48",
         "lines": 1,
         "txt_lines": 1
@@ -12694,8 +12489,8 @@
       },
       {
         "name": "Yes Network",
-        "lines": 2,
-        "txt_lines": 2
+        "lines": 1,
+        "txt_lines": 1
       },
       {
         "name": "Yo! MTV",

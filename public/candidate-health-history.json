@@ -580,30 +580,6 @@
       "status": "failed",
       "checked_at": "2026-10-23T09:35:27+00:00"
     },
-    "8ece017646a91043": {
-      "score": 35.0,
-      "failures": 1,
-      "observations": [
-        {
-          "at": "2026-10-23T09:35:27+00:00",
-          "status": "failed",
-          "attempts": 1
-        }
-      ],
-      "status": "failed",
-      "checked_at": "2026-10-23T09:35:27+00:00"
-    },
-    "8f6f6ac2ee888966": {
-      "score": 50.0,
-      "failures": 0,
-      "observations": [
-        {
-          "at": "2026-10-23T09:35:27+00:00",
-          "status": "blocked",
-          "attempts": 1
-        }
-      ]
-    },
     "9021bf31f7c955ad": {
       "score": 65.0,
       "failures": 0,
@@ -680,32 +656,6 @@
         }
       ],
       "status": "decoded",
-      "checked_at": "2026-10-23T09:41:31+00:00"
-    },
-    "157b23c77aefbfc6": {
-      "score": 35.0,
-      "failures": 1,
-      "observations": [
-        {
-          "at": "2026-10-23T09:41:31+00:00",
-          "status": "failed",
-          "attempts": 1
-        }
-      ],
-      "status": "failed",
-      "checked_at": "2026-10-23T09:41:31+00:00"
-    },
-    "172d24261852bd03": {
-      "score": 35.0,
-      "failures": 1,
-      "observations": [
-        {
-          "at": "2026-10-23T09:41:31+00:00",
-          "status": "failed",
-          "attempts": 1
-        }
-      ],
-      "status": "failed",
       "checked_at": "2026-10-23T09:41:31+00:00"
     },
     "e53e706808fdd4dd": {
@@ -6273,163 +6223,6 @@
       "status": "failed",
       "checked_at": "2026-12-17T02:39:11+00:00"
     },
-    "d8e6de3e8f7776a7": {
-      "score": 22.29,
-      "failures": 3,
-      "observations": [
-        {
-          "at": "2026-10-23T15:05:43+00:00",
-          "status": "decoded",
-          "attempts": 1
-        },
-        {
-          "at": "2026-11-25T04:59:32+00:00",
-          "status": "failed",
-          "attempts": 2
-        },
-        {
-          "at": "2026-12-07T03:43:59+00:00",
-          "status": "failed",
-          "attempts": 2
-        },
-        {
-          "at": "2026-12-18T01:39:34+00:00",
-          "status": "failed",
-          "attempts": 2
-        }
-      ],
-      "status": "failed",
-      "checked_at": "2026-12-18T01:39:34+00:00"
-    },
-    "e5012f7f93604189": {
-      "score": 8.4,
-      "failures": 5,
-      "observations": [
-        {
-          "at": "2026-10-23T09:55:32+00:00",
-          "status": "failed",
-          "attempts": 1
-        },
-        {
-          "at": "2026-10-28T01:31:09+00:00",
-          "status": "failed",
-          "attempts": 2
-        },
-        {
-          "at": "2026-11-05T15:14:17+00:00",
-          "status": "failed",
-          "attempts": 2
-        },
-        {
-          "at": "2026-11-14T02:34:34+00:00",
-          "status": "failed",
-          "attempts": 2
-        },
-        {
-          "at": "2026-11-25T04:59:32+00:00",
-          "status": "blocked",
-          "attempts": 1
-        },
-        {
-          "at": "2026-12-07T03:43:59+00:00",
-          "status": "failed",
-          "attempts": 2
-        },
-        {
-          "at": "2026-12-18T01:39:34+00:00",
-          "status": "blocked",
-          "attempts": 1
-        }
-      ],
-      "status": "failed",
-      "checked_at": "2026-12-07T03:43:59+00:00"
-    },
-    "940575f2e20ee64d": {
-      "score": 5.88,
-      "failures": 6,
-      "observations": [
-        {
-          "at": "2026-10-23T14:56:36+00:00",
-          "status": "failed",
-          "attempts": 2
-        },
-        {
-          "at": "2026-10-31T01:43:29+00:00",
-          "status": "failed",
-          "attempts": 2
-        },
-        {
-          "at": "2026-11-07T02:06:31+00:00",
-          "status": "failed",
-          "attempts": 2
-        },
-        {
-          "at": "2026-11-16T02:18:54+00:00",
-          "status": "blocked",
-          "attempts": 1
-        },
-        {
-          "at": "2026-11-26T04:17:10+00:00",
-          "status": "failed",
-          "attempts": 1
-        },
-        {
-          "at": "2026-12-08T07:49:26+00:00",
-          "status": "failed",
-          "attempts": 2
-        },
-        {
-          "at": "2026-12-18T01:39:34+00:00",
-          "status": "failed",
-          "attempts": 2
-        }
-      ],
-      "status": "failed",
-      "checked_at": "2026-12-18T01:39:34+00:00"
-    },
-    "942d05bf0133ae66": {
-      "score": 4.12,
-      "failures": 7,
-      "observations": [
-        {
-          "at": "2026-10-23T14:56:36+00:00",
-          "status": "failed",
-          "attempts": 2
-        },
-        {
-          "at": "2026-10-31T01:43:29+00:00",
-          "status": "failed",
-          "attempts": 2
-        },
-        {
-          "at": "2026-11-07T02:06:31+00:00",
-          "status": "failed",
-          "attempts": 1
-        },
-        {
-          "at": "2026-11-16T02:18:54+00:00",
-          "status": "failed",
-          "attempts": 2
-        },
-        {
-          "at": "2026-11-27T04:24:32+00:00",
-          "status": "failed",
-          "attempts": 2
-        },
-        {
-          "at": "2026-12-08T07:49:26+00:00",
-          "status": "failed",
-          "attempts": 2
-        },
-        {
-          "at": "2026-12-18T01:39:34+00:00",
-          "status": "failed",
-          "attempts": 1
-        }
-      ],
-      "status": "failed",
-      "checked_at": "2026-12-18T01:39:34+00:00"
-    },
     "36c4eefb25f987f6": {
       "score": 65.0,
       "failures": 0,
@@ -6737,87 +6530,6 @@
           "at": "2026-12-19T01:29:58+00:00",
           "status": "failed",
           "attempts": 1
-        }
-      ],
-      "status": "failed",
-      "checked_at": "2026-12-19T01:29:58+00:00"
-    },
-    "3dd65a32f83e0f21": {
-      "score": 16.17,
-      "failures": 3,
-      "observations": [
-        {
-          "at": "2026-10-23T09:29:23+00:00",
-          "status": "failed",
-          "attempts": 2
-        },
-        {
-          "at": "2026-10-26T00:41:24+00:00",
-          "status": "failed",
-          "attempts": 2
-        },
-        {
-          "at": "2026-11-04T15:16:29+00:00",
-          "status": "decoded",
-          "attempts": 1
-        },
-        {
-          "at": "2026-11-28T04:04:45+00:00",
-          "status": "failed",
-          "attempts": 2
-        },
-        {
-          "at": "2026-12-09T06:55:51+00:00",
-          "status": "failed",
-          "attempts": 1
-        },
-        {
-          "at": "2026-12-19T01:29:58+00:00",
-          "status": "failed",
-          "attempts": 1
-        }
-      ],
-      "status": "failed",
-      "checked_at": "2026-12-19T01:29:58+00:00"
-    },
-    "21b3ba0fd0cae9a0": {
-      "score": 4.12,
-      "failures": 7,
-      "observations": [
-        {
-          "at": "2026-10-24T05:42:02+00:00",
-          "status": "failed",
-          "attempts": 2
-        },
-        {
-          "at": "2026-11-03T03:33:11+00:00",
-          "status": "failed",
-          "attempts": 2
-        },
-        {
-          "at": "2026-11-10T04:14:29+00:00",
-          "status": "failed",
-          "attempts": 2
-        },
-        {
-          "at": "2026-11-18T03:47:17+00:00",
-          "status": "failed",
-          "attempts": 2
-        },
-        {
-          "at": "2026-11-28T04:04:45+00:00",
-          "status": "failed",
-          "attempts": 1
-        },
-        {
-          "at": "2026-12-09T06:55:51+00:00",
-          "status": "failed",
-          "attempts": 2
-        },
-        {
-          "at": "2026-12-19T01:29:58+00:00",
-          "status": "failed",
-          "attempts": 2
         }
       ],
       "status": "failed",
@@ -10028,8 +9740,370 @@
       ],
       "status": "failed",
       "checked_at": "2026-12-28T02:18:20+00:00"
+    },
+    "8ece017646a91043": {
+      "score": 54.5,
+      "failures": 0,
+      "observations": [
+        {
+          "at": "2026-10-23T09:35:27+00:00",
+          "status": "failed",
+          "attempts": 1
+        },
+        {
+          "at": "2026-12-29T04:20:51+00:00",
+          "status": "decoded",
+          "attempts": 1
+        }
+      ],
+      "status": "decoded",
+      "checked_at": "2026-12-29T04:20:51+00:00"
+    },
+    "8f6f6ac2ee888966": {
+      "score": 50.0,
+      "failures": 0,
+      "observations": [
+        {
+          "at": "2026-10-23T09:35:27+00:00",
+          "status": "blocked",
+          "attempts": 1
+        },
+        {
+          "at": "2026-12-29T04:20:51+00:00",
+          "status": "blocked",
+          "attempts": 1
+        }
+      ]
+    },
+    "157b23c77aefbfc6": {
+      "score": 24.5,
+      "failures": 2,
+      "observations": [
+        {
+          "at": "2026-10-23T09:41:31+00:00",
+          "status": "failed",
+          "attempts": 1
+        },
+        {
+          "at": "2026-12-29T04:20:51+00:00",
+          "status": "failed",
+          "attempts": 1
+        }
+      ],
+      "status": "failed",
+      "checked_at": "2026-12-29T04:20:51+00:00"
+    },
+    "172d24261852bd03": {
+      "score": 24.5,
+      "failures": 2,
+      "observations": [
+        {
+          "at": "2026-10-23T09:41:31+00:00",
+          "status": "failed",
+          "attempts": 1
+        },
+        {
+          "at": "2026-12-29T04:20:51+00:00",
+          "status": "failed",
+          "attempts": 1
+        }
+      ],
+      "status": "failed",
+      "checked_at": "2026-12-29T04:20:51+00:00"
+    },
+    "d8e6de3e8f7776a7": {
+      "score": 15.6,
+      "failures": 4,
+      "observations": [
+        {
+          "at": "2026-10-23T15:05:43+00:00",
+          "status": "decoded",
+          "attempts": 1
+        },
+        {
+          "at": "2026-11-25T04:59:32+00:00",
+          "status": "failed",
+          "attempts": 2
+        },
+        {
+          "at": "2026-12-07T03:43:59+00:00",
+          "status": "failed",
+          "attempts": 2
+        },
+        {
+          "at": "2026-12-18T01:39:34+00:00",
+          "status": "failed",
+          "attempts": 2
+        },
+        {
+          "at": "2026-12-29T04:20:51+00:00",
+          "status": "failed",
+          "attempts": 2
+        }
+      ],
+      "status": "failed",
+      "checked_at": "2026-12-29T04:20:51+00:00"
+    },
+    "e5012f7f93604189": {
+      "score": 8.4,
+      "failures": 5,
+      "observations": [
+        {
+          "at": "2026-10-23T09:55:32+00:00",
+          "status": "failed",
+          "attempts": 1
+        },
+        {
+          "at": "2026-10-28T01:31:09+00:00",
+          "status": "failed",
+          "attempts": 2
+        },
+        {
+          "at": "2026-11-05T15:14:17+00:00",
+          "status": "failed",
+          "attempts": 2
+        },
+        {
+          "at": "2026-11-14T02:34:34+00:00",
+          "status": "failed",
+          "attempts": 2
+        },
+        {
+          "at": "2026-11-25T04:59:32+00:00",
+          "status": "blocked",
+          "attempts": 1
+        },
+        {
+          "at": "2026-12-07T03:43:59+00:00",
+          "status": "failed",
+          "attempts": 2
+        },
+        {
+          "at": "2026-12-18T01:39:34+00:00",
+          "status": "blocked",
+          "attempts": 1
+        },
+        {
+          "at": "2026-12-29T04:20:51+00:00",
+          "status": "blocked",
+          "attempts": 1
+        }
+      ],
+      "status": "failed",
+      "checked_at": "2026-12-07T03:43:59+00:00"
+    },
+    "940575f2e20ee64d": {
+      "score": 4.12,
+      "failures": 7,
+      "observations": [
+        {
+          "at": "2026-10-23T14:56:36+00:00",
+          "status": "failed",
+          "attempts": 2
+        },
+        {
+          "at": "2026-10-31T01:43:29+00:00",
+          "status": "failed",
+          "attempts": 2
+        },
+        {
+          "at": "2026-11-07T02:06:31+00:00",
+          "status": "failed",
+          "attempts": 2
+        },
+        {
+          "at": "2026-11-16T02:18:54+00:00",
+          "status": "blocked",
+          "attempts": 1
+        },
+        {
+          "at": "2026-11-26T04:17:10+00:00",
+          "status": "failed",
+          "attempts": 1
+        },
+        {
+          "at": "2026-12-08T07:49:26+00:00",
+          "status": "failed",
+          "attempts": 2
+        },
+        {
+          "at": "2026-12-18T01:39:34+00:00",
+          "status": "failed",
+          "attempts": 2
+        },
+        {
+          "at": "2026-12-29T04:20:51+00:00",
+          "status": "failed",
+          "attempts": 2
+        }
+      ],
+      "status": "failed",
+      "checked_at": "2026-12-29T04:20:51+00:00"
+    },
+    "942d05bf0133ae66": {
+      "score": 2.88,
+      "failures": 8,
+      "observations": [
+        {
+          "at": "2026-10-23T14:56:36+00:00",
+          "status": "failed",
+          "attempts": 2
+        },
+        {
+          "at": "2026-10-31T01:43:29+00:00",
+          "status": "failed",
+          "attempts": 2
+        },
+        {
+          "at": "2026-11-07T02:06:31+00:00",
+          "status": "failed",
+          "attempts": 1
+        },
+        {
+          "at": "2026-11-16T02:18:54+00:00",
+          "status": "failed",
+          "attempts": 2
+        },
+        {
+          "at": "2026-11-27T04:24:32+00:00",
+          "status": "failed",
+          "attempts": 2
+        },
+        {
+          "at": "2026-12-08T07:49:26+00:00",
+          "status": "failed",
+          "attempts": 2
+        },
+        {
+          "at": "2026-12-18T01:39:34+00:00",
+          "status": "failed",
+          "attempts": 1
+        },
+        {
+          "at": "2026-12-29T04:20:51+00:00",
+          "status": "failed",
+          "attempts": 2
+        }
+      ],
+      "status": "failed",
+      "checked_at": "2026-12-29T04:20:51+00:00"
+    },
+    "3dd65a32f83e0f21": {
+      "score": 11.32,
+      "failures": 4,
+      "observations": [
+        {
+          "at": "2026-10-23T09:29:23+00:00",
+          "status": "failed",
+          "attempts": 2
+        },
+        {
+          "at": "2026-10-26T00:41:24+00:00",
+          "status": "failed",
+          "attempts": 2
+        },
+        {
+          "at": "2026-11-04T15:16:29+00:00",
+          "status": "decoded",
+          "attempts": 1
+        },
+        {
+          "at": "2026-11-28T04:04:45+00:00",
+          "status": "failed",
+          "attempts": 2
+        },
+        {
+          "at": "2026-12-09T06:55:51+00:00",
+          "status": "failed",
+          "attempts": 1
+        },
+        {
+          "at": "2026-12-19T01:29:58+00:00",
+          "status": "failed",
+          "attempts": 1
+        },
+        {
+          "at": "2026-12-29T04:20:51+00:00",
+          "status": "failed",
+          "attempts": 1
+        }
+      ],
+      "status": "failed",
+      "checked_at": "2026-12-29T04:20:51+00:00"
+    },
+    "21b3ba0fd0cae9a0": {
+      "score": 2.88,
+      "failures": 8,
+      "observations": [
+        {
+          "at": "2026-10-24T05:42:02+00:00",
+          "status": "failed",
+          "attempts": 2
+        },
+        {
+          "at": "2026-11-03T03:33:11+00:00",
+          "status": "failed",
+          "attempts": 2
+        },
+        {
+          "at": "2026-11-10T04:14:29+00:00",
+          "status": "failed",
+          "attempts": 2
+        },
+        {
+          "at": "2026-11-18T03:47:17+00:00",
+          "status": "failed",
+          "attempts": 2
+        },
+        {
+          "at": "2026-11-28T04:04:45+00:00",
+          "status": "failed",
+          "attempts": 1
+        },
+        {
+          "at": "2026-12-09T06:55:51+00:00",
+          "status": "failed",
+          "attempts": 2
+        },
+        {
+          "at": "2026-12-19T01:29:58+00:00",
+          "status": "failed",
+          "attempts": 2
+        },
+        {
+          "at": "2026-12-29T04:20:51+00:00",
+          "status": "failed",
+          "attempts": 2
+        }
+      ],
+      "status": "failed",
+      "checked_at": "2026-12-29T04:20:51+00:00"
+    },
+    "4f0f326016dd115b": {
+      "score": 35.0,
+      "failures": 1,
+      "observations": [
+        {
+          "at": "2026-12-29T04:20:51+00:00",
+          "status": "failed",
+          "attempts": 1
+        }
+      ],
+      "status": "failed",
+      "checked_at": "2026-12-29T04:20:51+00:00"
+    },
+    "4fdc597fb04ff20d": {
+      "score": 50.0,
+      "failures": 0,
+      "observations": [
+        {
+          "at": "2026-12-29T04:20:51+00:00",
+          "status": "blocked",
+          "attempts": 1
+        }
+      ]
     }
   },
-  "updated_at": "2026-12-28T02:18:20+00:00",
+  "updated_at": "2026-12-29T04:20:51+00:00",
   "visual_holds": {}
 }

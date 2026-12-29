@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-28T10:17:41+08:00",
+  "fetched_at": "2026-12-29T12:19:27+08:00",
   "mode": "discovery_before_decode",
   "disclaimer": "未测候选仅公开指纹；启用自动收录的地址解码通过后加入原订阅，不代表节目身份已核对。",
   "source_summaries": [
@@ -85,7 +85,7 @@
     },
     {
       "id": "jiandantv-platforms",
-      "items": 2686,
+      "items": 2589,
       "cached": false,
       "rights": "unverified",
       "mode": "decode_then_publish",
@@ -94,7 +94,7 @@
   ],
   "failures": [],
   "total_unique": 1790,
-  "not_in_main": 1371,
+  "not_in_main": 1372,
   "ipv6_literal": 115,
   "priority_unlisted": 294,
   "preview": [
@@ -1224,17 +1224,6 @@
       ]
     },
     {
-      "line_id": "94bcb4b670245d7f",
-      "name": "CCTV-10",
-      "network": "ipv4_literal",
-      "already_in_main": false,
-      "priority": "domestic_channel_candidate",
-      "review": "pending_video_decode_content_unverified",
-      "sources": [
-        "guovin-gd"
-      ]
-    },
-    {
       "line_id": "e080b222d8125463",
       "name": "CCTV-10",
       "network": "hostname_unresolved",
@@ -1738,6 +1727,17 @@
       "review": "pending_video_decode_content_unverified",
       "sources": [
         "fanmingming-index"
+      ]
+    },
+    {
+      "line_id": "235d870f8844f206",
+      "name": "CCTV-5+",
+      "network": "ipv4_literal",
+      "already_in_main": false,
+      "priority": "domestic_channel_candidate",
+      "review": "pending_video_decode_content_unverified",
+      "sources": [
+        "guovin-gd"
       ]
     },
     {

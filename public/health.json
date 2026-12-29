@@ -1,18 +1,52 @@
 {
-  "checked_at": "2026-12-28T10:18:20+08:00",
+  "checked_at": "2026-12-29T12:20:50+08:00",
   "mode": "daily",
   "environment": "GitHub 标准 Linux 云端",
-  "catalog_entries": 4314,
+  "catalog_entries": 4177,
   "sampled": 24,
   "counts": {
-    "decoded": 24
+    "decoded": 21,
+    "failed": 3
   },
   "ipv6_literal_deferred": 55,
   "network_policy": "IPv6 字面量跳过云端检测，家庭测试前不作失败判定；主机名地址仍按云端实际结果记录。",
-  "attempts": 24,
+  "attempts": 27,
   "recovered_on_retry": 0,
   "boundary": "轮换抽检；IPv6 待家庭复核；失败不等于家庭网络不可用；不识别广告或错误频道；不自动删源",
   "results": [
+    {
+      "id": "cad602c141f68791",
+      "name": "CCTV-7 国防军事",
+      "group": "央视",
+      "status": "decoded",
+      "frames": 4,
+      "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
+    },
+    {
+      "id": "234e0d6dc12991f5",
+      "name": "CCTV-8 电视剧",
+      "group": "央视",
+      "status": "decoded",
+      "frames": 4,
+      "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
+    },
+    {
+      "id": "1bdcf09d06c66f40",
+      "name": "CCTV-8K",
+      "group": "央视",
+      "status": "decoded",
+      "frames": 4,
+      "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
+    },
+    {
+      "id": "50d1fc904415c3a5",
+      "name": "CCTV-9 纪录",
+      "group": "央视",
+      "status": "failed",
+      "reason": "云端 16 秒内未完成采样，需家庭网络复核",
+      "attempts": 2,
+      "initial_status": "failed"
+    },
     {
       "id": "28570e470e6a7304",
       "name": "央视世界地理",
@@ -46,12 +80,14 @@
       "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
     },
     {
-      "id": "73487ea107c9c1ce",
+      "id": "0c01ef55eb528f13",
       "name": "央视女性时尚",
       "group": "央视",
-      "status": "decoded",
-      "frames": 4,
-      "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
+      "status": "failed",
+      "frames": 0,
+      "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
+      "attempts": 2,
+      "initial_status": "failed"
     },
     {
       "id": "7b90e89bb22727ff",
@@ -110,7 +146,7 @@
       "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
     },
     {
-      "id": "4ae76489de058546",
+      "id": "7c04a63617ad423c",
       "name": "三沙卫视",
       "group": "卫视",
       "status": "decoded",
@@ -118,7 +154,7 @@
       "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
     },
     {
-      "id": "84045beffbd23889",
+      "id": "98892a1aa18ca5c4",
       "name": "东南卫视",
       "group": "卫视",
       "status": "decoded",
@@ -126,80 +162,50 @@
       "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
     },
     {
-      "id": "0e447703bb0c5b7f",
-      "name": "东方卫视",
-      "group": "卫视",
-      "status": "decoded",
-      "frames": 4,
-      "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
-    },
-    {
-      "id": "9bc82174a453d2c4",
-      "name": "东方卫视4K",
-      "group": "卫视",
-      "status": "decoded",
-      "frames": 4,
-      "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
-    },
-    {
-      "id": "15753bd5a6661bf5",
-      "name": "云南卫视",
-      "group": "卫视",
-      "status": "decoded",
-      "frames": 4,
-      "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
-    },
-    {
-      "id": "24b7d10fb7d03150",
-      "name": "人间卫视",
-      "group": "卫视",
-      "status": "decoded",
-      "frames": 4,
-      "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
-    },
-    {
-      "id": "3d52005971e86822",
-      "name": "The Pet Collective（UK）",
+      "id": "55c99235479db41e",
+      "name": "The CW",
       "group": "美国",
       "status": "decoded",
       "frames": 4,
       "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
     },
     {
-      "id": "a0c19a32cf91f1de",
-      "name": "The Pet Collective（US）",
+      "id": "e6b8c2836fd8f397",
+      "name": "The CW WWBT",
       "group": "美国",
       "status": "decoded",
       "frames": 4,
       "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
     },
     {
-      "id": "a241599e10511b1b",
-      "name": "The Point Televsion Network",
+      "id": "d5cf891633e2032c",
+      "name": "The Carol Burnett Show",
       "group": "美国",
       "status": "decoded",
       "frames": 4,
       "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
     },
     {
-      "id": "40e2435f730deeb0",
-      "name": "The Price Is Right",
+      "id": "b8dd6f81387107e0",
+      "name": "The Challenge",
       "group": "美国",
       "status": "decoded",
       "frames": 4,
       "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
     },
     {
-      "id": "8ca93a1fa6a69dea",
-      "name": "The Price Is Right: The Barker Era",
+      "id": "f067655515afdde1",
+      "name": "The Chat Show Channel",
       "group": "美国",
-      "status": "decoded",
-      "frames": 4,
-      "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
+      "status": "failed",
+      "frames": 0,
+      "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
+      "attempts": 2,
+      "initial_status": "failed"
     },
     {
-      "id": "2361e40930abab38",
-      "name": "The Q India",
+      "id": "70ca37888ba36d7b",
+      "name": "The City of Marina",
       "group": "美国",
       "status": "decoded",
       "frames": 4,

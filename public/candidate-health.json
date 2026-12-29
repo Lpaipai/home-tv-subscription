@@ -1,41 +1,24 @@
 {
-  "checked_at": "2026-12-28T02:18:20+00:00",
+  "checked_at": "2026-12-29T04:20:51+00:00",
   "mode": "candidate_decode_then_publish",
   "sampled": 12,
   "attempts": 16,
   "counts": {
-    "failed": 9,
-    "blocked": 1,
-    "decoded": 2
+    "failed": 8,
+    "blocked": 3,
+    "decoded": 1
   },
   "visual_checked": 1,
   "visual_counts": {
-    "unknown": 1,
-    "unsupported": 1
+    "unknown": 1
   },
   "visual_holds_total": 0,
   "visual_note": "每轮最多3条候选做 OCR；疑似错台跨轮拦截，直到重新识别匹配。未知或未测不能解除旧拦截；截图不上传。",
-  "eligible_for_auto_publish": 2,
+  "eligible_for_auto_publish": 1,
   "rule": "启用的候选本次最终解码通过后自动加入原订阅；排除名单优先；未核对节目身份，错台由用户反馈后排除。",
   "results": [
     {
-      "id": "e403490dda50fae4",
-      "name": "海南卫视",
-      "group": "卫视",
-      "status": "failed",
-      "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
-      "visual_blocked": false
-    },
-    {
-      "id": "66462c9fe3ce66da",
-      "name": "深圳都市",
-      "group": "地方",
-      "status": "blocked",
-      "reason": "云端遇到授权、地区限制或限流；不扣健康分",
-      "visual_blocked": false
-    },
-    {
-      "id": "67187b5449a54c85",
+      "id": "940575f2e20ee64d",
       "name": "深圳都市",
       "group": "地方",
       "status": "failed",
@@ -43,23 +26,15 @@
       "visual_blocked": false
     },
     {
-      "id": "e3fdb60dab45a95b",
-      "name": "CCTV-16 4K",
-      "group": "央视",
+      "id": "942d05bf0133ae66",
+      "name": "深圳电视剧",
+      "group": "地方",
       "status": "failed",
       "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
       "visual_blocked": false
     },
     {
-      "id": "20c8dd9d42ddef98",
-      "name": "大湾区卫视",
-      "group": "卫视",
-      "status": "failed",
-      "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
-      "visual_blocked": false
-    },
-    {
-      "id": "8fe973236723dc45",
+      "id": "d8e6de3e8f7776a7",
       "name": "广东民生",
       "group": "地方",
       "status": "failed",
@@ -67,16 +42,32 @@
       "visual_blocked": false
     },
     {
-      "id": "92440263128be561",
-      "name": "CCTV-16",
-      "group": "央视",
+      "id": "e5012f7f93604189",
+      "name": "深圳少儿",
+      "group": "地方",
+      "status": "blocked",
+      "reason": "云端遇到授权、地区限制或限流；不扣健康分",
+      "visual_blocked": false
+    },
+    {
+      "id": "21b3ba0fd0cae9a0",
+      "name": "大湾区卫视",
+      "group": "卫视",
       "status": "failed",
       "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
       "visual_blocked": false
     },
     {
-      "id": "94bcb4b670245d7f",
-      "name": "CCTV-10",
+      "id": "3dd65a32f83e0f21",
+      "name": "广东民生",
+      "group": "地方",
+      "status": "failed",
+      "reason": "云端 16 秒内未完成采样，需家庭网络复核",
+      "visual_blocked": false
+    },
+    {
+      "id": "8ece017646a91043",
+      "name": "CCTV-11",
       "group": "央视",
       "status": "decoded",
       "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告",
@@ -85,45 +76,51 @@
       "frame_count": 2
     },
     {
-      "id": "13e6e1f318ec15d2",
-      "name": "黑龙江卫视",
+      "id": "8f6f6ac2ee888966",
+      "name": "内蒙古卫视",
+      "group": "卫视",
+      "status": "blocked",
+      "reason": "云端遇到授权、地区限制或限流；不扣健康分",
+      "visual_blocked": false
+    },
+    {
+      "id": "157b23c77aefbfc6",
+      "name": "新疆卫视",
       "group": "卫视",
       "status": "failed",
       "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
       "visual_blocked": false
     },
     {
-      "id": "0a7b816b062c6568",
-      "name": "广西卫视",
+      "id": "172d24261852bd03",
+      "name": "内蒙古卫视",
       "group": "卫视",
       "status": "failed",
       "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
       "visual_blocked": false
     },
     {
-      "id": "4eb72dfee05689ea",
-      "name": "广安公共",
+      "id": "4f0f326016dd115b",
+      "name": "淮阴综合",
       "group": "其他",
-      "status": "decoded",
-      "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告",
-      "visual_status": "unsupported",
+      "status": "failed",
+      "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
       "visual_blocked": false
     },
     {
-      "id": "4ec8ddb1b98ead13",
-      "name": "Viutv",
+      "id": "4fdc597fb04ff20d",
+      "name": "西华综合",
       "group": "其他",
-      "status": "failed",
-      "reason": "云端 16 秒内未完成采样，需家庭网络复核",
+      "status": "blocked",
+      "reason": "云端遇到授权、地区限制或限流；不扣健康分",
       "visual_blocked": false
     }
   ],
-  "promoted": 2,
-  "promoted_decoded": 2,
+  "promoted": 1,
+  "promoted_decoded": 1,
   "promoted_ipv6_unverified": 0,
   "promoted_ids": [
-    "94bcb4b670245d7f",
-    "4eb72dfee05689ea"
+    "8ece017646a91043"
   ],
   "visual_mismatch_blocked": 0
 }
