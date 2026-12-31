@@ -1,33 +1,32 @@
 {
-  "checked_at": "2026-12-30T02:56:18+00:00",
+  "checked_at": "2026-12-31T02:57:18+00:00",
   "mode": "daily_movie_targeted",
   "environment": "GitHub 标准 Linux 云端",
-  "catalog_entries": 374,
+  "catalog_entries": 375,
   "sampled": 12,
-  "attempts": 14,
+  "attempts": 12,
   "counts": {
-    "decoded": 10,
-    "failed": 2
+    "decoded": 12
   },
   "family_channels_tested": [],
   "candidate_channels_tested": [
     "CCTV-6 电影",
-    "江苏影视",
-    "涛浪浪电影",
-    "涵哥评电影",
-    "淘电影",
-    "港剧影视汇",
-    "火龙果讲电影本人",
-    "热血警匪电影",
-    "熊妹撩电影",
-    "熊猫电影",
-    "爆笑电影！王牌大贱谍2-3",
-    "爆裂电影2"
+    "爱情电影放映厅",
+    "特辑电影院",
+    "犯罪电影放映厅",
+    "狗毛电影",
+    "独立鱼电影",
+    "猫眼电影",
+    "王坑坑聊电影",
+    "王宝强电影",
+    "王晶电影",
+    "电影旅者",
+    "电影最TOP"
   ],
   "boundary": "视频与音频分别进行短时解码；不识别电影片名或节目身份，不证明家庭网络可用、版权许可或长期稳定。",
   "results": [
     {
-      "id": "85a665ed6511d8a4",
+      "id": "e0ce18c47c966037",
       "name": "CCTV-6 电影",
       "group": "央视",
       "video_status": "decoded",
@@ -36,55 +35,8 @@
       "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
     },
     {
-      "id": "c84326960cd7d299",
-      "name": "涛浪浪电影",
-      "group": "综合影院",
-      "video_status": "decoded",
-      "audio_status": "decoded",
-      "status": "decoded",
-      "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
-    },
-    {
-      "id": "c2162820c2a62f60",
-      "name": "涵哥评电影",
-      "group": "综合影院",
-      "video_status": "decoded",
-      "audio_status": "decoded",
-      "status": "decoded",
-      "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
-    },
-    {
-      "id": "d41ef3a3ce804799",
-      "name": "淘电影",
-      "group": "其他",
-      "video_status": "failed",
-      "audio_status": "not_checked",
-      "status": "failed",
-      "reason": "视频未通过：云端未完成至少 3 帧解码，需家庭网络复核",
-      "attempts": 2,
-      "initial_status": "failed"
-    },
-    {
-      "id": "95774c8cdcef11f8",
-      "name": "港剧影视汇",
-      "group": "一起看",
-      "video_status": "decoded",
-      "audio_status": "decoded",
-      "status": "decoded",
-      "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
-    },
-    {
-      "id": "94c1985fab88a665",
-      "name": "火龙果讲电影本人",
-      "group": "综合影院",
-      "video_status": "decoded",
-      "audio_status": "decoded",
-      "status": "decoded",
-      "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
-    },
-    {
-      "id": "f2319ab0987c312a",
-      "name": "热血警匪电影",
+      "id": "2e518876a4016be1",
+      "name": "爱情电影放映厅",
       "group": "类型精选",
       "video_status": "decoded",
       "audio_status": "decoded",
@@ -92,19 +44,8 @@
       "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
     },
     {
-      "id": "f99f46e929348922",
-      "name": "江苏影视",
-      "group": "其他",
-      "video_status": "failed",
-      "audio_status": "not_checked",
-      "status": "failed",
-      "reason": "视频未通过：云端未完成至少 3 帧解码，需家庭网络复核",
-      "attempts": 2,
-      "initial_status": "failed"
-    },
-    {
-      "id": "cbddc48d5615a4dd",
-      "name": "熊妹撩电影",
+      "id": "d43e9e39b6a9e6fc",
+      "name": "特辑电影院",
       "group": "综合影院",
       "video_status": "decoded",
       "audio_status": "decoded",
@@ -112,8 +53,17 @@
       "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
     },
     {
-      "id": "17e393921e293a31",
-      "name": "熊猫电影",
+      "id": "59dc9efc17ccc562",
+      "name": "犯罪电影放映厅",
+      "group": "类型精选",
+      "video_status": "decoded",
+      "audio_status": "decoded",
+      "status": "decoded",
+      "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
+    },
+    {
+      "id": "258f1e7cb6e0e6f0",
+      "name": "狗毛电影",
       "group": "综合影院",
       "video_status": "decoded",
       "audio_status": "decoded",
@@ -121,8 +71,8 @@
       "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
     },
     {
-      "id": "25135cd58ce8162e",
-      "name": "爆笑电影！王牌大贱谍2-3",
+      "id": "4b312f61af94a923",
+      "name": "独立鱼电影",
       "group": "综合影院",
       "video_status": "decoded",
       "audio_status": "decoded",
@@ -130,8 +80,53 @@
       "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
     },
     {
-      "id": "3cced971122112cc",
-      "name": "爆裂电影2",
+      "id": "b69040c02353ec84",
+      "name": "猫眼电影",
+      "group": "综合影院",
+      "video_status": "decoded",
+      "audio_status": "decoded",
+      "status": "decoded",
+      "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
+    },
+    {
+      "id": "351071eaf8021a47",
+      "name": "王坑坑聊电影",
+      "group": "综合影院",
+      "video_status": "decoded",
+      "audio_status": "decoded",
+      "status": "decoded",
+      "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
+    },
+    {
+      "id": "e68766ff1724fa37",
+      "name": "王宝强电影",
+      "group": "影人专场",
+      "video_status": "decoded",
+      "audio_status": "decoded",
+      "status": "decoded",
+      "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
+    },
+    {
+      "id": "755591c5ce2dac41",
+      "name": "王晶电影",
+      "group": "影人专场",
+      "video_status": "decoded",
+      "audio_status": "decoded",
+      "status": "decoded",
+      "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
+    },
+    {
+      "id": "8d2453b872a593ce",
+      "name": "电影旅者",
+      "group": "综合影院",
+      "video_status": "decoded",
+      "audio_status": "decoded",
+      "status": "decoded",
+      "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
+    },
+    {
+      "id": "6c19665339adbbcd",
+      "name": "电影最TOP",
       "group": "综合影院",
       "video_status": "decoded",
       "audio_status": "decoded",
