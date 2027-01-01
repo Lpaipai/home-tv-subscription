@@ -1,29 +1,24 @@
 {
-  "checked_at": "2026-12-31T02:56:45+00:00",
+  "checked_at": "2027-01-01T03:01:59+00:00",
   "mode": "candidate_decode_then_publish",
   "sampled": 12,
   "attempts": 16,
   "counts": {
-    "blocked": 1,
-    "failed": 11
+    "failed": 9,
+    "blocked": 2,
+    "decoded": 1
   },
   "visual_checked": 0,
-  "visual_counts": {},
+  "visual_counts": {
+    "unsupported": 1
+  },
   "visual_holds_total": 0,
   "visual_note": "每轮最多3条候选做 OCR；疑似错台跨轮拦截，直到重新识别匹配。未知或未测不能解除旧拦截；截图不上传。",
-  "eligible_for_auto_publish": 0,
+  "eligible_for_auto_publish": 1,
   "rule": "启用的候选本次最终解码通过后自动加入原订阅；排除名单优先；未核对节目身份，错台由用户反馈后排除。",
   "results": [
     {
-      "id": "a296729e1729edb1",
-      "name": "广东民生",
-      "group": "地方",
-      "status": "blocked",
-      "reason": "云端遇到授权、地区限制或限流；不扣健康分",
-      "visual_blocked": false
-    },
-    {
-      "id": "a7ea4a7928689192",
+      "id": "846700acf0ae8d4d",
       "name": "海南卫视",
       "group": "卫视",
       "status": "failed",
@@ -31,23 +26,31 @@
       "visual_blocked": false
     },
     {
-      "id": "b0c16b53b82e37f9",
-      "name": "深圳少儿",
+      "id": "c82ce25cb37eca7d",
+      "name": "广东珠江",
       "group": "地方",
-      "status": "failed",
-      "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
-      "visual_blocked": false
-    },
-    {
-      "id": "d381d3c9caa0b4ee",
-      "name": "大湾区卫视",
-      "group": "卫视",
       "status": "failed",
       "reason": "云端 16 秒内未完成采样，需家庭网络复核",
       "visual_blocked": false
     },
     {
-      "id": "581ae05fbae0c153",
+      "id": "d503e10be9be010e",
+      "name": "海南卫视",
+      "group": "卫视",
+      "status": "failed",
+      "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
+      "visual_blocked": false
+    },
+    {
+      "id": "dc88e596269f3f1b",
+      "name": "广东新闻",
+      "group": "地方",
+      "status": "blocked",
+      "reason": "云端遇到授权、地区限制或限流；不扣健康分",
+      "visual_blocked": false
+    },
+    {
+      "id": "7d9e1b83f25adf12",
       "name": "广东珠江",
       "group": "地方",
       "status": "failed",
@@ -55,7 +58,7 @@
       "visual_blocked": false
     },
     {
-      "id": "826c908134c70550",
+      "id": "86e9da0aab990c0f",
       "name": "云南卫视",
       "group": "卫视",
       "status": "failed",
@@ -63,31 +66,31 @@
       "visual_blocked": false
     },
     {
-      "id": "3b038f0d66884a04",
-      "name": "黑龙江卫视",
+      "id": "000d1a38094d00db",
+      "name": "安徽卫视",
       "group": "卫视",
       "status": "failed",
       "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
       "visual_blocked": false
     },
     {
-      "id": "3b3160a5cc3810a9",
-      "name": "CCTV-5",
+      "id": "022f7d1d1f9d9d98",
+      "name": "CCTV-12",
       "group": "央视",
       "status": "failed",
       "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
       "visual_blocked": false
     },
     {
-      "id": "e54f3221482cef21",
-      "name": "CCTV-3 综艺",
-      "group": "央视",
-      "status": "failed",
-      "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
+      "id": "0342e4b6ef0b302b",
+      "name": "蒙语卫视",
+      "group": "卫视",
+      "status": "blocked",
+      "reason": "云端遇到授权、地区限制或限流；不扣健康分",
       "visual_blocked": false
     },
     {
-      "id": "e554c5165b7f74fa",
+      "id": "3e821c02c43e4a49",
       "name": "天津卫视",
       "group": "卫视",
       "status": "failed",
@@ -95,25 +98,28 @@
       "visual_blocked": false
     },
     {
-      "id": "63b9ce66862ba7d6",
-      "name": "南京新闻综合",
+      "id": "ebd855537d97dccf",
+      "name": "闯关东",
       "group": "其他",
-      "status": "failed",
-      "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
+      "status": "decoded",
+      "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告",
+      "visual_status": "unsupported",
       "visual_blocked": false
     },
     {
-      "id": "645febf6db00e46d",
-      "name": "都市剧场",
+      "id": "ec59c3eb655e92fd",
+      "name": "新动漫",
       "group": "其他",
       "status": "failed",
       "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
       "visual_blocked": false
     }
   ],
-  "promoted": 0,
-  "promoted_decoded": 0,
+  "promoted": 1,
+  "promoted_decoded": 1,
   "promoted_ipv6_unverified": 0,
-  "promoted_ids": [],
+  "promoted_ids": [
+    "ebd855537d97dccf"
+  ],
   "visual_mismatch_blocked": 0
 }

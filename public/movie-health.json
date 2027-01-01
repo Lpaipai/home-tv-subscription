@@ -1,8 +1,8 @@
 {
-  "checked_at": "2026-12-31T02:57:18+00:00",
+  "checked_at": "2027-01-01T03:02:32+00:00",
   "mode": "daily_movie_targeted",
   "environment": "GitHub 标准 Linux 云端",
-  "catalog_entries": 375,
+  "catalog_entries": 376,
   "sampled": 12,
   "attempts": 12,
   "counts": {
@@ -11,41 +11,59 @@
   "family_channels_tested": [],
   "candidate_channels_tested": [
     "CCTV-6 电影",
-    "爱情电影放映厅",
-    "特辑电影院",
-    "犯罪电影放映厅",
-    "狗毛电影",
-    "独立鱼电影",
-    "猫眼电影",
-    "王坑坑聊电影",
-    "王宝强电影",
-    "王晶电影",
-    "电影旅者",
-    "电影最TOP"
+    "CHC 动作电影",
+    "CHC 家庭影院",
+    "Universal Cinema",
+    "电影最TOP2",
+    "电影漩涡",
+    "电影狂人A",
+    "电影百团大战",
+    "电影笔记",
+    "电影迷小雅",
+    "电影黑匣子",
+    "电影黑豹"
   ],
   "boundary": "视频与音频分别进行短时解码；不识别电影片名或节目身份，不证明家庭网络可用、版权许可或长期稳定。",
   "results": [
     {
-      "id": "e0ce18c47c966037",
+      "id": "bf5c1133b492b51a",
+      "name": "CHC 动作电影",
+      "group": "国内其他",
+      "video_status": "decoded",
+      "audio_status": "decoded",
+      "status": "decoded",
+      "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
+    },
+    {
+      "id": "368a5052294c8866",
+      "name": "CHC 家庭影院",
+      "group": "国内其他",
+      "video_status": "decoded",
+      "audio_status": "decoded",
+      "status": "decoded",
+      "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
+    },
+    {
+      "id": "fe7d4c1d49da1d24",
+      "name": "Universal Cinema",
+      "group": "美国",
+      "video_status": "decoded",
+      "audio_status": "decoded",
+      "status": "decoded",
+      "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
+    },
+    {
+      "id": "ff914805c1ac3f9c",
       "name": "CCTV-6 电影",
-      "group": "央视",
+      "group": "家庭精选",
       "video_status": "decoded",
       "audio_status": "decoded",
       "status": "decoded",
       "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
     },
     {
-      "id": "2e518876a4016be1",
-      "name": "爱情电影放映厅",
-      "group": "类型精选",
-      "video_status": "decoded",
-      "audio_status": "decoded",
-      "status": "decoded",
-      "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
-    },
-    {
-      "id": "d43e9e39b6a9e6fc",
-      "name": "特辑电影院",
+      "id": "8c559694df8d6298",
+      "name": "电影最TOP2",
       "group": "综合影院",
       "video_status": "decoded",
       "audio_status": "decoded",
@@ -53,17 +71,8 @@
       "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
     },
     {
-      "id": "59dc9efc17ccc562",
-      "name": "犯罪电影放映厅",
-      "group": "类型精选",
-      "video_status": "decoded",
-      "audio_status": "decoded",
-      "status": "decoded",
-      "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
-    },
-    {
-      "id": "258f1e7cb6e0e6f0",
-      "name": "狗毛电影",
+      "id": "9e0e5a6e9f12098d",
+      "name": "电影漩涡",
       "group": "综合影院",
       "video_status": "decoded",
       "audio_status": "decoded",
@@ -71,8 +80,8 @@
       "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
     },
     {
-      "id": "4b312f61af94a923",
-      "name": "独立鱼电影",
+      "id": "0e315bafd0f92b90",
+      "name": "电影狂人A",
       "group": "综合影院",
       "video_status": "decoded",
       "audio_status": "decoded",
@@ -80,8 +89,8 @@
       "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
     },
     {
-      "id": "b69040c02353ec84",
-      "name": "猫眼电影",
+      "id": "3be85eddf7e066af",
+      "name": "电影百团大战",
       "group": "综合影院",
       "video_status": "decoded",
       "audio_status": "decoded",
@@ -89,8 +98,8 @@
       "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
     },
     {
-      "id": "351071eaf8021a47",
-      "name": "王坑坑聊电影",
+      "id": "54defad1b3a15be9",
+      "name": "电影笔记",
       "group": "综合影院",
       "video_status": "decoded",
       "audio_status": "decoded",
@@ -98,26 +107,8 @@
       "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
     },
     {
-      "id": "e68766ff1724fa37",
-      "name": "王宝强电影",
-      "group": "影人专场",
-      "video_status": "decoded",
-      "audio_status": "decoded",
-      "status": "decoded",
-      "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
-    },
-    {
-      "id": "755591c5ce2dac41",
-      "name": "王晶电影",
-      "group": "影人专场",
-      "video_status": "decoded",
-      "audio_status": "decoded",
-      "status": "decoded",
-      "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
-    },
-    {
-      "id": "8d2453b872a593ce",
-      "name": "电影旅者",
+      "id": "1e0c4ffaccb3cc91",
+      "name": "电影迷小雅",
       "group": "综合影院",
       "video_status": "decoded",
       "audio_status": "decoded",
@@ -125,8 +116,17 @@
       "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
     },
     {
-      "id": "6c19665339adbbcd",
-      "name": "电影最TOP",
+      "id": "cf4332699eb04433",
+      "name": "电影黑匣子",
+      "group": "综合影院",
+      "video_status": "decoded",
+      "audio_status": "decoded",
+      "status": "decoded",
+      "reason": "视频与音频均完成短时解码；未核验实际节目身份和长期稳定性"
+    },
+    {
+      "id": "6ec2893e392168ae",
+      "name": "电影黑豹",
       "group": "综合影院",
       "video_status": "decoded",
       "audio_status": "decoded",
