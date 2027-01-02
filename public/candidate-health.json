@@ -1,48 +1,25 @@
 {
-  "checked_at": "2027-01-01T03:01:59+00:00",
+  "checked_at": "2027-01-02T02:50:27+00:00",
   "mode": "candidate_decode_then_publish",
   "sampled": 12,
   "attempts": 16,
   "counts": {
-    "failed": 9,
     "blocked": 2,
-    "decoded": 1
+    "failed": 8,
+    "decoded": 2
   },
-  "visual_checked": 0,
+  "visual_checked": 1,
   "visual_counts": {
+    "unknown": 1,
     "unsupported": 1
   },
   "visual_holds_total": 0,
   "visual_note": "每轮最多3条候选做 OCR；疑似错台跨轮拦截，直到重新识别匹配。未知或未测不能解除旧拦截；截图不上传。",
-  "eligible_for_auto_publish": 1,
+  "eligible_for_auto_publish": 2,
   "rule": "启用的候选本次最终解码通过后自动加入原订阅；排除名单优先；未核对节目身份，错台由用户反馈后排除。",
   "results": [
     {
-      "id": "846700acf0ae8d4d",
-      "name": "海南卫视",
-      "group": "卫视",
-      "status": "failed",
-      "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
-      "visual_blocked": false
-    },
-    {
-      "id": "c82ce25cb37eca7d",
-      "name": "广东珠江",
-      "group": "地方",
-      "status": "failed",
-      "reason": "云端 16 秒内未完成采样，需家庭网络复核",
-      "visual_blocked": false
-    },
-    {
-      "id": "d503e10be9be010e",
-      "name": "海南卫视",
-      "group": "卫视",
-      "status": "failed",
-      "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
-      "visual_blocked": false
-    },
-    {
-      "id": "dc88e596269f3f1b",
+      "id": "8bb3e9ba95bff6ae",
       "name": "广东新闻",
       "group": "地方",
       "status": "blocked",
@@ -50,7 +27,23 @@
       "visual_blocked": false
     },
     {
-      "id": "7d9e1b83f25adf12",
+      "id": "8ce66c6df8962c70",
+      "name": "大湾区卫视",
+      "group": "卫视",
+      "status": "failed",
+      "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
+      "visual_blocked": false
+    },
+    {
+      "id": "dc96936075ef1a4b",
+      "name": "广东少儿",
+      "group": "地方",
+      "status": "failed",
+      "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
+      "visual_blocked": false
+    },
+    {
+      "id": "de9347793e804bd5",
       "name": "广东珠江",
       "group": "地方",
       "status": "failed",
@@ -58,48 +51,58 @@
       "visual_blocked": false
     },
     {
-      "id": "86e9da0aab990c0f",
-      "name": "云南卫视",
-      "group": "卫视",
+      "id": "30b5db94718b3c87",
+      "name": "深圳电视剧",
+      "group": "地方",
       "status": "failed",
       "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
       "visual_blocked": false
     },
     {
-      "id": "000d1a38094d00db",
-      "name": "安徽卫视",
-      "group": "卫视",
+      "id": "3b6161b457e1eb5c",
+      "name": "深圳都市",
+      "group": "地方",
       "status": "failed",
       "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
       "visual_blocked": false
     },
     {
-      "id": "022f7d1d1f9d9d98",
-      "name": "CCTV-12",
+      "id": "4004385dd3e840a6",
+      "name": "CCTV-11",
+      "group": "央视",
+      "status": "decoded",
+      "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告",
+      "visual_status": "unknown",
+      "visual_blocked": false,
+      "frame_count": 2
+    },
+    {
+      "id": "743c7b433ae9bc04",
+      "name": "CCTV-4 中文国际",
       "group": "央视",
       "status": "failed",
       "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
       "visual_blocked": false
     },
     {
-      "id": "0342e4b6ef0b302b",
-      "name": "蒙语卫视",
-      "group": "卫视",
-      "status": "blocked",
-      "reason": "云端遇到授权、地区限制或限流；不扣健康分",
-      "visual_blocked": false
-    },
-    {
-      "id": "3e821c02c43e4a49",
-      "name": "天津卫视",
+      "id": "759b15fcb6256700",
+      "name": "东方卫视",
       "group": "卫视",
       "status": "failed",
       "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
       "visual_blocked": false
     },
     {
-      "id": "ebd855537d97dccf",
-      "name": "闯关东",
+      "id": "76a1996a38328cf7",
+      "name": "浙江卫视",
+      "group": "卫视",
+      "status": "failed",
+      "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
+      "visual_blocked": false
+    },
+    {
+      "id": "9e2e7fe6a1de5a04",
+      "name": "西游记",
       "group": "其他",
       "status": "decoded",
       "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告",
@@ -107,19 +110,20 @@
       "visual_blocked": false
     },
     {
-      "id": "ec59c3eb655e92fd",
-      "name": "新动漫",
+      "id": "9e50606d2b1df091",
+      "name": "安徽综艺体育",
       "group": "其他",
-      "status": "failed",
-      "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
+      "status": "blocked",
+      "reason": "云端遇到授权、地区限制或限流；不扣健康分",
       "visual_blocked": false
     }
   ],
-  "promoted": 1,
-  "promoted_decoded": 1,
+  "promoted": 2,
+  "promoted_decoded": 2,
   "promoted_ipv6_unverified": 0,
   "promoted_ids": [
-    "ebd855537d97dccf"
+    "4004385dd3e840a6",
+    "9e2e7fe6a1de5a04"
   ],
   "visual_mismatch_blocked": 0
 }

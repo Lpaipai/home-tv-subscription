@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T11:03:19+08:00",
+  "generated_at": "2027-01-02T10:52:12+08:00",
   "disclaimer": "试用列表未逐条核对节目；人工画面核对不代表播放许可、家庭网络可用或长期稳定。",
   "preview_lines": 1154,
   "manual_content_checked_lines": 0,
@@ -549,6 +549,19 @@
       "rights_status": "not_verified"
     },
     {
+      "name": "江西卫视",
+      "line_id": "1ee513c8eaf645ab",
+      "network": "ipv4_literal",
+      "cloud_decoded_recently": true,
+      "selection_mode": "fixed",
+      "line_role": "backup_trial",
+      "source_note": "candidate-guovin-gd",
+      "cloud_checked_at": "2026-11-09T01:49:59+00:00",
+      "device_verification": null,
+      "content_status": "pending_manual_review",
+      "rights_status": "not_verified"
+    },
+    {
       "name": "广东卫视",
       "line_id": "6fda7263a2e0ce0e",
       "network": "ipv4_literal",
@@ -893,19 +906,6 @@
       "line_role": "same_source_trial",
       "source_note": "APTV 101.35.240.114:88 同源候选",
       "cloud_checked_at": null,
-      "device_verification": null,
-      "content_status": "pending_manual_review",
-      "rights_status": "not_verified"
-    },
-    {
-      "name": "甘肃卫视",
-      "line_id": "3fb8352753cb3dc4",
-      "network": "ipv4_literal",
-      "cloud_decoded_recently": true,
-      "selection_mode": "fixed",
-      "line_role": "backup_trial",
-      "source_note": "candidate-guovin-gd",
-      "cloud_checked_at": "2026-11-09T01:51:08+00:00",
       "device_verification": null,
       "content_status": "pending_manual_review",
       "rights_status": "not_verified"

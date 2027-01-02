@@ -1,5 +1,5 @@
 {
-  "checked_at": "2027-01-01T03:02:53+00:00",
+  "checked_at": "2027-01-02T02:51:21+00:00",
   "policy": {
     "recheck_days": 7,
     "suspend_days": 14,
@@ -10,63 +10,64 @@
     "selection": "live_and_suspended_split_budget_oldest_attempt_first"
   },
   "sampled": 8,
-  "attempts": 9,
+  "attempts": 10,
   "counts": {
-    "decoded": 7,
-    "failed": 1
+    "decoded": 5,
+    "failed": 3
   },
   "state_changes": {
-    "active": 7,
-    "probation": 1
+    "active": 5,
+    "suspended": 3
   },
   "suspended_total": 12,
   "rule": "两不同日期失败、距最近成功超过14天才停用；未抽到的源不因过期直接删除；受限或跳过不计失败；停用源可自动恢复。",
   "results": [
     {
-      "id": "a6e6e9829ec77c74",
-      "name": "四川卫视",
-      "status": "decoded",
-      "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
-    },
-    {
-      "id": "b1e3a6326442e0b7",
+      "id": "1ee513c8eaf645ab",
       "name": "江西卫视",
       "status": "decoded",
       "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
     },
     {
-      "id": "ff57dc956209c7d5",
-      "name": "新疆卫视",
+      "id": "2f332ca77f11e313",
+      "name": "深圳卫视",
       "status": "decoded",
       "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
     },
     {
-      "id": "13a41cfebde0c4e5",
-      "name": "天元围棋",
+      "id": "350834cd033ed76a",
+      "name": "CCTV-3",
+      "status": "decoded",
+      "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
+    },
+    {
+      "id": "6fafbffae5196d23",
+      "name": "萧山生活",
+      "status": "decoded",
+      "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
+    },
+    {
+      "id": "581ae05fbae0c153",
+      "name": "广东珠江",
       "status": "failed",
       "reason": "云端未完成至少 3 帧解码，需家庭网络复核",
       "attempts": 2
     },
     {
-      "id": "20ddaf29c3fb7e58",
+      "id": "3dd65a32f83e0f21",
+      "name": "广东民生",
+      "status": "failed",
+      "reason": "云端 16 秒内未完成采样，需家庭网络复核",
+      "attempts": 2
+    },
+    {
+      "id": "37704c682b0e4d9d",
       "name": "CCTV-8",
-      "status": "decoded",
-      "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
+      "status": "failed",
+      "reason": "云端未完成至少 3 帧解码，需家庭网络复核"
     },
     {
-      "id": "365c146a39c4634d",
-      "name": "东方卫视",
-      "status": "decoded",
-      "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
-    },
-    {
-      "id": "1ca24df0c9c27b22",
-      "name": "河南卫视",
-      "status": "decoded",
-      "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
-    },
-    {
-      "id": "1d2b6e45373a5133",
+      "id": "ab951ff508eee1c0",
       "name": "浙江卫视",
       "status": "decoded",
       "reason": "仅本次短时视频解码通过；未验证声音、台标、节目及广告"
